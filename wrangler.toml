@@ -1,3 +1,8 @@
 name = "tort-law-review"
 compatibility_date = "2026-12-17"
 pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tort-law-review-db"
+database_id = "c6a11c0c-134f-4b98-97be-d6e3ac5f7a90"
