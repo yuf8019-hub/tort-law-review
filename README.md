@@ -33,76 +33,59 @@ npm run dev
 
 打开 `http://127.0.0.1:8788/`。此模式适合检查界面与同步逻辑，数据保存在当前本地服务进程内。
 
-## 部署云同步（GitHub + Cloudflare 网页控制台，可不使用命令行）
+## 当前线上地址
 
-部署只需要做一次。部署完成后，日常使用只需要输入 16 位同步码，不需要再登录 GitHub 或 Cloudflare。朋友的设备也只需要打开同一个网址并生成她自己的同步码。
+- 网页：`https://tort-law-review.pages.dev/`
+- GitHub：`https://github.com/yuf8019-hub/tort-law-review`
+- D1 数据库：`tort-law-review-db`
 
-### 1. 准备
+## 已验证的云同步部署方式（Wrangler CLI）
 
-- 一个 GitHub 账号（保存源代码）
-- 一个 Cloudflare 免费账号（托管网页、Functions 和 D1 数据库）
+本项目已通过以下方式实际部署并验证：
 
-> Cloudflare 的免费额度与是否要求绑定支付方式，以部署时平台当期规则为准。个人/两人刷题的数据量通常很小。
-
-### 2. 将项目上传到 GitHub
-
-先新建一个 GitHub 仓库，然后把本项目**文件夹里面的内容**上传到仓库根目录。上传完成后，仓库根目录应直接看到 `public/`、`functions/`、`schema.sql` 等文件。
-
-如果使用 Git 命令行，在项目根目录执行：
+1. 登录 Cloudflare：
 
 ```powershell
-git init
-git add .
-git commit -m "Initial tort law review app"
-git branch -M main
-git remote add origin <你的 GitHub 仓库地址>
-git push -u origin main
+npx wrangler login
 ```
 
-也可以使用 GitHub Desktop，或在 GitHub 网页选择 **Add file → Upload files**，把解压后的项目内容拖进去上传。
+2. 如果 D1 数据库还没创建：
 
-### 3. 在 Cloudflare 创建 D1 数据库
+```powershell
+npx wrangler d1 create tort-law-review-db
+```
 
-1. 登录 Cloudflare 控制台。
-2. 进入 **Storage & Databases → D1 SQL Database**（不同版本界面可能显示为 **D1**）。
-3. 点击 **Create**，数据库名称填写：`tort-law-review-db`，其他选项保持默认。
-4. 创建完成后打开该数据库，进入 **Console**。
-5. 把项目根目录 `schema.sql` 的全部内容复制到 Console 中并执行，创建 `events` 表。
+把返回的 `database_id` 填入 `wrangler.toml` 的 `[[d1_databases]]` 配置中。
 
-### 4. 创建 Cloudflare Pages 项目
+3. 初始化数据表：
 
-1. 进入 **Workers & Pages → Create → Pages → Connect to Git**。
-2. 选择刚才上传的 GitHub 仓库。
-3. 项目名称可填写：`tort-law-review`（也可用其他名称）。
-4. Production branch 选择：`main`。
-5. Framework preset 选择：**None**。
-6. Build command 留空。
-7. Build output directory 填写：`public`。
-8. 点击 **Save and Deploy**，等待第一次部署完成。
+```powershell
+npx wrangler d1 execute tort-law-review-db --remote --file=./schema.sql
+```
 
-第一次部署后会得到一个 `https://<项目名>.pages.dev` 地址。
+4. 首次创建 Pages 项目：
 
-### 5. 绑定 D1 数据库并重新部署
+```powershell
+npx wrangler pages project create tort-law-review --production-branch main
+```
 
-1. 进入刚创建的 Pages 项目。
-2. 打开 **Settings → Bindings**（不同版本可能在 **Settings → Functions → D1 database bindings**）。
-3. 点击 **Add binding → D1 database**：
-   - Variable name：`DB`
-   - D1 database：`tort-law-review-db`
-   - 环境选择 Production；如有 Preview 环境也添加一份
-4. 保存后，进入 **Deployments**，对最新部署点击 **Retry deployment**（或重新推送一次代码）。
+5. 部署网页、Functions 和 D1 绑定：
 
-必须重新部署一次，新的 `DB` 绑定才会生效。
+```powershell
+npx wrangler pages deploy public --project-name tort-law-review --branch main
+```
 
-### 6. 检查同步接口
+部署完成后访问：
 
-部署完成后，在浏览器访问：
+`https://tort-law-review.pages.dev/`
 
-`https://<项目名>.pages.dev/api/sync`
+验证同步接口是否正常：
 
-如果看到类似 `{"ok":false,"error":"同步码无效"}` 的 JSON，说明 Pages Function 已正常运行，只是因为请求没有带同步码而返回 400。若显示 404 或 HTML 页面，检查 `functions/api/sync.js` 是否位于仓库根目录的 `functions/api/` 下。
+`https://tort-law-review.pages.dev/api/sync`
 
-### 7. 日常使用
+不带同步码访问时应返回类似 `{"ok":false,"error":"同步码无效"}` 的 JSON。
+
+### 日常使用
 
 - 第一台设备打开网址 → “新建我的进度” → 生成并保存 16 位同步码。
 - 同一人的手机、电脑、平板打开同一网址 → “输入已有同步码” → 输入同一个同步码。
@@ -111,8 +94,8 @@ git push -u origin main
 
 ### 常见问题
 
-- 网页能打开，但同步状态显示“本地模式”：通常是 D1 绑定未生效，检查 Pages 项目的 `DB` 绑定并重新部署。
-- 同步状态显示“同步异常”：检查 D1 是否已执行 `schema.sql`，以及云端网页是否能访问 `/api/sync`。
+- 网页能打开但显示“本地模式”：检查 `wrangler.toml` 中的 D1 绑定，并重新执行 `npx wrangler pages deploy public --project-name tort-law-review --branch main`。
+- 同步状态显示“同步异常”：检查 D1 是否已执行 `schema.sql`，以及 `/api/sync` 是否返回 JSON。
 - 部署后仍看到旧版本：PWA 会缓存旧页面，刷新两次或清除站点缓存后再试。
 
 ## 同步与安全说明
