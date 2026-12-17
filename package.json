@@ -1,0 +1,11 @@
+{
+  "name": "tort-law-review-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "民法典侵权责任编 95 条法条填空复习助手",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "test": "node --test tests/core.test.cjs tests/sync.test.mjs",
+    "bundle": "node scripts/bundle-single-file.mjs"
+  }
+}

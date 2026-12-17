@@ -1,0 +1,2429 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#8d2f2f">
+  <meta name="description" content="民法典侵权责任编 95 条法条填空复习助手">
+  <title>侵权法法条复习助手</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAUOUlEQVR4nO2dCVxU1/XHz4C4I4uyCSiLKIoL0USNaIyxmmiiWaxNaqu2sW2Sz/wTjRliNE1aW9uPjbZqDbFJTZqa1MQoRuOuuC9xCwIqi4oiICCiKKggqPP/nItDGObNm+2+mTdzz/fzmQ/yZph5zju/d88995xzAQiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIDwGDXgACxMT9a4+B1HRZWS4tQ253cmTsasfnRuJwi1OlIzefdGpXAyqPTkyes9Dp0IxqO6EyPA9H52KhKCaEyHDFw+dCoTg8hMgwyd0LhSClyu/fjJ+wtV24DIBkPETarAHjSf8R7VbVkzn/Z6EdaSMmbIE3Ngl0rij8ZPBe74gdE4SgcZdjF/O6JW4CxGuvy7OEIFGzcZv7sslg1cvWs7XTGkRaNzF+Mno3Q8tp2uopAg0ajN+MnzPQ8tBCEqJQKNW46c7vuehdfD6KiECjRqMnwxfLLQOCIG3CLgvhJHxE5ZoavS2hrR5ryO5NBWC7vzikuKACHjCdTixRZ2G/zT5+oTWDlvg5QpxGwHI+Al7MRi+LSMBL1eIiwDI+Al3FYFT5wCUw0OozU4cFoA9KiS/n+BlF46OAk4bAWjSSyjlCrlMANaqj4yfUFIEjowCLl0HIAhXY7cA6O5PeMIooOgIQFEfQu125BQXiKI+hFrtxi4BUEcHQo3YY5eKjQAU+SHcISxKUSBCaGwWALk/hJqx1T4VGQHI/SHcxQ0iF4gQGhIAITQkAEJovHhPMMj/J1w9D7BlIkwjACE0JABCaEgAhNC0cPUJEKa08m0PccOHQqv27aDqcjmUnsyGmxVX6atSABKACnnq/VnQ7bEko2OXc/IgZ/suyN60DWpuVLns3DwNEoAKuX/3rsmxkJ492GPYa7+B05u2wuHPvoTq8isuOT9PguYAKuTkuk1mn/Nu6QN9nx8HL69ZAQlPP+nU8/JESAAqpODIcTi754Dsa1q0asVcpbgRw5x2Xp4ICUCl7PjrQrhlxcR3wM8nOuV8PBUSgErBiW76qrUWX+ft4+OU8/FUSAAq5uKxdIuvyd9/0Cnn4qmQAFTM1fMFAHr5tJbsLWlOOx9PhASgYu7euQO3rlXKCqSqtMyp5+RpkABUzu3K62afK0rPcOq5eCK0ENYMjZcXJL3ya2gbGACVF4ug+EQWlOXkgv4+162prKZWZtW39FSOU8/FEyEBNKNjdFcY9KtfmNyFz+7eD7nb0qA446Qzrw/U3b5t9rnyM+ecei6eCLlAzbh64SJcL75kdKxtgD/0e2EcvPjxEpi68tOGFViNonuMN1JfUyt5/P69e1BZWOSUc/BkSADN0N+/D7v/kWL2C+sUG81WYCctXwq+IcFKXx+4V18vefxGSSncqzfNGSJsgwQgwfmDh+H0xq2yX1xY714w6dMPwTc4CJTEnJHfuFSq6OeKAgnADDsXLoXKomLZL699UCcYPectUHpEkoIEwAcSgBnqa2pgw+y5LBYvR9SjAyG0Vw9QCv39e5LHqy+XK/aZIkECkOHK2XzYMX+RxS+x11gl05KlJ9vVVyoU/ExxIAFYIHvzdkhflSr7msj+/UApNGaiTdZkihKWIQFYwZ7Fy+DCoSOycwGl0HiZEcBV8ykShPWQAKyciG6YMxdKsk5LPl9bVQ2KoZG+RDXXzadIENZDArBhQSp1xiwoTs80eQ4L1p06Auj1sjlCxm+ggTb+fhDYNRJC4ruDf0Q4tPb15X6e7gqlQthA3a3bsOaNZHjs9VfhoYnPM+O8c/MWHPn8f4pdIC9vb5Njd27dNhseRTrGREHs0Ech4qG+ENanl6TBV5VdhqIfMiBz7QYoPZUNokICsGNhavc/PoSM1esgOD4OSjJPKdqdwcvLdJCuraoyKZSPHPAQxCQNhpikQeDXOczi+3YIDWEpHQljR8P6WX+Ac3vla5A9FRKAneAimaWFMh54tTC9RLXVN6FDaDBEDxkE0UMGQ5dH+oNP61b2fYBGA36dQ0FUSAAqR0oAwXGx8Nv1Xzv83nfr6iD9q1Srao89FRKACsGWJ8E9ukFYr3gI7t5NsmbBXnBl+1LmKcjffwhyt++Cmus3QGRIAC7Gp00bCIqLgeDucczoMVKDGadSk197u0vgJBdDuJcysqA0Oxfu1UlnmIoICcBJYKPbgC4RENAlkhXdoJF3iolu8L851RagYV85dx7KsnNYtRg+nDFPcWeEEQBWeYX17glVZeUsclNw5JiyC1gPYvij302G6EcHQruOgVzfGwtisCi+LCePrUOUZedBRf55qhGwEWEE0G340MaszYcmPscMqPD4Ccj6dgOc23tQNq5uL9jRpENIMHfjz1q3EXb//UM2iSUcQ5iV4My13xn9jj521KCHYfz8uTB5xceswIU7ej2kTp8Fu/6+1Lr8fb2e7QOAC1QnVq9jmahSf4fVYGT8fGghUlbnwCk/Z354c4LiYuGljxfDzgX/ZHdXnuBIc+Kbb9kjIDICOsVGQduOgdCiZUvWBh1XdW9fvcYW07DHT32tcf1B/xdfMHlPXH0m+CCMANAQ9y39GJ5d8Gez8fZRs2eCXq+Hk+vNtyd39uIZCqU5dSQAbgjjAiHn9h2EgsPHZF/zk7enK1rhZSuY5tAcHDUIPgglAGTXwqWycXAcCUYmzwC14C05Atx0ybl4IsIJAF0QS9mbOAKEJfQENdBCagQgF4gbwgkAObpiJVTkX5B9jSJRIU4jAAmAH16ipjRv/dPfJDejM+DVgk8qgqMLadL1ABQF4oWQAkAu556BfSn/Nvs8Foy4GqkIkKEwh+CDMGFQKX5YuZqlFvcaO9pkhCg6fgJcjbdPS8l+RbxXrTuEhkDnPgmskiwwKpLlK7X2bQ8t27UDnzatG/YpuHoNKs6dZ7vW5O896DEbdwstAGTbvAUs8hM/+onGY9gFWg2bUXu34u//Y1IeZpyG9oqH0ISeLD+qfaeOsn/Tsm1b9sCFvLgRj8FI3RssfeTIf1cqWg/tDIQXAC6QbXpvHlsfiB81Aq4VFsOBj8y7Rgaw7BD/VskObVIb4NkiANzjAOsJMM0a061D4uPAP7yzw9mnGi8vtj1r3ONDIXvLDpbq4a4Tc+EFYOD0pm3sYQ0NqRNL2IrxniXLlLs4EiNAncQEGBfLArt2gaBuMezcOuHPbjHck/BM0GiY+4ip3Sunad0yE5UEYCNYezt+/h+hZbu2ivvBklugajTs7ou1BKymIDYK/CMjuBXQ2ENwjzjoGBMN5Xlnwd0gAdjI4GlTWG8d5ML3R5W4JszFwEKZiMQ+Js/hAh1msKqJwmPprI+qO0ICsAG/8LDGndkxjMq2MXXAyDH64h/RGfwjw9kEMyAynN3N/cPDJIvheaO/r2cRnru1tVB/p46ti+C8BqNM3j4t2AiEoVhcjMN/4zF8HnORbpZfYUaP7VQwx8pVe6g5CgnABoa//gozAiRjzXqLr0c3CSfL7BEexiagaNx+EZ3BLyyUu5FjjtPNKxVws6KChS1vVVxjP7HwvebGjQc/q1g2KU5a62T2HxMFEoCVoDuCIUAEjSh32042+cTODb6hIaxBLm6Z5BsSxO7sHcJCuLcgvFN9E65fKoGq0susdgAX626UlLFaAnzUWNsukWiEBGBlSsKImf/X+DtGf7Aia8Li+WyDDJ6w9AzNjykQ6GalLVgCFWfPQ221sjXMIkICsIJ+L4xnkQ4E/ePM1IbyyoIjx+0WABbkV5wvgKv5F+DaxUK4VlDI1iBwXQFLNDGcieDq7Ng/zmbVatjLh+ALCcACbQL8IenVlxt/RyM05An98NUallWKHSfYJhkSC0womMqiSyyNoPxsPps44sPsAppGA76hxrtPomv13MJ5kLM1DdI+WEy5QBwhAVjg8emvGfnyWKzelItHf2AP7NWJKQbtg4PYghBORm9cKmF7DtuyQBQUG2127tDzqZ+wkeib1960vj06IQsJQIbIAYnQa8yoxt/RTcGYtxTYbwgfjtJ95OOyz2NTrdhhQ+Dkd5sd/ixC4HRoS2CEZ9Q7M42OZawxvvvzBie+vcePkX0NtkQ5s3ufouchEiQAMzz68mSjFiqYhnx683ZFL0bPMaNkMzOvFVxk7g+GQwk+kAskQafYGHhk8ktGx7K3pCk6+cQFNhSdOUpP58DaGe8o3s5RNGgEkIj5P/muzmSVNjPV8sqvIyROfJ6tFkuBneJWa3Wyxo+TcGyrTtgGjQDN6P/iBAhNiDc6hv30seuyUqDbM+Q3UyWfwzqF9W+/L7tjPeb8T/7iE+amZX27EQ7/50saKayERoAmYGJa0qvTLPYV5c3It6ezvKHm4N7E65J/L2v8hokxume418CASRNhWuqX0Huc/GSaaIAEYECDrk+yyV5bmEB2ZtdeUIqEZ55inaubc+HQUVg/632rNrPAxLZDy//b+HvrDr7w5O+T4adLFyi6ibcnQAJ4ALZMj8DV3GZglZhSO6pg0twTTXKMjNyeWe/Z9LknVq01cdO6DhwAU7/6tDGJjzCFBADAcvGHaX9n+u3o9cynVgKcZI/907smrg8utK1Pts34EczTT/vbooZNCZqAq8pYwTbqnTfNtlkRGeEFgItPY+bOltxmFDfQUGqLIbzzh/frbXSs+EQWrNO9a3fvf9wH7NTGrZLP9X1+HEz6LKWxmo1oQHgBDPndr8z2Ac1SqE16n/Fjod+E8UbHyk7nwrcz55jsD2Ar+z78xGwECDNMf/n5Moga/IhDn+FJCC0A3Gh60NRJks/h5Pfcnv3cP7Nz3wQYmTzd6Bhmh+JOMjwqtPC896d8Yvb5Vr7t4YVF86HPs087/FmegLAC6DFqBIz76x/M9shhk1/ObT7Q/XhuwTyjnv+YYLf69WSuxS5Z6zezrVFlN++b8xYLmYqOMAth6OPHDkuC4Pg4iB06GAKjusq+/uR3W7h+frtOHeGn//wA2vj7NR7DssY1rydzKWXE98dM0YZHFGtraE2q953qm3BqA9//qzshjABGvj0DEp5+0qrXlpzMZolnvMAObROXLjBKdbhVcRW+0b7FanltAYtjfjT0BmPHn+ja2MOo2TOhsrCIrXaLiDACCOwaafVrT3HMtccimWf+8j5bZTaAk1R0e8ztHImJcX7h4eycDQ809MDoLqxHpzVcLy6BovQMtkex3GKYl7c3PD3vPfj8xV8L2SVCGAFcLSi0atMLjMLkpe1x6LOw50/U4IdZ6DF26BDmcze+f00NpM6YxYrdcWT40ci7QMCDf2MbFXwPW8AyTexoffH4CfYTK9IMVWRj586R/Vvf4CAYPG0y20RQNIQRwPn9h6D3M09ZfN3ZXXvtvhOi4Q6c8hJ0e3wYtA3wl3xN9eUrMPKtN5ixY6dme8FJMzP4ByWZeMeXAuuIEyc8y6JPciROeJZtHSVarYE4Ajh4mPXzaePXQfZ15haSLIGpyD9btoilJcsRGNXFrvfHzmtlObksR+jikWNQejrX6n0CsHvzL/6zzGgkao5Pm9bQY+RwyFqnzNqHWhFGABjSzN60TTb0hzW9RemZdr1/t8eSLBq/reDdGPOC8g98DwXfH7V7zwJs43hq4xa2ACdHRP9EEoAngx0d+r80wax/nbN1h0kujbWE9eGzqyRGhc7taei3WZyeyXJ8eHDgo+XQ/Ynhsm5Xh9AQEA1hRgBD3vzZPfuZIUiBZY/24htiv/FgjyCceJ/ZuRdKs3PtFqEc2Ebl8GdfwPA3XjX7Go2DG2e4I0IJADn2xdeSAkA3wZHYP/rQtoAFLHlpu9kOK8UZJxUx+uakr1rLUiDMhYRvV1aCaAgngLLsPOZPN29pmK1wx4emGZtYYXZm1z6LlV68wb6jexansFwgKarLG0KnIiGcAJD9Hy2HroMeaYyK1NfUOtzyRC58iH583vZdcPyrNS7fRQWjSBgRi0kabPJciYCrwUIKoPzMOchIXc+qwBD8t6Pxb2yBKBW6zN68DQ4tX8HyftTCnkUfQdeBDzfudWCg6IR9ETB3RthsUFz1xAIUbG57+NMvHH6//P3fm7g6X059Bbb++QNVGT+CRT7pX68xOnYp8yTLTxINIUcABP3vVa+9ySIfPDaexvTjnQuWsNwf3DYo/8Bhp0xs7eXQJ59D5769WVUaumgH/vUZiIiwAmDo9aDnaKTWbJukFrDscrV2JkvbqCwsdvncxFWILQDBuVd/F/J27AaREXYOQBAICYAQGhIAITQkAEJoSACE0JAACKGxSQC6jAyL+bIpY6YswZ/aLSuMuz8RhAMY7MlgX47aqQEaAQihIQEQQkMCIIRGEQHQPIBwlf+vuABsmWAQhLOx1T7JBSKERjEBkBtEqN39sVsA5AYRasQeu3SKC0SLYoRa7UZRASg1bBFikaKgHXkpPdzQXIBwhu9vr1tOUSBCaBwSAI0ChDvf/Z06ApArRKgh7MldAPaoj6JCBC+7cDQk79Q5AEWFCLXZCRcB2KJCcoUIXq4PjwVZbiMAiYBwN+NHuGd2LkxM1Nvj85F7JB5aO68/z1Qcl64DNP1P08RYLLQquflxF4Ct6iQRiIfWAePnnYipWHGLLa6Q2u4KhDI4en2VyEJWtLrLUREgJAT3R8vhmiqVgq94eaM9IkBICO6PltPNTMn6E6fU9/ISgQEaFdSLlvM1U7r4ymkF7vaKwJooEQnCdWgVvC7OqDx0aocHR0VggEKm6iWFU/DCWWW3Tm9xwksETSFBuI4UBaJ1zqw5d1mPHyWEQLg3Ohf0nHLZSjB1liDUYA8uTYUgERCutgPVtDkkl0g8dCpos+nyE2gOCcHz0anA8A2o5kSaQ0LwPHQqMnwDqjshKUgM7otOhUbfFFWfnBQkBvWjU7nRN8VtTlQOEoXr0LmRsRMEQRAEQRAEQRAEQRAEQRAEQRAEQRAgAP8PxnWXkPwfSosAAAAASUVORK5CYII=">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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">
+  <style>
+:root {
+  --bg: #f4f0e6;
+  --bg-deep: #ebe4d5;
+  --surface: #fffdf8;
+  --surface-soft: #faf6ed;
+  --surface-strong: #f3ecdd;
+  --ink: #25231f;
+  --ink-soft: #4e4941;
+  --muted: #756e63;
+  --line: #ded6c6;
+  --line-strong: #cfc4b1;
+  --accent: #8c3030;
+  --accent-dark: #6d2222;
+  --accent-soft: #f5e7e4;
+  --green: #2f6b50;
+  --green-soft: #e4f0e8;
+  --red: #b03434;
+  --red-soft: #f9e8e5;
+  --amber: #9b691f;
+  --amber-soft: #f8efd9;
+  --blue: #385f78;
+  --blue-soft: #eaf0f5;
+  --shadow: 0 10px 30px rgba(69, 51, 28, 0.08);
+  --shadow-small: 0 3px 12px rgba(69, 51, 28, 0.07);
+  --radius: 18px;
+  --radius-small: 12px;
+  --nav-height: 68px;
+  --font-sans: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --font-serif: "Songti SC", "STSong", "SimSun", "Noto Serif SC", serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(140, 48, 48, 0.08), transparent 30rem),
+    radial-gradient(circle at 95% 12%, rgba(47, 107, 80, 0.07), transparent 26rem),
+    linear-gradient(180deg, #f7f3ea 0%, var(--bg) 100%);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, select { font: inherit; }
+button { color: inherit; }
+button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 3px solid rgba(140, 48, 48, 0.28);
+  outline-offset: 2px;
+}
+
+.app-shell {
+  width: min(1080px, 100%);
+  margin: 0 auto;
+  padding: 0 18px 96px;
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 4px 12px;
+  background: rgba(247, 243, 234, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(207, 196, 177, 0.65);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 11px;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(140, 48, 48, 0.23);
+}
+
+.brand-copy { min-width: 0; }
+.brand-title { font-size: 15px; font-weight: 750; letter-spacing: 0.02em; white-space: nowrap; }
+.brand-subtitle { color: var(--muted); font-size: 11px; white-space: nowrap; }
+
+.sync-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  min-height: 34px;
+  padding: 6px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.82);
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 160ms ease;
+}
+.sync-pill:hover { border-color: var(--line-strong); background: var(--surface); }
+.sync-dot { width: 8px; height: 8px; border-radius: 50%; background: #9b9487; }
+.sync-ok .sync-dot { background: #3d8a66; }
+.sync-syncing .sync-dot { background: #cf8b25; animation: pulse 1s infinite; }
+.sync-offline .sync-dot { background: #8e887d; }
+.sync-error .sync-dot { background: var(--red); }
+.sync-local .sync-dot { background: #8e887d; }
+@keyframes pulse { 50% { opacity: 0.35; transform: scale(0.75); } }
+
+.main-nav {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: rgba(255, 253, 248, 0.7);
+  box-shadow: var(--shadow-small);
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 150ms ease;
+}
+.nav-item:hover { background: rgba(140, 48, 48, 0.06); color: var(--accent-dark); }
+.nav-item.active { background: var(--accent); color: #fff; box-shadow: 0 5px 14px rgba(140, 48, 48, 0.2); }
+.nav-icon { display: inline-grid; place-items: center; width: 21px; height: 21px; font-size: 16px; font-weight: 800; }
+
+.main-content { padding-top: 22px; }
+
+.page-title-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 4px 0 18px;
+}
+.page-eyebrow { color: var(--accent); font-size: 12px; font-weight: 750; letter-spacing: 0.12em; text-transform: uppercase; }
+.page-title { margin: 2px 0 0; font-family: var(--font-serif); font-size: clamp(24px, 3.5vw, 34px); line-height: 1.25; }
+.page-description { max-width: 620px; margin: 7px 0 0; color: var(--muted); font-size: 14px; }
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 253, 248, 0.96);
+  box-shadow: var(--shadow-small);
+}
+
+.hero-card {
+  position: relative;
+  overflow: hidden;
+  padding: 25px 24px;
+  margin-bottom: 16px;
+  background:
+    linear-gradient(135deg, rgba(140, 48, 48, 0.97), rgba(101, 39, 39, 0.95)),
+    var(--accent);
+  color: #fff;
+  box-shadow: 0 15px 38px rgba(103, 40, 40, 0.2);
+}
+.hero-card::after {
+  content: "法";
+  position: absolute;
+  right: 22px;
+  bottom: -36px;
+  color: rgba(255, 255, 255, 0.07);
+  font-family: var(--font-serif);
+  font-size: 150px;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+.hero-kicker { color: rgba(255, 255, 255, 0.76); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; }
+.hero-title { margin: 6px 0 8px; font-family: var(--font-serif); font-size: clamp(24px, 4vw, 34px); line-height: 1.25; }
+.hero-text { max-width: 640px; margin: 0; color: rgba(255, 255, 255, 0.82); font-size: 14px; }
+.hero-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; position: relative; z-index: 1; }
+.hero-chip { padding: 5px 10px; border: 1px solid rgba(255, 255, 255, 0.26); border-radius: 999px; background: rgba(255, 255, 255, 0.1); font-size: 12px; }
+
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 18px; }
+.stat-card { padding: 17px 16px; border: 1px solid var(--line); border-radius: 15px; background: rgba(255, 253, 248, 0.92); box-shadow: var(--shadow-small); }
+.stat-label { color: var(--muted); font-size: 12px; }
+.stat-value { margin-top: 3px; font-size: 24px; font-weight: 780; letter-spacing: -0.02em; }
+.stat-note { margin-top: 2px; color: var(--muted); font-size: 11px; }
+
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 22px 0 11px; }
+.section-heading h2 { margin: 0; font-family: var(--font-serif); font-size: 21px; }
+.section-heading .hint { color: var(--muted); font-size: 12px; }
+
+.mode-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.mode-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  width: 100%;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255, 253, 248, 0.96);
+  text-align: left;
+  cursor: pointer;
+  box-shadow: var(--shadow-small);
+  transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+.mode-card:hover { transform: translateY(-2px); border-color: rgba(140, 48, 48, 0.38); box-shadow: 0 9px 24px rgba(69, 51, 28, 0.11); }
+.mode-icon { width: 42px; height: 42px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 12px; background: var(--accent-soft); color: var(--accent); font-size: 20px; font-weight: 800; }
+.mode-card.blue .mode-icon { background: var(--blue-soft); color: var(--blue); }
+.mode-card.green .mode-icon { background: var(--green-soft); color: var(--green); }
+.mode-card.amber .mode-icon { background: var(--amber-soft); color: var(--amber); }
+.mode-title { font-size: 16px; font-weight: 750; }
+.mode-desc { margin-top: 3px; color: var(--muted); font-size: 12.5px; line-height: 1.55; }
+
+.chapter-list { display: grid; gap: 8px; }
+.chapter-progress-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgba(255, 253, 248, 0.8);
+}
+.chapter-name { font-size: 13.5px; font-weight: 650; }
+.chapter-numbers { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.progress-track { grid-column: 1 / -1; height: 5px; overflow: hidden; border-radius: 999px; background: #e9e1d3; }
+.progress-fill { height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--accent), #b55b51); }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.badge-mastered { color: var(--green); background: var(--green-soft); }
+.badge-wrong { color: var(--red); background: var(--red-soft); }
+.badge-neutral { color: var(--ink-soft); background: var(--surface-strong); }
+.badge-accent { color: var(--accent-dark); background: var(--accent-soft); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 17px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 150ms ease;
+}
+.btn-primary { background: var(--accent); color: #fff; box-shadow: 0 5px 14px rgba(140, 48, 48, 0.2); }
+.btn-primary:hover { background: var(--accent-dark); }
+.btn-primary:disabled { opacity: 0.45; cursor: not-allowed; box-shadow: none; }
+.btn-secondary { border-color: var(--line-strong); background: var(--surface); color: var(--ink-soft); }
+.btn-secondary:hover { border-color: var(--accent); color: var(--accent-dark); }
+.btn-ghost { border-color: transparent; background: transparent; color: var(--accent-dark); }
+.btn-ghost:hover { background: var(--accent-soft); }
+.btn-green { background: var(--green); color: #fff; }
+.btn-small { min-height: 36px; padding: 7px 12px; font-size: 12.5px; border-radius: 10px; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 9px; }
+
+/* Practice */
+.practice-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.practice-progress { color: var(--ink-soft); font-size: 13px; font-weight: 650; }
+.practice-progress strong { color: var(--accent-dark); }
+
+.article-card { padding: 22px 22px 20px; }
+.article-meta { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
+.article-chapter { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+.article-number { margin-top: 2px; font-family: var(--font-serif); font-size: 21px; font-weight: 700; }
+.article-badges { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.article-text {
+  font-family: var(--font-serif);
+  font-size: clamp(17px, 2.2vw, 19px);
+  line-height: 2.04;
+  color: #201d19;
+  letter-spacing: 0.01em;
+}
+.article-text p { margin: 0 0 0.45em; text-indent: 2em; }
+.article-text p:last-child { margin-bottom: 0; }
+
+.inline-blank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 78px;
+  min-height: 31px;
+  margin: 0 3px;
+  padding: 2px 9px;
+  vertical-align: baseline;
+  border: 1.5px dashed rgba(140, 48, 48, 0.62);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--accent-dark);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.45;
+  cursor: pointer;
+  text-indent: 0;
+  transition: 130ms ease;
+}
+.inline-blank:hover { background: var(--accent-soft); }
+.inline-blank.active { border-style: solid; box-shadow: 0 0 0 3px rgba(140, 48, 48, 0.12); }
+.inline-blank.answered { border-style: solid; background: var(--accent-soft); }
+.inline-blank.correct { border-color: var(--green); background: var(--green-soft); color: var(--green); }
+.inline-blank.wrong { border-color: var(--red); background: var(--red-soft); color: var(--red); }
+.blank-num { font-size: 11px; opacity: 0.72; }
+.blank-value { max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.answer-panel { margin-top: 16px; padding: 18px; }
+.blank-stepper { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+.step-dot {
+  min-width: 42px;
+  min-height: 34px;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.step-dot.active { border-color: var(--accent); color: var(--accent-dark); background: var(--accent-soft); }
+.step-dot.done { background: var(--accent); color: #fff; border-color: var(--accent); }
+.step-dot.correct { background: var(--green); border-color: var(--green); color: #fff; }
+.step-dot.wrong { background: var(--red); border-color: var(--red); color: #fff; }
+.answer-prompt { margin: 0 0 10px; font-size: 13px; color: var(--muted); }
+.answer-prompt strong { color: var(--ink); }
+.option-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
+.option-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-height: 54px;
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  text-align: left;
+  font-size: 14px;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: 130ms ease;
+}
+.option-btn:hover:not(:disabled) { border-color: rgba(140, 48, 48, 0.5); background: var(--accent-soft); }
+.option-btn.selected { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 2px rgba(140, 48, 48, 0.09); }
+.option-btn.correct { border-color: var(--green); background: var(--green-soft); }
+.option-btn.wrong { border-color: var(--red); background: var(--red-soft); }
+.option-btn:disabled { cursor: default; opacity: 0.92; }
+.option-letter { display: inline-grid; place-items: center; width: 23px; height: 23px; flex: 0 0 auto; border-radius: 7px; background: var(--surface-strong); color: var(--ink-soft); font-size: 12px; font-weight: 800; }
+.option-btn.selected .option-letter { background: var(--accent); color: #fff; }
+.option-btn.correct .option-letter { background: var(--green); color: #fff; }
+.option-btn.wrong .option-letter { background: var(--red); color: #fff; }
+
+.submit-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 15px; }
+.submit-hint { color: var(--muted); font-size: 12px; }
+
+.result-box { margin-top: 16px; padding: 18px; }
+.result-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.result-title { font-size: 17px; font-weight: 780; }
+.result-title.correct { color: var(--green); }
+.result-title.wrong { color: var(--red); }
+.result-list { display: grid; gap: 8px; margin-bottom: 14px; }
+.result-row { display: grid; grid-template-columns: auto 1fr; gap: 8px 10px; padding: 10px 12px; border-radius: 11px; background: var(--surface-soft); font-size: 13px; }
+.result-row .mark { font-weight: 800; }
+.result-row.correct .mark { color: var(--green); }
+.result-row.wrong .mark { color: var(--red); }
+.result-answer { color: var(--muted); font-size: 12px; }
+.result-answer strong { color: var(--ink); }
+.original-article { margin-top: 12px; padding: 15px 16px; border: 1px dashed var(--line-strong); border-radius: 12px; background: #fcfaf4; font-family: var(--font-serif); font-size: 16px; line-height: 1.95; }
+.original-article p { margin: 0 0 0.4em; text-indent: 2em; }
+.original-article p:last-child { margin-bottom: 0; }
+.original-label { margin-bottom: 8px; color: var(--muted); font-family: var(--font-sans); font-size: 12px; font-weight: 700; }
+
+.session-summary { padding: 28px 22px; text-align: center; }
+.summary-mark { width: 68px; height: 68px; display: grid; place-items: center; margin: 0 auto 13px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: 30px; font-weight: 800; }
+.summary-title { margin: 0; font-family: var(--font-serif); font-size: 27px; }
+.summary-text { margin: 8px auto 0; max-width: 520px; color: var(--muted); font-size: 14px; }
+.summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 560px; margin: 20px auto; }
+.summary-stat { padding: 13px 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-soft); }
+.summary-stat strong { display: block; font-size: 23px; }
+.summary-stat span { color: var(--muted); font-size: 12px; }
+
+/* Recitation */
+.recite-controls { display: grid; grid-template-columns: 1fr 190px; gap: 10px; margin-bottom: 12px; }
+.search-box, .select-box {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+}
+.recite-actions { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.recite-count { color: var(--muted); font-size: 12px; }
+.chapter-block { margin-bottom: 10px; overflow: hidden; border: 1px solid var(--line); border-radius: 15px; background: rgba(255, 253, 248, 0.93); box-shadow: var(--shadow-small); }
+.chapter-block summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 17px; cursor: pointer; list-style: none; font-weight: 750; }
+.chapter-block summary::-webkit-details-marker { display: none; }
+.chapter-block summary::after { content: "＋"; color: var(--muted); font-size: 18px; font-weight: 500; }
+.chapter-block[open] summary::after { content: "－"; }
+.chapter-block summary .chapter-title-wrap { display: flex; align-items: center; gap: 9px; }
+.chapter-badge { padding: 2px 7px; border-radius: 999px; background: var(--surface-strong); color: var(--muted); font-size: 11px; font-weight: 650; }
+.recite-list { padding: 0 12px 12px; }
+.recite-article { margin-top: 8px; padding: 14px 15px; border: 1px solid #e8e0d2; border-radius: 12px; background: var(--surface); }
+.recite-article-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 7px; }
+.recite-num { font-family: var(--font-serif); font-size: 17px; font-weight: 700; }
+.recite-text { font-family: var(--font-serif); font-size: 15.5px; line-height: 1.92; color: #26231f; }
+.recite-text p { margin: 0 0 0.35em; text-indent: 2em; }
+.recite-text p:last-child { margin-bottom: 0; }
+.article-actions { display: flex; gap: 5px; }
+.icon-btn { display: inline-grid; place-items: center; min-width: 34px; min-height: 34px; padding: 5px 9px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-soft); color: var(--muted); font-size: 12px; cursor: pointer; }
+.icon-btn:hover { border-color: var(--accent); color: var(--accent-dark); }
+
+/* Wrong bank */
+.empty-state { padding: 46px 20px; text-align: center; }
+.empty-mark { width: 64px; height: 64px; display: grid; place-items: center; margin: 0 auto 12px; border-radius: 50%; background: var(--green-soft); color: var(--green); font-size: 28px; }
+.empty-title { margin: 0; font-family: var(--font-serif); font-size: 22px; }
+.empty-text { margin: 7px auto 0; max-width: 430px; color: var(--muted); font-size: 13px; }
+.wrong-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+.wrong-summary { color: var(--muted); font-size: 13px; }
+.wrong-card { margin-bottom: 10px; padding: 16px; border: 1px solid var(--line); border-radius: 15px; background: rgba(255, 253, 248, 0.95); box-shadow: var(--shadow-small); }
+.wrong-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.wrong-rank { display: inline-grid; place-items: center; width: 27px; height: 27px; margin-right: 7px; border-radius: 8px; background: var(--accent-soft); color: var(--accent-dark); font-size: 12px; font-weight: 800; }
+.wrong-title-wrap { display: flex; align-items: center; }
+.wrong-title { font-family: var(--font-serif); font-size: 18px; font-weight: 700; }
+.wrong-metrics { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+.wrong-points { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 11px; }
+.wrong-point { display: inline-flex; align-items: center; gap: 5px; padding: 5px 9px; border-radius: 9px; background: var(--red-soft); color: #862929; font-size: 12px; font-weight: 650; }
+.wrong-point-count { padding: 1px 6px; border-radius: 999px; background: rgba(176, 52, 52, 0.13); font-size: 11px; }
+.wrong-details { margin-top: 11px; }
+.wrong-details summary { color: var(--accent-dark); font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.wrong-detail-text { margin-top: 9px; padding: 12px; border-radius: 10px; background: var(--surface-soft); font-family: var(--font-serif); font-size: 14.5px; line-height: 1.85; }
+.wrong-detail-text p { margin: 0 0 0.3em; text-indent: 2em; }
+
+/* Profile */
+.profile-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 13px; align-items: start; }
+.profile-card { padding: 19px; }
+.profile-card h3 { margin: 0 0 11px; font-family: var(--font-serif); font-size: 19px; }
+.code-display { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px; border: 1px dashed var(--line-strong); border-radius: 12px; background: var(--surface-soft); }
+.code-value { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: clamp(18px, 2.7vw, 23px); font-weight: 800; letter-spacing: 0.07em; color: var(--accent-dark); word-break: break-all; }
+.code-note { margin: 9px 0 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
+.kv-list { display: grid; gap: 8px; margin: 13px 0; }
+.kv-row { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 7px; border-bottom: 1px solid #ece5d8; font-size: 13px; }
+.kv-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.kv-key { color: var(--muted); }
+.kv-val { font-weight: 650; text-align: right; }
+.guide-steps { margin: 10px 0 0; padding-left: 20px; color: var(--ink-soft); font-size: 13px; line-height: 1.85; }
+.guide-steps li + li { margin-top: 2px; }
+.notice { padding: 11px 12px; border-radius: 11px; background: var(--amber-soft); color: #785216; font-size: 12px; line-height: 1.65; }
+.notice.green { background: var(--green-soft); color: #285941; }
+
+/* Modal and toast */
+.modal-backdrop { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 18px; background: rgba(29, 24, 19, 0.55); backdrop-filter: blur(5px); }
+.modal-card { width: min(480px, 100%); max-height: 90vh; overflow: auto; padding: 24px 22px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface); box-shadow: 0 25px 70px rgba(24, 18, 12, 0.3); }
+.modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.modal-title { margin: 0; font-family: var(--font-serif); font-size: 23px; line-height: 1.3; }
+.modal-close { width: 36px; height: 36px; border: 0; border-radius: 10px; background: var(--surface-strong); color: var(--muted); font-size: 19px; cursor: pointer; }
+.modal-text { margin: 9px 0 16px; color: var(--muted); font-size: 13.5px; line-height: 1.75; }
+.modal-actions { display: grid; gap: 9px; margin-top: 15px; }
+.modal-actions .btn { width: 100%; }
+.code-box { padding: 15px; border: 1px dashed var(--line-strong); border-radius: 12px; background: var(--surface-soft); text-align: center; }
+.code-box .code-value { font-size: 22px; }
+.modal-note { margin-top: 12px; color: var(--muted); font-size: 12px; line-height: 1.65; }
+.inline-help { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+.link-btn { padding: 0; border: 0; background: none; color: var(--accent-dark); font-size: 12.5px; font-weight: 650; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.code-input { width: 100%; min-height: 48px; padding: 11px 13px; border: 1px solid var(--line-strong); border-radius: 12px; background: #fff; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 18px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+
+.toast { position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom)); z-index: 150; max-width: min(420px, calc(100vw - 34px)); transform: translate(-50%, 16px); padding: 11px 16px; border-radius: 999px; background: rgba(37, 35, 31, 0.93); color: #fff; font-size: 13px; text-align: center; opacity: 0; pointer-events: none; transition: 200ms ease; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.22); }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+.hidden { display: none !important; }
+.small-muted { color: var(--muted); font-size: 12px; }
+
+@media (max-width: 760px) {
+  .app-shell { padding: 0 13px calc(var(--nav-height) + 28px + env(safe-area-inset-bottom)); }
+  .app-header { padding-top: max(11px, env(safe-area-inset-top)); }
+  .brand-title { font-size: 14px; }
+  .brand-subtitle { display: none; }
+  .brand-mark { width: 34px; height: 34px; font-size: 19px; }
+  .sync-pill { padding: 6px 9px; font-size: 11px; }
+  .main-nav {
+    position: fixed;
+    left: 10px;
+    right: 10px;
+    bottom: calc(8px + env(safe-area-inset-bottom));
+    z-index: 40;
+    margin: 0;
+    padding: 5px;
+    border-radius: 16px;
+    background: rgba(255, 253, 248, 0.94);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 8px 30px rgba(48, 34, 20, 0.16);
+  }
+  .nav-item { flex-direction: column; gap: 1px; min-height: 51px; padding: 5px 4px; font-size: 11px; border-radius: 12px; }
+  .nav-icon { width: 19px; height: 19px; font-size: 15px; }
+  body.in-practice .main-nav { display: none; }
+  body.in-practice .app-shell { padding-bottom: 34px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .mode-grid { grid-template-columns: 1fr; }
+  .recite-controls { grid-template-columns: 1fr; }
+  .profile-grid { grid-template-columns: 1fr; }
+  .option-grid { grid-template-columns: 1fr; }
+  .article-card { padding: 17px 15px 16px; }
+  .article-text { line-height: 1.95; }
+  .result-box, .answer-panel { padding: 14px; }
+  .submit-row { align-items: stretch; flex-direction: column; }
+  .submit-row .btn { width: 100%; }
+  .summary-grid { grid-template-columns: repeat(3, 1fr); }
+  .code-display { flex-direction: column; align-items: stretch; }
+  .code-display .btn { width: 100%; }
+  .toast { bottom: calc(var(--nav-height) + 24px + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 420px) {
+  .stats-grid { gap: 8px; }
+  .stat-card { padding: 13px 12px; }
+  .stat-value { font-size: 21px; }
+  .article-meta { flex-direction: column; gap: 7px; }
+  .article-badges { justify-content: flex-start; }
+  .summary-grid { grid-template-columns: 1fr; }
+}
+
+  </style>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="app-header">
+      <div class="brand" role="button" tabindex="0" id="brandHome" aria-label="返回练习首页">
+        <div class="brand-mark" aria-hidden="true">法</div>
+        <div class="brand-copy">
+          <div class="brand-title">侵权法法条复习助手</div>
+          <div class="brand-subtitle">民法典 · 侵权责任编 95 条</div>
+        </div>
+      </div>
+      <button type="button" id="syncPill" class="sync-pill sync-local" aria-label="同步状态">
+        <span class="sync-dot"></span>
+        <span id="syncPillText">本地保存</span>
+      </button>
+    </header>
+
+    <nav class="main-nav" id="mainNav" aria-label="主要功能">
+      <button type="button" class="nav-item active" data-view="home">
+        <span class="nav-icon" aria-hidden="true">⌂</span>
+        <span>练习</span>
+      </button>
+      <button type="button" class="nav-item" data-view="recite">
+        <span class="nav-icon" aria-hidden="true">▤</span>
+        <span>背诵</span>
+      </button>
+      <button type="button" class="nav-item" data-view="wrong">
+        <span class="nav-icon" aria-hidden="true">!</span>
+        <span>错题本</span>
+      </button>
+      <button type="button" class="nav-item" data-view="profile">
+        <span class="nav-icon" aria-hidden="true">◎</span>
+        <span>我的</span>
+      </button>
+    </nav>
+
+    <main id="mainContent" class="main-content" tabindex="-1"></main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+  <script>
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) {
+    module.exports = factory();
+  } else {
+    root.TortCore = factory();
+  }
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  const SYNC_ALPHABET = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+  const DAY_MS = 24 * 60 * 60 * 1000;
+
+  function getCrypto() {
+    if (typeof globalThis !== 'undefined' && globalThis.crypto) return globalThis.crypto;
+    throw new Error('当前环境缺少安全随机数支持');
+  }
+
+  function randomBytes(length) {
+    const out = new Uint8Array(length);
+    getCrypto().getRandomValues(out);
+    return out;
+  }
+
+  function uuid() {
+    const c = getCrypto();
+    if (typeof c.randomUUID === 'function') return c.randomUUID();
+    const b = randomBytes(16);
+    b[6] = (b[6] & 0x0f) | 0x40;
+    b[8] = (b[8] & 0x3f) | 0x80;
+    const hex = Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
+    return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
+  }
+
+  function randomInt(min, max, rng) {
+    if (max < min) throw new Error('randomInt range invalid');
+    const r = rng ? rng() : Math.random();
+    return min + Math.floor(r * (max - min + 1));
+  }
+
+  function shuffleInPlace(items, rng) {
+    const rand = rng || Math.random;
+    for (let i = items.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(rand() * (i + 1));
+      [items[i], items[j]] = [items[j], items[i]];
+    }
+    return items;
+  }
+
+  function shuffled(items, rng) {
+    return shuffleInPlace(items.slice(), rng);
+  }
+
+  function normalizeSyncCode(input) {
+    return String(input || '').replace(/[\s-]+/g, '').toUpperCase();
+  }
+
+  function isValidSyncCode(input) {
+    const code = normalizeSyncCode(input);
+    return code.length === 16 && [...code].every((ch) => SYNC_ALPHABET.includes(ch));
+  }
+
+  function formatSyncCode(input) {
+    const code = normalizeSyncCode(input);
+    return code.replace(/(.{4})(?=.)/g, '$1-');
+  }
+
+  function generateSyncCode(length) {
+    const target = length || 16;
+    let code = '';
+    while (code.length < target) {
+      const bytes = randomBytes(target * 2);
+      for (const byte of bytes) {
+        if (byte < 256 - (256 % SYNC_ALPHABET.length)) {
+          code += SYNC_ALPHABET[byte % SYNC_ALPHABET.length];
+          if (code.length === target) break;
+        }
+      }
+    }
+    return code;
+  }
+
+  function combinations(items, k) {
+    const result = [];
+    const current = [];
+    function walk(start) {
+      if (current.length === k) {
+        result.push(current.slice());
+        return;
+      }
+      for (let i = start; i <= items.length - (k - current.length); i += 1) {
+        current.push(items[i]);
+        walk(i + 1);
+        current.pop();
+      }
+    }
+    walk(0);
+    return result;
+  }
+
+  function intervalsOverlap(a, b) {
+    return !(a.end <= b.start || b.end <= a.start);
+  }
+
+  function blankVariantKey(combo) {
+    return combo.slice().sort((a, b) => a.start - b.start).map((c) => c.key).join('|');
+  }
+
+  function chooseVariant(article, previous, rng) {
+    const rand = rng || Math.random;
+    const candidates = article.candidates || [];
+    if (candidates.length < 2) throw new Error(`法条 ${article.number} 可挖空点不足`);
+    const maxK = Math.min(4, candidates.length);
+
+    const allOptions = [];
+    for (let k = 2; k <= maxK; k += 1) {
+      for (const combo of combinations(candidates, k)) {
+        let overlap = false;
+        for (let i = 0; i < combo.length; i += 1) {
+          for (let j = i + 1; j < combo.length; j += 1) {
+            if (intervalsOverlap(combo[i], combo[j])) {
+              overlap = true;
+              break;
+            }
+          }
+          if (overlap) break;
+        }
+        if (!overlap) {
+          allOptions.push({ k, combo, key: blankVariantKey(combo) });
+        }
+      }
+    }
+
+    if (!allOptions.length) throw new Error(`法条 ${article.number} 无法生成题目`);
+
+    const previousKey = previous ? previous.variantKey : null;
+    const fresh = allOptions.filter((item) => item.key !== previousKey);
+    let pool = fresh.length ? fresh : allOptions;
+
+    if (previous && previous.blankCount && rand() < 0.65) {
+      const varied = pool.filter((item) => item.k !== previous.blankCount);
+      if (varied.length) pool = varied;
+    }
+
+    const picked = pool[randomInt(0, pool.length - 1, rand)];
+    const chosen = picked.combo.slice().sort((a, b) => a.start - b.start);
+    const blanks = chosen.map((c) => ({
+      key: c.key,
+      answer: c.answer,
+      options: shuffled(c.options || [c.answer], rand),
+      start: c.start,
+      end: c.end,
+    }));
+
+    return {
+      variantKey: blankVariantKey(chosen),
+      blankCount: blanks.length,
+      blanks,
+    };
+  }
+
+  function compareEvents(a, b) {
+    if (a.ts !== b.ts) return (Number(a.ts) || 0) - (Number(b.ts) || 0);
+    return String(a.id || '').localeCompare(String(b.id || ''));
+  }
+
+  function mergeEvents(existing, incoming) {
+    const map = new Map();
+    for (const event of existing || []) {
+      if (event && event.id) map.set(event.id, event);
+    }
+    for (const event of incoming || []) {
+      if (event && event.id && !map.has(event.id)) map.set(event.id, event);
+    }
+    return Array.from(map.values()).sort(compareEvents);
+  }
+
+  function emptyArticleStats() {
+    return {
+      attempts: 0,
+      correctAttempts: 0,
+      wrongAttempts: 0,
+      wrongBlankTotal: 0,
+      consecutiveCorrect: 0,
+      mastered: false,
+      practiced: false,
+      lastAttemptTs: 0,
+      lastWrongTs: 0,
+      blankErrors: {},
+      lastVariant: null,
+    };
+  }
+
+  function deriveStats(bank, events) {
+    const articles = (bank && bank.articles) || [];
+    const validNumbers = new Set(articles.map((a) => a.number));
+    const sorted = mergeEvents([], (events || []).filter((e) => e && validNumbers.has(Number(e.article))));
+    const byArticle = {};
+    for (const article of articles) byArticle[article.number] = emptyArticleStats();
+
+    let totalWrongBlank = 0;
+    for (const event of sorted) {
+      const number = Number(event.article);
+      const stats = byArticle[number];
+      const blanks = Array.isArray(event.blanks) ? event.blanks : [];
+      const allCorrect = typeof event.allCorrect === 'boolean'
+        ? event.allCorrect
+        : blanks.length > 0 && blanks.every((b) => b.correct === true);
+      const ts = Number(event.ts) || 0;
+
+      stats.attempts += 1;
+      stats.practiced = true;
+      if (ts > stats.lastAttemptTs) stats.lastAttemptTs = ts;
+
+      if (allCorrect) {
+        stats.correctAttempts += 1;
+        stats.consecutiveCorrect += 1;
+      } else {
+        stats.wrongAttempts += 1;
+        stats.consecutiveCorrect = 0;
+        if (ts > stats.lastWrongTs) stats.lastWrongTs = ts;
+      }
+
+      for (const blank of blanks) {
+        if (!blank || blank.correct === true) continue;
+        const key = String(blank.key || 'unknown');
+        const answer = String(blank.answer || '');
+        if (!stats.blankErrors[key]) {
+          stats.blankErrors[key] = { key, answer, count: 0, lastWrongTs: 0 };
+        }
+        stats.blankErrors[key].count += 1;
+        if (ts > stats.blankErrors[key].lastWrongTs) stats.blankErrors[key].lastWrongTs = ts;
+        stats.wrongBlankTotal += 1;
+        totalWrongBlank += 1;
+      }
+
+      stats.mastered = stats.consecutiveCorrect >= 2;
+      stats.lastVariant = {
+        variantKey: event.variantKey || '',
+        blankCount: blanks.length,
+      };
+    }
+
+    let practicedCount = 0;
+    let masteredCount = 0;
+    const wrongNumbers = [];
+    const chapterMap = new Map();
+    for (const chapter of (bank && bank.chapters) || []) {
+      chapterMap.set(chapter.index, {
+        index: chapter.index,
+        no: chapter.no,
+        title: chapter.title,
+        total: 0,
+        practiced: 0,
+        mastered: 0,
+        wrongArticles: 0,
+      });
+    }
+
+    for (const article of articles) {
+      const stats = byArticle[article.number];
+      if (stats.attempts > 0) practicedCount += 1;
+      if (stats.mastered) masteredCount += 1;
+      if (stats.wrongBlankTotal > 0) wrongNumbers.push(article.number);
+
+      stats.wrongPoints = Object.values(stats.blankErrors).sort((a, b) => {
+        if (b.count !== a.count) return b.count - a.count;
+        if (b.lastWrongTs !== a.lastWrongTs) return b.lastWrongTs - a.lastWrongTs;
+        return a.key.localeCompare(b.key);
+      });
+
+      const chapter = chapterMap.get(article.chapterIndex);
+      if (chapter) {
+        chapter.total += 1;
+        if (stats.practiced) chapter.practiced += 1;
+        if (stats.mastered) chapter.mastered += 1;
+        if (stats.wrongBlankTotal > 0) chapter.wrongArticles += 1;
+      }
+    }
+
+    wrongNumbers.sort((na, nb) => {
+      const a = byArticle[na];
+      const b = byArticle[nb];
+      if (b.wrongBlankTotal !== a.wrongBlankTotal) return b.wrongBlankTotal - a.wrongBlankTotal;
+      if (b.wrongAttempts !== a.wrongAttempts) return b.wrongAttempts - a.wrongAttempts;
+      if (b.lastWrongTs !== a.lastWrongTs) return b.lastWrongTs - a.lastWrongTs;
+      return na - nb;
+    });
+
+    return {
+      byArticle,
+      totalAttempts: sorted.length,
+      practicedCount,
+      masteredCount,
+      totalWrongBlank,
+      wrongArticleCount: wrongNumbers.length,
+      wrongNumbers,
+      chapters: Array.from(chapterMap.values()),
+      sortedEvents: sorted,
+    };
+  }
+
+  function weightedPick(numbers, weightFn, rng) {
+    if (!numbers.length) return null;
+    const rand = rng || Math.random;
+    const weights = numbers.map((n) => Math.max(0.0001, Number(weightFn(n)) || 0));
+    const total = weights.reduce((a, b) => a + b, 0);
+    let roll = rand() * total;
+    for (let i = 0; i < numbers.length; i += 1) {
+      roll -= weights[i];
+      if (roll <= 0) return numbers[i];
+    }
+    return numbers[numbers.length - 1];
+  }
+
+  function chooseInfiniteArticle(bank, stats, lastArticle, now, rng) {
+    const all = bank.articles.map((a) => a.number);
+    const pool = all.length > 1 ? all.filter((n) => n !== lastArticle) : all;
+    return weightedPick(pool, (n) => {
+      const s = stats.byArticle[n];
+      const days = s.lastAttemptTs ? Math.min(30, Math.max(0, (now - s.lastAttemptTs) / DAY_MS)) : 30;
+      return 1 + s.wrongBlankTotal * 3 + (s.mastered ? 0.2 : 1) + days * 0.5;
+    }, rng);
+  }
+
+  function chooseWrongArticle(bank, stats, lastArticle, now, rng) {
+    const all = stats.wrongNumbers.slice();
+    if (!all.length) return null;
+    const pool = all.length > 1 ? all.filter((n) => n !== lastArticle) : all;
+    return weightedPick(pool, (n) => {
+      const s = stats.byArticle[n];
+      const days = s.lastAttemptTs ? Math.min(30, Math.max(0, (now - s.lastAttemptTs) / DAY_MS)) : 30;
+      return 1 + s.wrongBlankTotal * 4 + s.wrongAttempts + days * 0.4;
+    }, rng);
+  }
+
+  function createSampleQueue(articleNumbers, count, rng) {
+    return shuffled(articleNumbers, rng).slice(0, count);
+  }
+
+  function createAnswerEvent(options) {
+    const article = options.article;
+    const variant = options.variant;
+    const selections = options.selections || {};
+    const blanks = variant.blanks.map((blank) => {
+      const chosen = selections[blank.key] == null ? '' : String(selections[blank.key]);
+      return {
+        key: blank.key,
+        answer: blank.answer,
+        chosen,
+        correct: chosen === blank.answer,
+      };
+    });
+    return {
+      id: uuid(),
+      v: 1,
+      article: article.number,
+      ts: options.ts || Date.now(),
+      device: options.deviceId || 'unknown',
+      session: options.sessionId || 'single',
+      mode: options.mode || 'infinite',
+      variantKey: variant.variantKey,
+      blanks,
+      allCorrect: blanks.length > 0 && blanks.every((b) => b.correct),
+    };
+  }
+
+  function validateBackupPayload(payload) {
+    if (!payload || typeof payload !== 'object') return { ok: false, error: '备份文件格式不正确' };
+    if (payload.format !== 'tort-review-backup') return { ok: false, error: '不是本程序的备份文件' };
+    if (!Array.isArray(payload.events)) return { ok: false, error: '备份文件缺少答题记录' };
+    const events = payload.events.filter((e) => {
+      if (!e || typeof e.id !== 'string' || e.id.length < 6) return false;
+      const n = Number(e.article);
+      if (!Number.isInteger(n) || n < 1164 || n > 1258) return false;
+      if (!Number.isFinite(Number(e.ts))) return false;
+      if (!Array.isArray(e.blanks) || e.blanks.length < 2 || e.blanks.length > 4) return false;
+      return e.blanks.every((b) => b && typeof b.key === 'string' && typeof b.answer === 'string');
+    });
+    if (events.length !== payload.events.length) {
+      return { ok: false, error: '备份文件中包含无法识别的答题记录' };
+    }
+    return { ok: true, events };
+  }
+
+  return {
+    SYNC_ALPHABET,
+    DAY_MS,
+    uuid,
+    randomInt,
+    shuffleInPlace,
+    shuffled,
+    normalizeSyncCode,
+    isValidSyncCode,
+    formatSyncCode,
+    generateSyncCode,
+    combinations,
+    intervalsOverlap,
+    chooseVariant,
+    compareEvents,
+    mergeEvents,
+    deriveStats,
+    weightedPick,
+    chooseInfiniteArticle,
+    chooseWrongArticle,
+    createSampleQueue,
+    createAnswerEvent,
+    validateBackupPayload,
+  };
+});
+
+  </script>
+  <script>
+window.TORT_QUESTION_BANK = {"meta": {"title": "侵权法法条复习助手", "law": "中华人民共和国民法典", "part": "第七编　侵权责任", "articleCount": 95, "version": "1.0.0"}, "chapters": [{"index": 1, "no": "第一章", "title": "一般规定"}, {"index": 2, "no": "第二章", "title": "损害赔偿"}, {"index": 3, "no": "第三章", "title": "责任主体的特殊规定"}, {"index": 4, "no": "第四章", "title": "产品责任"}, {"index": 5, "no": "第五章", "title": "机动车交通事故责任"}, {"index": 6, "no": "第六章", "title": "医疗损害责任"}, {"index": 7, "no": "第七章", "title": "环境污染和生态破坏责任"}, {"index": 8, "no": "第八章", "title": "高度危险责任"}, {"index": 9, "no": "第九章", "title": "饲养动物损害责任"}, {"index": 10, "no": "第十章", "title": "建筑物和物件损害责任"}], "articles": [{"number": 1164, "numberCn": "第一千一百六十四条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["本编调整因侵害民事权益产生的民事关系。"], "text": "本编调整因侵害民事权益产生的民事关系。", "candidates": [{"key": "1164-1", "answer": "本编", "options": ["本编", "本法", "本条例", "本编各章"], "start": 0, "end": 2, "occ": 1}, {"key": "1164-2", "answer": "调整", "options": ["调整", "规范", "保障", "惩罚"], "start": 2, "end": 4, "occ": 1}, {"key": "1164-3", "answer": "侵害民事权益", "options": ["侵害民事权益", "侵害民事权利", "违反民事义务", "妨害民事权利行使"], "start": 5, "end": 11, "occ": 1}, {"key": "1164-4", "answer": "民事关系", "options": ["民事关系", "行政关系", "刑事关系", "身份关系"], "start": 14, "end": 18, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1165, "numberCn": "第一千一百六十五条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。", "依照法律规定推定行为人有过错，其不能证明自己没有过错的，应当承担侵权责任。"], "text": "行为人因过错侵害他人民事权益造成损害的，应当承担侵权责任。\n依照法律规定推定行为人有过错，其不能证明自己没有过错的，应当承担侵权责任。", "candidates": [{"key": "1165-1", "answer": "过错", "options": ["过错", "故意", "重大过失", "无过错"], "start": 4, "end": 6, "occ": 1}, {"key": "1165-2", "answer": "推定", "options": ["推定", "认定", "视为", "拟制"], "start": 36, "end": 38, "occ": 1}, {"key": "1165-3", "answer": "不能证明自己没有过错", "options": ["不能证明自己没有过错", "不能证明自己有过错", "能够证明自己没有过错", "不能证明第三人有过错"], "start": 46, "end": 56, "occ": 1}, {"key": "1165-4", "answer": "应当承担侵权责任", "options": ["应当承担侵权责任", "应当承担违约责任", "应当承担行政责任", "不承担侵权责任"], "start": 20, "end": 28, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1166, "numberCn": "第一千一百六十六条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["行为人造成他人民事权益损害，不论行为人有无过错，法律规定应当承担侵权责任的，依照其规定。"], "text": "行为人造成他人民事权益损害，不论行为人有无过错，法律规定应当承担侵权责任的，依照其规定。", "candidates": [{"key": "1166-1", "answer": "有无过错", "options": ["有无过错", "有无故意", "是否重大过失", "是否违反义务"], "start": 19, "end": 23, "occ": 1}, {"key": "1166-2", "answer": "法律规定", "options": ["法律规定", "当事人约定", "行业惯例", "道德规范"], "start": 24, "end": 28, "occ": 1}, {"key": "1166-3", "answer": "应当承担侵权责任", "options": ["应当承担侵权责任", "应当承担违约责任", "可以不承担责任", "应当承担行政责任"], "start": 28, "end": 36, "occ": 1}, {"key": "1166-4", "answer": "依照其规定", "options": ["依照其规定", "参照其规定", "不承担责任", "由双方协商"], "start": 38, "end": 43, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1167, "numberCn": "第一千一百六十七条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["侵权行为危及他人人身、财产安全的，被侵权人有权请求侵权人承担停止侵害、排除妨碍、消除危险等侵权责任。"], "text": "侵权行为危及他人人身、财产安全的，被侵权人有权请求侵权人承担停止侵害、排除妨碍、消除危险等侵权责任。", "candidates": [{"key": "1167-1", "answer": "危及", "options": ["危及", "侵害", "妨碍", "损害"], "start": 4, "end": 6, "occ": 1}, {"key": "1167-2", "answer": "人身、财产安全", "options": ["人身、财产安全", "人身、财产安全以外的利益", "财产损失", "人身权益"], "start": 8, "end": 15, "occ": 1}, {"key": "1167-3", "answer": "停止侵害、排除妨碍、消除危险", "options": ["停止侵害、排除妨碍、消除危险", "赔偿损失、恢复原状、赔礼道歉", "停止侵害、赔偿损失、消除危险", "排除妨碍、恢复原状、赔偿损失"], "start": 30, "end": 44, "occ": 1}, {"key": "1167-4", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 45, "end": 49, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1168, "numberCn": "第一千一百六十八条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。"], "text": "二人以上共同实施侵权行为，造成他人损害的，应当承担连带责任。", "candidates": [{"key": "1168-1", "answer": "共同实施", "options": ["共同实施", "分别实施", "先后实施", "间接实施"], "start": 4, "end": 8, "occ": 1}, {"key": "1168-2", "answer": "造成他人损害", "options": ["造成他人损害", "造成自己损害", "危及他人安全", "仅造成财产损失"], "start": 13, "end": 19, "occ": 1}, {"key": "1168-3", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 25, "end": 29, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1169, "numberCn": "第一千一百六十九条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["教唆、帮助他人实施侵权行为的，应当与行为人承担连带责任。", "教唆、帮助无民事行为能力人、限制民事行为能力人实施侵权行为的，应当承担侵权责任；该无民事行为能力人、限制民事行为能力人的监护人未尽到监护职责的，应当承担相应的责任。"], "text": "教唆、帮助他人实施侵权行为的，应当与行为人承担连带责任。\n教唆、帮助无民事行为能力人、限制民事行为能力人实施侵权行为的，应当承担侵权责任；该无民事行为能力人、限制民事行为能力人的监护人未尽到监护职责的，应当承担相应的责任。", "candidates": [{"key": "1169-1", "answer": "教唆、帮助", "options": ["教唆、帮助", "引诱、胁迫", "指使、放任", "教唆、放任"], "start": 0, "end": 5, "occ": 1}, {"key": "1169-2", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 23, "end": 27, "occ": 1}, {"key": "1169-3", "answer": "监护职责", "options": ["监护职责", "教育职责", "管理职责", "注意义务"], "start": 95, "end": 99, "occ": 1}, {"key": "1169-4", "answer": "相应的责任", "options": ["相应的责任", "连带责任", "补充责任", "全部责任"], "start": 105, "end": 110, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1170, "numberCn": "第一千一百七十条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["二人以上实施危及他人人身、财产安全的行为，其中一人或者数人的行为造成他人损害，能够确定具体侵权人的，由侵权人承担责任；不能确定具体侵权人的，行为人承担连带责任。"], "text": "二人以上实施危及他人人身、财产安全的行为，其中一人或者数人的行为造成他人损害，能够确定具体侵权人的，由侵权人承担责任；不能确定具体侵权人的，行为人承担连带责任。", "candidates": [{"key": "1170-1", "answer": "危及他人人身、财产安全", "options": ["危及他人人身、财产安全", "损害他人人身、财产安全", "侵害他人民事权益", "妨碍他人行使权利"], "start": 6, "end": 17, "occ": 1}, {"key": "1170-2", "answer": "能够确定具体侵权人", "options": ["能够确定具体侵权人", "能够确定行为人有过错", "不能确定具体侵权人", "能够确定损害后果"], "start": 39, "end": 48, "occ": 1}, {"key": "1170-3", "answer": "由侵权人承担责任", "options": ["由侵权人承担责任", "由行为人承担连带责任", "由被侵权人自行承担", "由第三人承担补充责任"], "start": 50, "end": 58, "occ": 1}, {"key": "1170-4", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 75, "end": 79, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1171, "numberCn": "第一千一百七十一条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["二人以上分别实施侵权行为造成同一损害，每个人的侵权行为都足以造成全部损害的，行为人承担连带责任。"], "text": "二人以上分别实施侵权行为造成同一损害，每个人的侵权行为都足以造成全部损害的，行为人承担连带责任。", "candidates": [{"key": "1171-1", "answer": "分别实施", "options": ["分别实施", "共同实施", "共同故意实施", "先后实施"], "start": 4, "end": 8, "occ": 1}, {"key": "1171-2", "answer": "同一损害", "options": ["同一损害", "不同损害", "全部损害", "扩大损害"], "start": 14, "end": 18, "occ": 1}, {"key": "1171-3", "answer": "足以造成全部损害", "options": ["足以造成全部损害", "造成部分损害", "足以造成同一损害", "造成扩大损害"], "start": 28, "end": 36, "occ": 1}, {"key": "1171-4", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 43, "end": 47, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1172, "numberCn": "第一千一百七十二条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["二人以上分别实施侵权行为造成同一损害，能够确定责任大小的，各自承担相应的责任；难以确定责任大小的，平均承担责任。"], "text": "二人以上分别实施侵权行为造成同一损害，能够确定责任大小的，各自承担相应的责任；难以确定责任大小的，平均承担责任。", "candidates": [{"key": "1172-1", "answer": "分别实施", "options": ["分别实施", "共同实施", "共同故意实施", "先后实施"], "start": 4, "end": 8, "occ": 1}, {"key": "1172-2", "answer": "能够确定责任大小", "options": ["能够确定责任大小", "难以确定责任大小", "能够确定过错程度", "能够确定损害后果"], "start": 19, "end": 27, "occ": 1}, {"key": "1172-3", "answer": "相应的责任", "options": ["相应的责任", "连带责任", "补充责任", "全部责任"], "start": 33, "end": 38, "occ": 1}, {"key": "1172-4", "answer": "平均", "options": ["平均", "连带", "按份", "全部"], "start": 49, "end": 51, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1173, "numberCn": "第一千一百七十三条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。"], "text": "被侵权人对同一损害的发生或者扩大有过错的，可以减轻侵权人的责任。", "candidates": [{"key": "1173-1", "answer": "同一损害", "options": ["同一损害", "全部损害", "损害后果", "他人损害"], "start": 5, "end": 9, "occ": 1}, {"key": "1173-2", "answer": "发生或者扩大", "options": ["发生或者扩大", "发生或者避免", "造成或者扩大", "引发或者放任"], "start": 10, "end": 16, "occ": 1}, {"key": "1173-3", "answer": "过错", "options": ["过错", "故意", "重大过失", "无过错"], "start": 17, "end": 19, "occ": 1}, {"key": "1173-4", "answer": "可以减轻", "options": ["可以减轻", "应当免除", "可以免除", "应当加重"], "start": 21, "end": 25, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1174, "numberCn": "第一千一百七十四条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["损害是因受害人故意造成的，行为人不承担责任。"], "text": "损害是因受害人故意造成的，行为人不承担责任。", "candidates": [{"key": "1174-1", "answer": "受害人故意", "options": ["受害人故意", "第三人过错", "行为人故意", "受害人重大过失"], "start": 4, "end": 9, "occ": 1}, {"key": "1174-2", "answer": "不承担责任", "options": ["不承担责任", "减轻责任", "承担连带责任", "承担补充责任"], "start": 16, "end": 21, "occ": 1}, {"key": "1174-3", "answer": "行为人", "options": ["行为人", "受害人", "第三人", "被侵权人"], "start": 13, "end": 16, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1175, "numberCn": "第一千一百七十五条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["损害是因第三人造成的，第三人应当承担侵权责任。"], "text": "损害是因第三人造成的，第三人应当承担侵权责任。", "candidates": [{"key": "1175-1", "answer": "因第三人造成", "options": ["因第三人造成", "因受害人造成", "因行为人造成", "因不可抗力造成"], "start": 3, "end": 9, "occ": 1}, {"key": "1175-2", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 18, "end": 22, "occ": 1}, {"key": "1175-3", "answer": "应当承担", "options": ["应当承担", "可以承担", "不承担", "无须承担"], "start": 14, "end": 18, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1176, "numberCn": "第一千一百七十六条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["自愿参加具有一定风险的文体活动，因其他参加者的行为受到损害的，受害人不得请求其他参加者承担侵权责任；但是，其他参加者对损害的发生有故意或者重大过失的除外。", "活动组织者的责任适用本法第一千一百九十八条至第一千二百零一条的规定。"], "text": "自愿参加具有一定风险的文体活动，因其他参加者的行为受到损害的，受害人不得请求其他参加者承担侵权责任；但是，其他参加者对损害的发生有故意或者重大过失的除外。\n活动组织者的责任适用本法第一千一百九十八条至第一千二百零一条的规定。", "candidates": [{"key": "1176-1", "answer": "自愿参加", "options": ["自愿参加", "被组织参加", "被迫参加", "受邀观看"], "start": 0, "end": 4, "occ": 1}, {"key": "1176-2", "answer": "具有一定风险的文体活动", "options": ["具有一定风险的文体活动", "经营活动", "公益性活动", "群众性活动"], "start": 4, "end": 15, "occ": 1}, {"key": "1176-3", "answer": "不得请求", "options": ["不得请求", "可以请求", "应当请求", "有权请求"], "start": 34, "end": 38, "occ": 1}, {"key": "1176-4", "answer": "故意或者重大过失", "options": ["故意或者重大过失", "一般过失或者重大过失", "过错或者重大过失", "故意或者一般过失"], "start": 65, "end": 73, "occ": 1}, {"key": "1176-5", "answer": "活动组织者", "options": ["活动组织者", "活动参加者", "场所管理者", "其他参加者"], "start": 78, "end": 83, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1177, "numberCn": "第一千一百七十七条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["合法权益受到侵害，情况紧迫且不能及时获得国家机关保护，不立即采取措施将使其合法权益受到难以弥补的损害的，受害人可以在保护自己合法权益的必要范围内采取扣留侵权人的财物等合理措施；但是，应当立即请求有关国家机关处理。", "受害人采取的措施不当造成他人损害的，应当承担侵权责任。"], "text": "合法权益受到侵害，情况紧迫且不能及时获得国家机关保护，不立即采取措施将使其合法权益受到难以弥补的损害的，受害人可以在保护自己合法权益的必要范围内采取扣留侵权人的财物等合理措施；但是，应当立即请求有关国家机关处理。\n受害人采取的措施不当造成他人损害的，应当承担侵权责任。", "candidates": [{"key": "1177-1", "answer": "情况紧迫", "options": ["情况紧迫", "损害已经发生", "情况并不紧迫", "尚未造成损害"], "start": 9, "end": 13, "occ": 1}, {"key": "1177-2", "answer": "不能及时获得国家机关保护", "options": ["不能及时获得国家机关保护", "已经获得国家机关保护", "不愿意获得国家机关保护", "未向国家机关报告"], "start": 14, "end": 26, "occ": 1}, {"key": "1177-3", "answer": "难以弥补的损害", "options": ["难以弥补的损害", "一般财产损害", "已经确定的损害", "可以恢复的损害"], "start": 43, "end": 50, "occ": 1}, {"key": "1177-4", "answer": "必要范围", "options": ["必要范围", "任意范围", "全部财产范围", "超出必要限度"], "start": 67, "end": 71, "occ": 1}, {"key": "1177-5", "answer": "扣留侵权人的财物", "options": ["扣留侵权人的财物", "没收侵权人的财物", "毁损侵权人的财物", "限制侵权人的人身自由"], "start": 74, "end": 82, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1178, "numberCn": "第一千一百七十八条", "chapterIndex": 1, "chapterNo": "第一章", "chapterTitle": "一般规定", "paragraphs": ["本法和其他法律对不承担责任或者减轻责任的情形另有规定的，依照其规定。"], "text": "本法和其他法律对不承担责任或者减轻责任的情形另有规定的，依照其规定。", "candidates": [{"key": "1178-1", "answer": "本法和其他法律", "options": ["本法和其他法律", "本法", "其他法律", "行政法规和地方性法规"], "start": 0, "end": 7, "occ": 1}, {"key": "1178-2", "answer": "不承担责任或者减轻责任", "options": ["不承担责任或者减轻责任", "承担责任或者加重责任", "免除责任或者加重责任", "不承担责任或者免除责任"], "start": 8, "end": 19, "occ": 1}, {"key": "1178-3", "answer": "另有规定", "options": ["另有规定", "没有规定", "由当事人约定", "由行政机关决定"], "start": 22, "end": 26, "occ": 1}, {"key": "1178-4", "answer": "依照其规定", "options": ["依照其规定", "参照其规定", "不承担责任", "由双方协商"], "start": 28, "end": 33, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1179, "numberCn": "第一千一百七十九条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["侵害他人造成人身损害的，应当赔偿医疗费、护理费、交通费、营养费、住院伙食补助费等为治疗和康复支出的合理费用，以及因误工减少的收入。造成残疾的，还应当赔偿辅助器具费和残疾赔偿金；造成死亡的，还应当赔偿丧葬费和死亡赔偿金。"], "text": "侵害他人造成人身损害的，应当赔偿医疗费、护理费、交通费、营养费、住院伙食补助费等为治疗和康复支出的合理费用，以及因误工减少的收入。造成残疾的，还应当赔偿辅助器具费和残疾赔偿金；造成死亡的，还应当赔偿丧葬费和死亡赔偿金。", "candidates": [{"key": "1179-1", "answer": "人身损害", "options": ["人身损害", "财产损失", "精神损害", "严重精神损害"], "start": 6, "end": 10, "occ": 1}, {"key": "1179-2", "answer": "医疗费、护理费、交通费、营养费", "options": ["医疗费、护理费、交通费、营养费", "医疗费、护理费、误工费、营养费", "医疗费、交通费、营养费、残疾赔偿金", "护理费、交通费、精神损害赔偿、营养费"], "start": 16, "end": 31, "occ": 1}, {"key": "1179-3", "answer": "住院伙食补助费", "options": ["住院伙食补助费", "住宿费", "交通补贴", "营养补助费"], "start": 32, "end": 39, "occ": 1}, {"key": "1179-4", "answer": "因误工减少的收入", "options": ["因误工减少的收入", "因护理减少的收入", "因交通减少的收入", "因康复减少的收入"], "start": 56, "end": 64, "occ": 1}, {"key": "1179-5", "answer": "辅助器具费和残疾赔偿金", "options": ["辅助器具费和残疾赔偿金", "医疗费和残疾赔偿金", "护理费和辅助器具费", "残疾赔偿金和死亡赔偿金"], "start": 76, "end": 87, "occ": 1}, {"key": "1179-6", "answer": "丧葬费和死亡赔偿金", "options": ["丧葬费和死亡赔偿金", "丧葬费和残疾赔偿金", "死亡赔偿金和精神损害赔偿", "医疗费和死亡赔偿金"], "start": 99, "end": 108, "occ": 1}], "maxNonOverlapping": 6}, {"number": 1180, "numberCn": "第一千一百八十条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["因同一侵权行为造成多人死亡的，可以以相同数额确定死亡赔偿金。"], "text": "因同一侵权行为造成多人死亡的，可以以相同数额确定死亡赔偿金。", "candidates": [{"key": "1180-1", "answer": "同一侵权行为", "options": ["同一侵权行为", "不同侵权行为", "同一损害后果", "同一事故"], "start": 1, "end": 7, "occ": 1}, {"key": "1180-2", "answer": "多人死亡", "options": ["多人死亡", "一人死亡", "多人受伤", "多人残疾"], "start": 9, "end": 13, "occ": 1}, {"key": "1180-3", "answer": "可以", "options": ["应当", "可以", "不得", "无须"], "start": 15, "end": 17, "occ": 1}, {"key": "1180-4", "answer": "相同数额", "options": ["相同数额", "不同数额", "较低数额", "按年龄区分数额"], "start": 18, "end": 22, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1181, "numberCn": "第一千一百八十一条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["被侵权人死亡的，其近亲属有权请求侵权人承担侵权责任。被侵权人为组织，该组织分立、合并的，承继权利的组织有权请求侵权人承担侵权责任。", "被侵权人死亡的，支付被侵权人医疗费、丧葬费等合理费用的人有权请求侵权人赔偿费用，但是侵权人已经支付该费用的除外。"], "text": "被侵权人死亡的，其近亲属有权请求侵权人承担侵权责任。被侵权人为组织，该组织分立、合并的，承继权利的组织有权请求侵权人承担侵权责任。\n被侵权人死亡的，支付被侵权人医疗费、丧葬费等合理费用的人有权请求侵权人赔偿费用，但是侵权人已经支付该费用的除外。", "candidates": [{"key": "1181-1", "answer": "近亲属", "options": ["监护人", "近亲属", "受托人", "教育机构"], "start": 9, "end": 12, "occ": 1}, {"key": "1181-2", "answer": "分立、合并", "options": ["分立、合并", "成立、注销", "变更、解散", "合并、清算"], "start": 37, "end": 42, "occ": 1}, {"key": "1181-3", "answer": "承继权利的组织", "options": ["承继权利的组织", "原组织", "清算组织", "侵权人"], "start": 44, "end": 51, "occ": 1}, {"key": "1181-4", "answer": "医疗费、丧葬费等合理费用", "options": ["医疗费、丧葬费等合理费用", "医疗费、护理费等合理费用", "丧葬费、死亡赔偿金等费用", "交通费、营养费等合理费用"], "start": 80, "end": 92, "occ": 1}, {"key": "1181-5", "answer": "侵权人已经支付该费用", "options": ["侵权人已经支付该费用", "被侵权人已经支付该费用", "第三人已经支付该费用", "近亲属已经支付该费用"], "start": 108, "end": 118, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1182, "numberCn": "第一千一百八十二条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["侵害他人人身权益造成财产损失的，按照被侵权人因此受到的损失或者侵权人因此获得的利益赔偿；被侵权人因此受到的损失以及侵权人因此获得的利益难以确定，被侵权人和侵权人就赔偿数额协商不一致，向人民法院提起诉讼的，由人民法院根据实际情况确定赔偿数额。"], "text": "侵害他人人身权益造成财产损失的，按照被侵权人因此受到的损失或者侵权人因此获得的利益赔偿；被侵权人因此受到的损失以及侵权人因此获得的利益难以确定，被侵权人和侵权人就赔偿数额协商不一致，向人民法院提起诉讼的，由人民法院根据实际情况确定赔偿数额。", "candidates": [{"key": "1182-1", "answer": "人身权益", "options": ["人身权益", "财产权益", "人格尊严", "知识产权"], "start": 4, "end": 8, "occ": 1}, {"key": "1182-2", "answer": "财产损失", "options": ["人身损害", "财产损失", "精神损害", "严重精神损害"], "start": 10, "end": 14, "occ": 1}, {"key": "1182-3", "answer": "受到的损失或者侵权人因此获得的利益", "options": ["受到的损失或者侵权人因此获得的利益", "受到的损失或者侵权人因此获得的赔偿", "侵权人因此获得的利益或者被侵权人受到的损害", "受到的损失和侵权人因此获得的利益"], "start": 24, "end": 41, "occ": 1}, {"key": "1182-4", "answer": "难以确定", "options": ["难以确定", "能够确定", "明显过大", "协商一致"], "start": 67, "end": 71, "occ": 1}, {"key": "1182-5", "answer": "根据实际情况确定赔偿数额", "options": ["根据实际情况确定赔偿数额", "按照损失的一定比例确定赔偿数额", "直接按照侵权人获利确定赔偿数额", "驳回诉讼请求"], "start": 107, "end": 119, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1183, "numberCn": "第一千一百八十三条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["侵害自然人人身权益造成严重精神损害的，被侵权人有权请求精神损害赔偿。", "因故意或者重大过失侵害自然人具有人身意义的特定物造成严重精神损害的，被侵权人有权请求精神损害赔偿。"], "text": "侵害自然人人身权益造成严重精神损害的，被侵权人有权请求精神损害赔偿。\n因故意或者重大过失侵害自然人具有人身意义的特定物造成严重精神损害的，被侵权人有权请求精神损害赔偿。", "candidates": [{"key": "1183-1", "answer": "自然人", "options": ["自然人", "法人", "非法人组织", "行为人"], "start": 2, "end": 5, "occ": 1}, {"key": "1183-2", "answer": "严重精神损害", "options": ["严重精神损害", "一般精神损害", "严重财产损失", "精神痛苦"], "start": 11, "end": 17, "occ": 1}, {"key": "1183-3", "answer": "精神损害赔偿", "options": ["精神损害赔偿", "惩罚性赔偿", "残疾赔偿金", "死亡赔偿金"], "start": 27, "end": 33, "occ": 1}, {"key": "1183-4", "answer": "故意或者重大过失", "options": ["故意或者重大过失", "一般过失或者重大过失", "过错或者重大过失", "故意或者一般过失"], "start": 36, "end": 44, "occ": 1}, {"key": "1183-5", "answer": "具有人身意义的特定物", "options": ["具有人身意义的特定物", "一般财产", "具有财产价值的特定物", "不动产"], "start": 49, "end": 59, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1184, "numberCn": "第一千一百八十四条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["侵害他人财产的，财产损失按照损失发生时的市场价格或者其他合理方式计算。"], "text": "侵害他人财产的，财产损失按照损失发生时的市场价格或者其他合理方式计算。", "candidates": [{"key": "1184-1", "answer": "财产损失", "options": ["人身损害", "财产损失", "精神损害", "严重精神损害"], "start": 8, "end": 12, "occ": 1}, {"key": "1184-2", "answer": "损失发生时", "options": ["损失发生时", "侵权行为发生时", "发现损失时", "赔偿请求提出时"], "start": 14, "end": 19, "occ": 1}, {"key": "1184-3", "answer": "市场价格", "options": ["市场价格", "购买价格", "评估价格", "保险金额"], "start": 20, "end": 24, "occ": 1}, {"key": "1184-4", "answer": "其他合理方式", "options": ["其他合理方式", "固定比例方式", "双方约定方式", "行政机关指定方式"], "start": 26, "end": 32, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1185, "numberCn": "第一千一百八十五条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["故意侵害他人知识产权，情节严重的，被侵权人有权请求相应的惩罚性赔偿。"], "text": "故意侵害他人知识产权，情节严重的，被侵权人有权请求相应的惩罚性赔偿。", "candidates": [{"key": "1185-1", "answer": "故意", "options": ["过错", "故意", "重大过失", "无过错"], "start": 0, "end": 2, "occ": 1}, {"key": "1185-2", "answer": "知识产权", "options": ["知识产权", "人格权益", "物权", "债权"], "start": 6, "end": 10, "occ": 1}, {"key": "1185-3", "answer": "情节严重", "options": ["情节严重", "造成实际损失", "情节较轻", "造成严重后果"], "start": 11, "end": 15, "occ": 1}, {"key": "1185-4", "answer": "惩罚性赔偿", "options": ["惩罚性赔偿", "补偿性赔偿", "精神损害赔偿", "惩罚性违约金"], "start": 28, "end": 33, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1186, "numberCn": "第一千一百八十六条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["受害人和行为人对损害的发生都没有过错的，依照法律的规定由双方分担损失。"], "text": "受害人和行为人对损害的发生都没有过错的，依照法律的规定由双方分担损失。", "candidates": [{"key": "1186-1", "answer": "都没有过错", "options": ["都没有过错", "都有过错", "都没有故意", "一方有过错"], "start": 13, "end": 18, "occ": 1}, {"key": "1186-2", "answer": "依照法律的规定", "options": ["依照法律的规定", "依照当事人的约定", "依照公平原则", "依照道德规范"], "start": 20, "end": 27, "occ": 1}, {"key": "1186-3", "answer": "双方分担损失", "options": ["双方分担损失", "行为人承担全部责任", "受害人自行承担损失", "双方承担连带责任"], "start": 28, "end": 34, "occ": 1}, {"key": "1186-4", "answer": "受害人", "options": ["侵权人", "被侵权人", "第三人", "受害人"], "start": 0, "end": 3, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1187, "numberCn": "第一千一百八十七条", "chapterIndex": 2, "chapterNo": "第二章", "chapterTitle": "损害赔偿", "paragraphs": ["损害发生后，当事人可以协商赔偿费用的支付方式。协商不一致的，赔偿费用应当一次性支付；一次性支付确有困难的，可以分期支付，但是被侵权人有权请求提供相应的担保。"], "text": "损害发生后，当事人可以协商赔偿费用的支付方式。协商不一致的，赔偿费用应当一次性支付；一次性支付确有困难的，可以分期支付，但是被侵权人有权请求提供相应的担保。", "candidates": [{"key": "1187-1", "answer": "协商赔偿费用的支付方式", "options": ["协商赔偿费用的支付方式", "协商赔偿数额", "协商责任比例", "协商承担责任的方式"], "start": 11, "end": 22, "occ": 1}, {"key": "1187-2", "answer": "一次性支付", "options": ["一次性支付", "分期支付", "先期支付", "暂缓支付"], "start": 36, "end": 41, "occ": 1}, {"key": "1187-3", "answer": "确有困难", "options": ["确有困难", "双方同意", "数额较大", "超过诉讼时效"], "start": 47, "end": 51, "occ": 1}, {"key": "1187-4", "answer": "分期支付", "options": ["分期支付", "一次性支付", "暂缓支付", "部分支付"], "start": 55, "end": 59, "occ": 1}, {"key": "1187-5", "answer": "相应的担保", "options": ["相应的担保", "相应的保证", "相应的抵押", "相应的违约金"], "start": 72, "end": 77, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1188, "numberCn": "第一千一百八十八条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["无民事行为能力人、限制民事行为能力人造成他人损害的，由监护人承担侵权责任。监护人尽到监护职责的，可以减轻其侵权责任。", "有财产的无民事行为能力人、限制民事行为能力人造成他人损害的，从本人财产中支付赔偿费用；不足部分，由监护人赔偿。"], "text": "无民事行为能力人、限制民事行为能力人造成他人损害的，由监护人承担侵权责任。监护人尽到监护职责的，可以减轻其侵权责任。\n有财产的无民事行为能力人、限制民事行为能力人造成他人损害的，从本人财产中支付赔偿费用；不足部分，由监护人赔偿。", "candidates": [{"key": "1188-1", "answer": "监护人", "options": ["监护人", "近亲属", "受托人", "教育机构"], "start": 27, "end": 30, "occ": 1}, {"key": "1188-2", "answer": "尽到监护职责", "options": ["尽到监护职责", "尽到教育职责", "尽到管理职责", "尽到注意义务"], "start": 40, "end": 46, "occ": 1}, {"key": "1188-3", "answer": "可以减轻", "options": ["可以减轻", "应当免除", "应当减轻", "可以免除"], "start": 48, "end": 52, "occ": 1}, {"key": "1188-4", "answer": "从本人财产中支付赔偿费用", "options": ["从本人财产中支付赔偿费用", "由监护人承担全部赔偿费用", "由本人承担全部赔偿费用", "从监护人财产中支付赔偿费用"], "start": 89, "end": 101, "occ": 1}, {"key": "1188-5", "answer": "不足部分", "options": ["不足部分", "全部部分", "超出部分", "实际损失部分"], "start": 102, "end": 106, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1189, "numberCn": "第一千一百八十九条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["无民事行为能力人、限制民事行为能力人造成他人损害，监护人将监护职责委托给他人的，监护人应当承担侵权责任；受托人有过错的，承担相应的责任。"], "text": "无民事行为能力人、限制民事行为能力人造成他人损害，监护人将监护职责委托给他人的，监护人应当承担侵权责任；受托人有过错的，承担相应的责任。", "candidates": [{"key": "1189-1", "answer": "将监护职责委托给他人", "options": ["将监护职责委托给他人", "将监护职责全部转移给他人", "将教育职责委托给他人", "与被委托人共同监护"], "start": 28, "end": 38, "occ": 1}, {"key": "1189-2", "answer": "监护人应当承担侵权责任", "options": ["监护人应当承担侵权责任", "受托人应当承担侵权责任", "监护人不再承担责任", "受托人应当承担连带责任"], "start": 40, "end": 51, "occ": 1}, {"key": "1189-3", "answer": "受托人有过错", "options": ["受托人有过错", "受托人无过错", "监护人有过错", "受托人故意"], "start": 52, "end": 58, "occ": 1}, {"key": "1189-4", "answer": "相应的责任", "options": ["相应的责任", "连带责任", "全部责任", "补充责任"], "start": 62, "end": 67, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1190, "numberCn": "第一千一百九十条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["完全民事行为能力人对自己的行为暂时没有意识或者失去控制造成他人损害有过错的，应当承担侵权责任；没有过错的，根据行为人的经济状况对受害人适当补偿。", "完全民事行为能力人因醉酒、滥用麻醉药品或者精神药品对自己的行为暂时没有意识或者失去控制造成他人损害的，应当承担侵权责任。"], "text": "完全民事行为能力人对自己的行为暂时没有意识或者失去控制造成他人损害有过错的，应当承担侵权责任；没有过错的，根据行为人的经济状况对受害人适当补偿。\n完全民事行为能力人因醉酒、滥用麻醉药品或者精神药品对自己的行为暂时没有意识或者失去控制造成他人损害的，应当承担侵权责任。", "candidates": [{"key": "1190-1", "answer": "完全民事行为能力人", "options": ["完全民事行为能力人", "无民事行为能力人", "限制民事行为能力人", "监护人"], "start": 0, "end": 9, "occ": 1}, {"key": "1190-2", "answer": "暂时没有意识或者失去控制", "options": ["暂时没有意识或者失去控制", "永久丧失行为能力", "故意实施行为", "重大过失行为"], "start": 15, "end": 27, "occ": 1}, {"key": "1190-3", "answer": "有过错", "options": ["有过错", "无过错", "有故意", "有重大过失"], "start": 33, "end": 36, "occ": 1}, {"key": "1190-4", "answer": "根据行为人的经济状况对受害人适当补偿", "options": ["根据行为人的经济状况对受害人适当补偿", "由受害人自行承担损失", "由监护人承担全部赔偿责任", "根据受害人的要求全额赔偿"], "start": 53, "end": 71, "occ": 1}, {"key": "1190-5", "answer": "醉酒、滥用麻醉药品或者精神药品", "options": ["醉酒、滥用麻醉药品或者精神药品", "醉酒、自愿参加高风险活动", "滥用麻醉药品、故意自伤", "饮酒、服用处方药"], "start": 83, "end": 98, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1191, "numberCn": "第一千一百九十一条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["用人单位的工作人员因执行工作任务造成他人损害的，由用人单位承担侵权责任。用人单位承担侵权责任后，可以向有故意或者重大过失的工作人员追偿。", "劳务派遣期间，被派遣的工作人员因执行工作任务造成他人损害的，由接受劳务派遣的用工单位承担侵权责任；劳务派遣单位有过错的，承担相应的责任。"], "text": "用人单位的工作人员因执行工作任务造成他人损害的，由用人单位承担侵权责任。用人单位承担侵权责任后，可以向有故意或者重大过失的工作人员追偿。\n劳务派遣期间，被派遣的工作人员因执行工作任务造成他人损害的，由接受劳务派遣的用工单位承担侵权责任；劳务派遣单位有过错的，承担相应的责任。", "candidates": [{"key": "1191-1", "answer": "执行工作任务", "options": ["执行工作任务", "执行个人事务", "从事与工作无关的活动", "接受用人单位临时安排的非工作任务"], "start": 10, "end": 16, "occ": 1}, {"key": "1191-2", "answer": "用人单位承担侵权责任", "options": ["用人单位承担侵权责任", "工作人员承担侵权责任", "用人单位承担补充责任", "工作人员和用人单位承担连带责任"], "start": 25, "end": 35, "occ": 1}, {"key": "1191-3", "answer": "故意或者重大过失", "options": ["故意或者重大过失", "一般过失或者重大过失", "过错或者重大过失", "故意或者一般过失"], "start": 52, "end": 60, "occ": 1}, {"key": "1191-4", "answer": "接受劳务派遣的用工单位", "options": ["接受劳务派遣的用工单位", "劳务派遣单位", "用人单位", "工作人员"], "start": 100, "end": 111, "occ": 1}, {"key": "1191-5", "answer": "劳务派遣单位有过错", "options": ["劳务派遣单位有过错", "用工单位有过错", "接受劳务派遣的用工单位有过错", "工作人员有过错"], "start": 118, "end": 127, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1192, "numberCn": "第一千一百九十二条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["个人之间形成劳务关系，提供劳务一方因劳务造成他人损害的，由接受劳务一方承担侵权责任。接受劳务一方承担侵权责任后，可以向有故意或者重大过失的提供劳务一方追偿。提供劳务一方因劳务受到损害的，根据双方各自的过错承担相应的责任。", "提供劳务期间，因第三人的行为造成提供劳务一方损害的，提供劳务一方有权请求第三人承担侵权责任，也有权请求接受劳务一方给予补偿。接受劳务一方补偿后，可以向第三人追偿。"], "text": "个人之间形成劳务关系，提供劳务一方因劳务造成他人损害的，由接受劳务一方承担侵权责任。接受劳务一方承担侵权责任后，可以向有故意或者重大过失的提供劳务一方追偿。提供劳务一方因劳务受到损害的，根据双方各自的过错承担相应的责任。\n提供劳务期间，因第三人的行为造成提供劳务一方损害的，提供劳务一方有权请求第三人承担侵权责任，也有权请求接受劳务一方给予补偿。接受劳务一方补偿后，可以向第三人追偿。", "candidates": [{"key": "1192-1", "answer": "个人之间形成劳务关系", "options": ["个人之间形成劳务关系", "单位与个人形成劳动关系", "个人之间形成劳动关系", "承揽关系"], "start": 0, "end": 10, "occ": 1}, {"key": "1192-2", "answer": "接受劳务一方承担侵权责任", "options": ["接受劳务一方承担侵权责任", "提供劳务一方承担侵权责任", "接受劳务一方承担补充责任", "双方承担连带责任"], "start": 29, "end": 41, "occ": 1}, {"key": "1192-3", "answer": "有故意或者重大过失的提供劳务一方", "options": ["有故意或者重大过失的提供劳务一方", "有一般过失的提供劳务一方", "有过错的接受劳务一方", "有重大过失的第三人"], "start": 59, "end": 75, "occ": 1}, {"key": "1192-4", "answer": "根据双方各自的过错承担相应的责任", "options": ["根据双方各自的过错承担相应的责任", "由接受劳务一方承担全部责任", "由提供劳务一方自行承担损失", "由双方平均承担责任"], "start": 93, "end": 109, "occ": 1}, {"key": "1192-5", "answer": "有权请求接受劳务一方给予补偿", "options": ["有权请求接受劳务一方给予补偿", "无权请求接受劳务一方给予补偿", "有权请求接受劳务一方承担连带责任", "只能请求第三人承担侵权责任"], "start": 158, "end": 172, "occ": 1}, {"key": "1192-6", "answer": "向第三人追偿", "options": ["向第三人追偿", "向提供劳务一方追偿", "向接受劳务一方追偿", "不得追偿"], "start": 185, "end": 191, "occ": 1}], "maxNonOverlapping": 6}, {"number": 1193, "numberCn": "第一千一百九十三条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["承揽人在完成工作过程中造成第三人损害或者自己损害的，定作人不承担侵权责任。但是，定作人对定作、指示或者选任有过错的，应当承担相应的责任。"], "text": "承揽人在完成工作过程中造成第三人损害或者自己损害的，定作人不承担侵权责任。但是，定作人对定作、指示或者选任有过错的，应当承担相应的责任。", "candidates": [{"key": "1193-1", "answer": "承揽人", "options": ["承揽人", "定作人", "第三人", "用人单位"], "start": 0, "end": 3, "occ": 1}, {"key": "1193-2", "answer": "定作人不承担侵权责任", "options": ["定作人不承担侵权责任", "定作人承担全部侵权责任", "承揽人不承担责任", "定作人与承揽人承担连带责任"], "start": 26, "end": 36, "occ": 1}, {"key": "1193-3", "answer": "定作、指示或者选任", "options": ["定作、指示或者选任", "设计、指示或者监督", "定作、监督或者验收", "选任、培训或者管理"], "start": 44, "end": 53, "occ": 1}, {"key": "1193-4", "answer": "相应的责任", "options": ["相应的责任", "连带责任", "全部责任", "补充责任"], "start": 62, "end": 67, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1194, "numberCn": "第一千一百九十四条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["网络用户、网络服务提供者利用网络侵害他人民事权益的，应当承担侵权责任。法律另有规定的，依照其规定。"], "text": "网络用户、网络服务提供者利用网络侵害他人民事权益的，应当承担侵权责任。法律另有规定的，依照其规定。", "candidates": [{"key": "1194-1", "answer": "利用网络", "options": ["利用网络", "利用网络平台", "通过广播电视", "利用报刊媒体"], "start": 12, "end": 16, "occ": 1}, {"key": "1194-2", "answer": "侵害他人民事权益", "options": ["侵害他人民事权益", "损害他人民事权益", "侵害他人财产权益", "违反网络服务合同"], "start": 16, "end": 24, "occ": 1}, {"key": "1194-3", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 30, "end": 34, "occ": 1}, {"key": "1194-4", "answer": "法律另有规定", "options": ["法律另有规定", "当事人另有约定", "行政法规另有规定", "平台规则另有规定"], "start": 35, "end": 41, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1195, "numberCn": "第一千一百九十五条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["网络用户利用网络服务实施侵权行为的，权利人有权通知网络服务提供者采取删除、屏蔽、断开链接等必要措施。通知应当包括构成侵权的初步证据及权利人的真实身份信息。", "网络服务提供者接到通知后，应当及时将该通知转送相关网络用户，并根据构成侵权的初步证据和服务类型采取必要措施；未及时采取必要措施的，对损害的扩大部分与该网络用户承担连带责任。", "权利人因错误通知造成网络用户或者网络服务提供者损害的，应当承担侵权责任。法律另有规定的，依照其规定。"], "text": "网络用户利用网络服务实施侵权行为的，权利人有权通知网络服务提供者采取删除、屏蔽、断开链接等必要措施。通知应当包括构成侵权的初步证据及权利人的真实身份信息。\n网络服务提供者接到通知后，应当及时将该通知转送相关网络用户，并根据构成侵权的初步证据和服务类型采取必要措施；未及时采取必要措施的，对损害的扩大部分与该网络用户承担连带责任。\n权利人因错误通知造成网络用户或者网络服务提供者损害的，应当承担侵权责任。法律另有规定的，依照其规定。", "candidates": [{"key": "1195-1", "answer": "删除、屏蔽、断开链接", "options": ["删除、屏蔽、断开链接", "删除、修改、关闭账号", "屏蔽、断开链接、罚款", "警示、删除、暂停服务"], "start": 34, "end": 44, "occ": 1}, {"key": "1195-2", "answer": "构成侵权的初步证据及权利人的真实身份信息", "options": ["构成侵权的初步证据及权利人的真实身份信息", "侵权行为的最终证据及权利人的身份信息", "构成侵权的初步证据及网络用户的身份信息", "权利人遭受损害的证明材料"], "start": 56, "end": 76, "occ": 1}, {"key": "1195-3", "answer": "将该通知转送相关网络用户", "options": ["将该通知转送相关网络用户", "直接删除相关内容", "暂不处理该通知", "向有关部门报告该通知"], "start": 95, "end": 107, "occ": 1}, {"key": "1195-4", "answer": "损害的扩大部分", "options": ["损害的扩大部分", "全部损害", "实际损害", "直接损失"], "start": 144, "end": 151, "occ": 1}, {"key": "1195-5", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 159, "end": 163, "occ": 1}, {"key": "1195-6", "answer": "错误通知", "options": ["错误通知", "及时通知", "有效通知", "匿名通知"], "start": 169, "end": 173, "occ": 1}], "maxNonOverlapping": 6}, {"number": 1196, "numberCn": "第一千一百九十六条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["网络用户接到转送的通知后，可以向网络服务提供者提交不存在侵权行为的声明。声明应当包括不存在侵权行为的初步证据及网络用户的真实身份信息。", "网络服务提供者接到声明后，应当将该声明转送发出通知的权利人，并告知其可以向有关部门投诉或者向人民法院提起诉讼。网络服务提供者在转送声明到达权利人后的合理期限内，未收到权利人已经投诉或者提起诉讼通知的，应当及时终止所采取的措施。"], "text": "网络用户接到转送的通知后，可以向网络服务提供者提交不存在侵权行为的声明。声明应当包括不存在侵权行为的初步证据及网络用户的真实身份信息。\n网络服务提供者接到声明后，应当将该声明转送发出通知的权利人，并告知其可以向有关部门投诉或者向人民法院提起诉讼。网络服务提供者在转送声明到达权利人后的合理期限内，未收到权利人已经投诉或者提起诉讼通知的，应当及时终止所采取的措施。", "candidates": [{"key": "1196-1", "answer": "不存在侵权行为的声明", "options": ["不存在侵权行为的声明", "存在侵权行为的声明", "权利人的投诉声明", "网络服务提供者的说明"], "start": 25, "end": 35, "occ": 1}, {"key": "1196-2", "answer": "不存在侵权行为的初步证据及网络用户的真实身份信息", "options": ["不存在侵权行为的初步证据及网络用户的真实身份信息", "权利人的身份信息及权属证明", "构成侵权的初步证据及权利人的真实身份信息", "不存在损害后果的证明材料"], "start": 42, "end": 66, "occ": 1}, {"key": "1196-3", "answer": "转送发出通知的权利人", "options": ["转送发出通知的权利人", "通知相关网络用户", "提交有关部门处理", "直接删除声明"], "start": 87, "end": 97, "occ": 1}, {"key": "1196-4", "answer": "合理期限", "options": ["合理期限", "十五日", "三十日", "六十日"], "start": 142, "end": 146, "occ": 1}, {"key": "1196-5", "answer": "及时终止所采取的措施", "options": ["及时终止所采取的措施", "继续维持所采取的措施", "立即向法院起诉", "将声明转送网络用户"], "start": 170, "end": 180, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1197, "numberCn": "第一千一百九十七条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["网络服务提供者知道或者应当知道网络用户利用其网络服务侵害他人民事权益，未采取必要措施的，与该网络用户承担连带责任。"], "text": "网络服务提供者知道或者应当知道网络用户利用其网络服务侵害他人民事权益，未采取必要措施的，与该网络用户承担连带责任。", "candidates": [{"key": "1197-1", "answer": "网络服务提供者", "options": ["网络服务提供者", "网络用户", "权利人", "网络服务提供者的工作人员"], "start": 0, "end": 7, "occ": 1}, {"key": "1197-2", "answer": "知道或者应当知道", "options": ["知道或者应当知道", "不知道且不应当知道", "已经知道但未制止", "收到通知后知道"], "start": 7, "end": 15, "occ": 1}, {"key": "1197-3", "answer": "未采取必要措施", "options": ["未采取必要措施", "已经采取必要措施", "及时采取必要措施", "采取了部分措施"], "start": 35, "end": 42, "occ": 1}, {"key": "1197-4", "answer": "与该网络用户承担连带责任", "options": ["与该网络用户承担连带责任", "承担补充责任", "不承担责任", "承担相应的责任"], "start": 44, "end": 56, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1198, "numberCn": "第一千一百九十八条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["宾馆、商场、银行、车站、机场、体育场馆、娱乐场所等经营场所、公共场所的经营者、管理者或者群众性活动的组织者，未尽到安全保障义务，造成他人损害的，应当承担侵权责任。", "因第三人的行为造成他人损害的，由第三人承担侵权责任；经营者、管理者或者组织者未尽到安全保障义务的，承担相应的补充责任。经营者、管理者或者组织者承担补充责任后，可以向第三人追偿。"], "text": "宾馆、商场、银行、车站、机场、体育场馆、娱乐场所等经营场所、公共场所的经营者、管理者或者群众性活动的组织者，未尽到安全保障义务，造成他人损害的，应当承担侵权责任。\n因第三人的行为造成他人损害的，由第三人承担侵权责任；经营者、管理者或者组织者未尽到安全保障义务的，承担相应的补充责任。经营者、管理者或者组织者承担补充责任后，可以向第三人追偿。", "candidates": [{"key": "1198-1", "answer": "安全保障义务", "options": ["安全保障义务", "安全管理职责", "教育管理职责", "注意提醒义务"], "start": 57, "end": 63, "occ": 1}, {"key": "1198-2", "answer": "相应的补充责任", "options": ["相应的补充责任", "连带责任", "按份责任", "全部责任"], "start": 133, "end": 140, "occ": 1}, {"key": "1198-3", "answer": "向第三人追偿", "options": ["向第三人追偿", "向组织者追偿", "向经营者追偿", "不得追偿"], "start": 163, "end": 169, "occ": 1}, {"key": "1198-4", "answer": "第三人承担侵权责任", "options": ["第三人承担侵权责任", "经营者承担侵权责任", "组织者承担补充责任", "第三人承担补充责任"], "start": 98, "end": 107, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1199, "numberCn": "第一千一百九十九条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["无民事行为能力人在幼儿园、学校或者其他教育机构学习、生活期间受到人身损害的，幼儿园、学校或者其他教育机构应当承担侵权责任；但是，能够证明尽到教育、管理职责的，不承担侵权责任。"], "text": "无民事行为能力人在幼儿园、学校或者其他教育机构学习、生活期间受到人身损害的，幼儿园、学校或者其他教育机构应当承担侵权责任；但是，能够证明尽到教育、管理职责的，不承担侵权责任。", "candidates": [{"key": "1199-1", "answer": "无民事行为能力人", "options": ["无民事行为能力人", "限制民事行为能力人", "完全民事行为能力人", "未成年人"], "start": 0, "end": 8, "occ": 1}, {"key": "1199-2", "answer": "幼儿园、学校或者其他教育机构", "options": ["幼儿园、学校或者其他教育机构", "幼儿园或者学校", "教育机构以外的第三人", "监护人"], "start": 9, "end": 23, "occ": 1}, {"key": "1199-3", "answer": "教育、管理职责", "options": ["教育、管理职责", "安全保障义务", "监护职责", "注意义务"], "start": 70, "end": 77, "occ": 1}, {"key": "1199-4", "answer": "不承担侵权责任", "options": ["不承担侵权责任", "承担相应的补充责任", "承担连带责任", "减轻侵权责任"], "start": 79, "end": 86, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1200, "numberCn": "第一千二百条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["限制民事行为能力人在学校或者其他教育机构学习、生活期间受到人身损害，学校或者其他教育机构未尽到教育、管理职责的，应当承担侵权责任。"], "text": "限制民事行为能力人在学校或者其他教育机构学习、生活期间受到人身损害，学校或者其他教育机构未尽到教育、管理职责的，应当承担侵权责任。", "candidates": [{"key": "1200-1", "answer": "限制民事行为能力人", "options": ["限制民事行为能力人", "无民事行为能力人", "完全民事行为能力人", "学生的监护人"], "start": 0, "end": 9, "occ": 1}, {"key": "1200-2", "answer": "学习、生活期间", "options": ["学习、生活期间", "上课期间", "校园范围内", "学校组织的校外活动期间"], "start": 20, "end": 27, "occ": 1}, {"key": "1200-3", "answer": "未尽到教育、管理职责", "options": ["未尽到教育、管理职责", "尽到教育、管理职责", "未尽到安全保障义务", "未尽到监护职责"], "start": 44, "end": 54, "occ": 1}, {"key": "1200-4", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 60, "end": 64, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1201, "numberCn": "第一千二百零一条", "chapterIndex": 3, "chapterNo": "第三章", "chapterTitle": "责任主体的特殊规定", "paragraphs": ["无民事行为能力人或者限制民事行为能力人在幼儿园、学校或者其他教育机构学习、生活期间，受到幼儿园、学校或者其他教育机构以外的第三人人身损害的，由第三人承担侵权责任；幼儿园、学校或者其他教育机构未尽到管理职责的，承担相应的补充责任。幼儿园、学校或者其他教育机构承担补充责任后，可以向第三人追偿。"], "text": "无民事行为能力人或者限制民事行为能力人在幼儿园、学校或者其他教育机构学习、生活期间，受到幼儿园、学校或者其他教育机构以外的第三人人身损害的，由第三人承担侵权责任；幼儿园、学校或者其他教育机构未尽到管理职责的，承担相应的补充责任。幼儿园、学校或者其他教育机构承担补充责任后，可以向第三人追偿。", "candidates": [{"key": "1201-1", "answer": "幼儿园、学校或者其他教育机构以外的第三人", "options": ["幼儿园、学校或者其他教育机构以外的第三人", "幼儿园、学校或者其他教育机构", "学校工作人员", "其他学生"], "start": 44, "end": 64, "occ": 1}, {"key": "1201-2", "answer": "未尽到管理职责", "options": ["未尽到管理职责", "尽到管理职责", "未尽到教育、管理职责", "未尽到安全保障义务"], "start": 95, "end": 102, "occ": 1}, {"key": "1201-3", "answer": "相应的补充责任", "options": ["相应的补充责任", "连带责任", "按份责任", "全部责任"], "start": 106, "end": 113, "occ": 1}, {"key": "1201-4", "answer": "向第三人追偿", "options": ["向第三人追偿", "向教育机构追偿", "向监护人追偿", "不得追偿"], "start": 138, "end": 144, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1202, "numberCn": "第一千二百零二条", "chapterIndex": 4, "chapterNo": "第四章", "chapterTitle": "产品责任", "paragraphs": ["因产品存在缺陷造成他人损害的，生产者应当承担侵权责任。"], "text": "因产品存在缺陷造成他人损害的，生产者应当承担侵权责任。", "candidates": [{"key": "1202-1", "answer": "产品存在缺陷", "options": ["产品存在缺陷", "产品存在瑕疵", "产品未标明使用方法", "产品价格不合理"], "start": 1, "end": 7, "occ": 1}, {"key": "1202-2", "answer": "生产者", "options": ["生产者", "销售者", "运输者", "仓储者"], "start": 15, "end": 18, "occ": 1}, {"key": "1202-3", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 22, "end": 26, "occ": 1}, {"key": "1202-4", "answer": "应当承担", "options": ["应当承担", "可以承担", "不承担", "无须承担"], "start": 18, "end": 22, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1203, "numberCn": "第一千二百零三条", "chapterIndex": 4, "chapterNo": "第四章", "chapterTitle": "产品责任", "paragraphs": ["因产品存在缺陷造成他人损害的，被侵权人可以向产品的生产者请求赔偿，也可以向产品的销售者请求赔偿。", "产品缺陷由生产者造成的，销售者赔偿后，有权向生产者追偿。因销售者的过错使产品存在缺陷的，生产者赔偿后，有权向销售者追偿。"], "text": "因产品存在缺陷造成他人损害的，被侵权人可以向产品的生产者请求赔偿，也可以向产品的销售者请求赔偿。\n产品缺陷由生产者造成的，销售者赔偿后，有权向生产者追偿。因销售者的过错使产品存在缺陷的，生产者赔偿后，有权向销售者追偿。", "candidates": [{"key": "1203-1", "answer": "生产者请求赔偿", "options": ["生产者请求赔偿", "生产者请求修理", "销售者请求赔偿", "运输者请求赔偿"], "start": 25, "end": 32, "occ": 1}, {"key": "1203-2", "answer": "销售者请求赔偿", "options": ["销售者请求赔偿", "生产者请求赔偿", "销售者请求更换", "仓储者请求赔偿"], "start": 40, "end": 47, "occ": 1}, {"key": "1203-3", "answer": "销售者赔偿后，有权向生产者追偿", "options": ["销售者赔偿后，有权向生产者追偿", "生产者赔偿后，有权向销售者追偿", "销售者赔偿后，有权向运输者追偿", "被侵权人有权向生产者追偿"], "start": 61, "end": 76, "occ": 1}, {"key": "1203-4", "answer": "过错", "options": ["过错", "故意", "重大过失", "无过错"], "start": 82, "end": 84, "occ": 1}, {"key": "1203-5", "answer": "生产者赔偿后，有权向销售者追偿", "options": ["生产者赔偿后，有权向销售者追偿", "销售者赔偿后，有权向生产者追偿", "生产者赔偿后，有权向运输者追偿", "被侵权人有权向销售者追偿"], "start": 93, "end": 108, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1204, "numberCn": "第一千二百零四条", "chapterIndex": 4, "chapterNo": "第四章", "chapterTitle": "产品责任", "paragraphs": ["因运输者、仓储者等第三人的过错使产品存在缺陷，造成他人损害的，产品的生产者、销售者赔偿后，有权向第三人追偿。"], "text": "因运输者、仓储者等第三人的过错使产品存在缺陷，造成他人损害的，产品的生产者、销售者赔偿后，有权向第三人追偿。", "candidates": [{"key": "1204-1", "answer": "运输者、仓储者", "options": ["运输者、仓储者", "生产者、销售者", "销售者、运输者", "仓储者、供货者"], "start": 1, "end": 8, "occ": 1}, {"key": "1204-2", "answer": "过错", "options": ["过错", "故意", "重大过失", "无过错"], "start": 13, "end": 15, "occ": 1}, {"key": "1204-3", "answer": "生产者、销售者", "options": ["生产者、销售者", "生产者", "销售者", "第三人"], "start": 34, "end": 41, "occ": 1}, {"key": "1204-4", "answer": "向第三人追偿", "options": ["向第三人追偿", "向生产者追偿", "向销售者追偿", "不得追偿"], "start": 47, "end": 53, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1205, "numberCn": "第一千二百零五条", "chapterIndex": 4, "chapterNo": "第四章", "chapterTitle": "产品责任", "paragraphs": ["因产品缺陷危及他人人身、财产安全的，被侵权人有权请求生产者、销售者承担停止侵害、排除妨碍、消除危险等侵权责任。"], "text": "因产品缺陷危及他人人身、财产安全的，被侵权人有权请求生产者、销售者承担停止侵害、排除妨碍、消除危险等侵权责任。", "candidates": [{"key": "1205-1", "answer": "危及他人人身、财产安全", "options": ["危及他人人身、财产安全", "已经造成人身损害", "造成财产损失", "侵害他人民事权益"], "start": 5, "end": 16, "occ": 1}, {"key": "1205-2", "answer": "生产者、销售者", "options": ["生产者、销售者", "生产者", "销售者", "运输者、仓储者"], "start": 26, "end": 33, "occ": 1}, {"key": "1205-3", "answer": "停止侵害、排除妨碍、消除危险", "options": ["停止侵害、排除妨碍、消除危险", "赔偿损失、恢复原状、赔礼道歉", "停止侵害、赔偿损失、消除危险", "排除妨碍、恢复原状、赔偿损失"], "start": 35, "end": 49, "occ": 1}, {"key": "1205-4", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 50, "end": 54, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1206, "numberCn": "第一千二百零六条", "chapterIndex": 4, "chapterNo": "第四章", "chapterTitle": "产品责任", "paragraphs": ["产品投入流通后发现存在缺陷的，生产者、销售者应当及时采取停止销售、警示、召回等补救措施；未及时采取补救措施或者补救措施不力造成损害扩大的，对扩大的损害也应当承担侵权责任。", "依据前款规定采取召回措施的，生产者、销售者应当负担被侵权人因此支出的必要费用。"], "text": "产品投入流通后发现存在缺陷的，生产者、销售者应当及时采取停止销售、警示、召回等补救措施；未及时采取补救措施或者补救措施不力造成损害扩大的，对扩大的损害也应当承担侵权责任。\n依据前款规定采取召回措施的，生产者、销售者应当负担被侵权人因此支出的必要费用。", "candidates": [{"key": "1206-1", "answer": "停止销售、警示、召回", "options": ["停止销售、警示、召回", "停止生产、销毁、召回", "警示、修理、赔偿", "停止销售、赔偿、召回"], "start": 28, "end": 38, "occ": 1}, {"key": "1206-2", "answer": "补救措施不力", "options": ["补救措施不力", "补救措施及时", "未造成实际损害", "主动召回产品"], "start": 55, "end": 61, "occ": 1}, {"key": "1206-3", "answer": "扩大的损害", "options": ["扩大的损害", "全部损害", "原有损害", "直接损失"], "start": 70, "end": 75, "occ": 1}, {"key": "1206-4", "answer": "必要费用", "options": ["必要费用", "全部费用", "合理费用", "部分费用"], "start": 120, "end": 124, "occ": 1}, {"key": "1206-5", "answer": "生产者、销售者", "options": ["生产者、销售者", "生产者", "销售者", "运输者、仓储者"], "start": 15, "end": 22, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1207, "numberCn": "第一千二百零七条", "chapterIndex": 4, "chapterNo": "第四章", "chapterTitle": "产品责任", "paragraphs": ["明知产品存在缺陷仍然生产、销售，或者没有依据前条规定采取有效补救措施，造成他人死亡或者健康严重损害的，被侵权人有权请求相应的惩罚性赔偿。"], "text": "明知产品存在缺陷仍然生产、销售，或者没有依据前条规定采取有效补救措施，造成他人死亡或者健康严重损害的，被侵权人有权请求相应的惩罚性赔偿。", "candidates": [{"key": "1207-1", "answer": "明知", "options": ["明知", "应当知道", "不知道", "过失不知"], "start": 0, "end": 2, "occ": 1}, {"key": "1207-2", "answer": "仍然生产、销售", "options": ["仍然生产、销售", "停止生产、销售", "召回产品", "采取补救措施"], "start": 8, "end": 15, "occ": 1}, {"key": "1207-3", "answer": "死亡或者健康严重损害", "options": ["死亡或者健康严重损害", "财产损失", "一般人身损害", "死亡或者财产重大损失"], "start": 39, "end": 49, "occ": 1}, {"key": "1207-4", "answer": "惩罚性赔偿", "options": ["惩罚性赔偿", "补偿性赔偿", "精神损害赔偿", "残疾赔偿金"], "start": 62, "end": 67, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1208, "numberCn": "第一千二百零八条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["机动车发生交通事故造成损害的，依照道路交通安全法律和本法的有关规定承担赔偿责任。"], "text": "机动车发生交通事故造成损害的，依照道路交通安全法律和本法的有关规定承担赔偿责任。", "candidates": [{"key": "1208-1", "answer": "机动车发生交通事故", "options": ["机动车发生交通事故", "非机动车发生交通事故", "机动车买卖纠纷", "机动车产品质量纠纷"], "start": 0, "end": 9, "occ": 1}, {"key": "1208-2", "answer": "道路交通安全法律和本法", "options": ["道路交通安全法律和本法", "道路交通安全法律", "本法", "侵权责任编司法解释"], "start": 17, "end": 28, "occ": 1}, {"key": "1208-3", "answer": "赔偿责任", "options": ["赔偿责任", "连带责任", "补充责任", "按份责任"], "start": 35, "end": 39, "occ": 1}, {"key": "1208-4", "answer": "造成损害", "options": ["造成损害", "造成财产损失", "造成人身损害", "导致合同违约"], "start": 9, "end": 13, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1209, "numberCn": "第一千二百零九条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["因租赁、借用等情形机动车所有人、管理人与使用人不是同一人时，发生交通事故造成损害，属于该机动车一方责任的，由机动车使用人承担赔偿责任；机动车所有人、管理人对损害的发生有过错的，承担相应的赔偿责任。"], "text": "因租赁、借用等情形机动车所有人、管理人与使用人不是同一人时，发生交通事故造成损害，属于该机动车一方责任的，由机动车使用人承担赔偿责任；机动车所有人、管理人对损害的发生有过错的，承担相应的赔偿责任。", "candidates": [{"key": "1209-1", "answer": "租赁、借用", "options": ["租赁、借用", "买卖、赠与", "盗窃、抢劫", "挂靠经营"], "start": 1, "end": 6, "occ": 1}, {"key": "1209-2", "answer": "使用人承担赔偿责任", "options": ["使用人承担赔偿责任", "所有人承担赔偿责任", "管理人承担赔偿责任", "所有人和使用人承担连带责任"], "start": 57, "end": 66, "occ": 1}, {"key": "1209-3", "answer": "所有人、管理人对损害的发生有过错", "options": ["所有人、管理人对损害的发生有过错", "使用人对损害的发生有过错", "所有人、管理人对损害的发生没有过错", "使用人没有过错"], "start": 70, "end": 86, "occ": 1}, {"key": "1209-4", "answer": "相应的赔偿责任", "options": ["相应的赔偿责任", "连带责任", "补充责任", "全部责任"], "start": 90, "end": 97, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1210, "numberCn": "第一千二百一十条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["当事人之间已经以买卖或者其他方式转让并交付机动车但是未办理登记，发生交通事故造成损害，属于该机动车一方责任的，由受让人承担赔偿责任。"], "text": "当事人之间已经以买卖或者其他方式转让并交付机动车但是未办理登记，发生交通事故造成损害，属于该机动车一方责任的，由受让人承担赔偿责任。", "candidates": [{"key": "1210-1", "answer": "转让并交付", "options": ["转让并交付", "转让但未交付", "交付但未转让", "签订买卖合同但未交付"], "start": 16, "end": 21, "occ": 1}, {"key": "1210-2", "answer": "未办理登记", "options": ["未办理登记", "已经办理登记", "未办理保险", "未签订书面合同"], "start": 26, "end": 31, "occ": 1}, {"key": "1210-3", "answer": "受让人承担赔偿责任", "options": ["受让人承担赔偿责任", "转让人承担赔偿责任", "登记名义人承担赔偿责任", "受让人和转让人承担连带责任"], "start": 56, "end": 65, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1211, "numberCn": "第一千二百一十一条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["以挂靠形式从事道路运输经营活动的机动车，发生交通事故造成损害，属于该机动车一方责任的，由挂靠人和被挂靠人承担连带责任。"], "text": "以挂靠形式从事道路运输经营活动的机动车，发生交通事故造成损害，属于该机动车一方责任的，由挂靠人和被挂靠人承担连带责任。", "candidates": [{"key": "1211-1", "answer": "挂靠形式", "options": ["挂靠形式", "租赁形式", "借用形式", "买卖形式"], "start": 1, "end": 5, "occ": 1}, {"key": "1211-2", "answer": "挂靠人和被挂靠人", "options": ["挂靠人和被挂靠人", "实际使用人和所有人", "挂靠人和机动车使用人", "被挂靠人和保险人"], "start": 44, "end": 52, "occ": 1}, {"key": "1211-3", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 54, "end": 58, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1212, "numberCn": "第一千二百一十二条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["未经允许驾驶他人机动车，发生交通事故造成损害，属于该机动车一方责任的，由机动车使用人承担赔偿责任；机动车所有人、管理人对损害的发生有过错的，承担相应的赔偿责任，但是本章另有规定的除外。"], "text": "未经允许驾驶他人机动车，发生交通事故造成损害，属于该机动车一方责任的，由机动车使用人承担赔偿责任；机动车所有人、管理人对损害的发生有过错的，承担相应的赔偿责任，但是本章另有规定的除外。", "candidates": [{"key": "1212-1", "answer": "未经允许驾驶他人机动车", "options": ["未经允许驾驶他人机动车", "经所有人允许驾驶机动车", "租赁他人机动车", "借用他人机动车"], "start": 0, "end": 11, "occ": 1}, {"key": "1212-2", "answer": "机动车使用人承担赔偿责任", "options": ["机动车使用人承担赔偿责任", "机动车所有人承担赔偿责任", "机动车管理人承担赔偿责任", "机动车使用人和所有人承担连带责任"], "start": 36, "end": 48, "occ": 1}, {"key": "1212-3", "answer": "有过错的", "options": ["有过错的", "无过错的", "有故意的", "有重大过失的"], "start": 65, "end": 69, "occ": 1}, {"key": "1212-4", "answer": "相应的赔偿责任", "options": ["相应的赔偿责任", "连带责任", "补充责任", "全部责任"], "start": 72, "end": 79, "occ": 1}, {"key": "1212-5", "answer": "本章另有规定的除外", "options": ["本章另有规定的除外", "本法另有规定的除外", "本章没有规定的除外", "当事人另有约定的除外"], "start": 82, "end": 91, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1213, "numberCn": "第一千二百一十三条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["机动车发生交通事故造成损害，属于该机动车一方责任的，先由承保机动车强制保险的保险人在强制保险责任限额范围内予以赔偿；不足部分，由承保机动车商业保险的保险人按照保险合同的约定予以赔偿；仍然不足或者没有投保机动车商业保险的，由侵权人赔偿。"], "text": "机动车发生交通事故造成损害，属于该机动车一方责任的，先由承保机动车强制保险的保险人在强制保险责任限额范围内予以赔偿；不足部分，由承保机动车商业保险的保险人按照保险合同的约定予以赔偿；仍然不足或者没有投保机动车商业保险的，由侵权人赔偿。", "candidates": [{"key": "1213-1", "answer": "强制保险责任限额范围内", "options": ["强制保险责任限额范围内", "商业保险合同约定范围内", "全部损失范围内", "机动车价值范围内"], "start": 42, "end": 53, "occ": 1}, {"key": "1213-2", "answer": "商业保险的保险人", "options": ["商业保险的保险人", "强制保险的保险人", "侵权人", "道路交通事故社会救助基金"], "start": 69, "end": 77, "occ": 1}, {"key": "1213-3", "answer": "按照保险合同的约定", "options": ["按照保险合同的约定", "按照法律规定", "按照强制保险责任限额", "按照被侵权人的要求"], "start": 77, "end": 86, "occ": 1}, {"key": "1213-4", "answer": "侵权人赔偿", "options": ["侵权人赔偿", "保险人赔偿", "道路交通事故社会救助基金垫付", "被侵权人自行承担"], "start": 111, "end": 116, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1214, "numberCn": "第一千二百一十四条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["以买卖或者其他方式转让拼装或者已经达到报废标准的机动车，发生交通事故造成损害的，由转让人和受让人承担连带责任。"], "text": "以买卖或者其他方式转让拼装或者已经达到报废标准的机动车，发生交通事故造成损害的，由转让人和受让人承担连带责任。", "candidates": [{"key": "1214-1", "answer": "拼装或者已经达到报废标准", "options": ["拼装或者已经达到报废标准", "未经登记", "未投保商业保险", "存在质量缺陷"], "start": 11, "end": 23, "occ": 1}, {"key": "1214-2", "answer": "转让人和受让人", "options": ["转让人和受让人", "所有人和使用人", "实际使用人和管理人", "承保人和被保险人"], "start": 41, "end": 48, "occ": 1}, {"key": "1214-3", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 50, "end": 54, "occ": 1}, {"key": "1214-4", "answer": "买卖或者其他方式转让", "options": ["买卖或者其他方式转让", "租赁或者借用", "挂靠经营", "盗窃或者抢夺"], "start": 1, "end": 11, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1215, "numberCn": "第一千二百一十五条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["盗窃、抢劫或者抢夺的机动车发生交通事故造成损害的，由盗窃人、抢劫人或者抢夺人承担赔偿责任。盗窃人、抢劫人或者抢夺人与机动车使用人不是同一人，发生交通事故造成损害，属于该机动车一方责任的，由盗窃人、抢劫人或者抢夺人与机动车使用人承担连带责任。", "保险人在机动车强制保险责任限额范围内垫付抢救费用的，有权向交通事故责任人追偿。"], "text": "盗窃、抢劫或者抢夺的机动车发生交通事故造成损害的，由盗窃人、抢劫人或者抢夺人承担赔偿责任。盗窃人、抢劫人或者抢夺人与机动车使用人不是同一人，发生交通事故造成损害，属于该机动车一方责任的，由盗窃人、抢劫人或者抢夺人与机动车使用人承担连带责任。\n保险人在机动车强制保险责任限额范围内垫付抢救费用的，有权向交通事故责任人追偿。", "candidates": [{"key": "1215-1", "answer": "盗窃、抢劫或者抢夺", "options": ["盗窃、抢劫或者抢夺", "租赁、借用或者买卖", "盗窃、借用或者抢夺", "抢劫、抢夺或者挂靠"], "start": 0, "end": 9, "occ": 1}, {"key": "1215-2", "answer": "盗窃人、抢劫人或者抢夺人承担赔偿责任", "options": ["盗窃人、抢劫人或者抢夺人承担赔偿责任", "机动车所有人承担赔偿责任", "机动车使用人承担赔偿责任", "保险人承担赔偿责任"], "start": 26, "end": 44, "occ": 1}, {"key": "1215-3", "answer": "盗窃人、抢劫人或者抢夺人与机动车使用人承担连带责任", "options": ["盗窃人、抢劫人或者抢夺人与机动车使用人承担连带责任", "盗窃人、抢劫人或者抢夺人承担全部责任", "机动车使用人承担全部责任", "机动车所有人承担赔偿责任"], "start": 94, "end": 119, "occ": 1}, {"key": "1215-4", "answer": "垫付抢救费用", "options": ["垫付抢救费用", "先行赔偿死亡赔偿金", "支付全部维修费用", "承担连带赔偿责任"], "start": 139, "end": 145, "occ": 1}, {"key": "1215-5", "answer": "向交通事故责任人追偿", "options": ["向交通事故责任人追偿", "向被保险人追偿", "向机动车使用人追偿", "不得追偿"], "start": 149, "end": 159, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1216, "numberCn": "第一千二百一十六条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["机动车驾驶人发生交通事故后逃逸，该机动车参加强制保险的，由保险人在机动车强制保险责任限额范围内予以赔偿；机动车不明、该机动车未参加强制保险或者抢救费用超过机动车强制保险责任限额，需要支付被侵权人人身伤亡的抢救、丧葬等费用的，由道路交通事故社会救助基金垫付。道路交通事故社会救助基金垫付后，其管理机构有权向交通事故责任人追偿。"], "text": "机动车驾驶人发生交通事故后逃逸，该机动车参加强制保险的，由保险人在机动车强制保险责任限额范围内予以赔偿；机动车不明、该机动车未参加强制保险或者抢救费用超过机动车强制保险责任限额，需要支付被侵权人人身伤亡的抢救、丧葬等费用的，由道路交通事故社会救助基金垫付。道路交通事故社会救助基金垫付后，其管理机构有权向交通事故责任人追偿。", "candidates": [{"key": "1216-1", "answer": "逃逸", "options": ["逃逸", "醉酒驾驶", "无证驾驶", "未投保商业保险"], "start": 13, "end": 15, "occ": 1}, {"key": "1216-2", "answer": "保险人在机动车强制保险责任限额范围内予以赔偿", "options": ["保险人在机动车强制保险责任限额范围内予以赔偿", "侵权人在机动车强制保险责任限额范围内予以赔偿", "道路交通事故社会救助基金在强制保险责任限额范围内予以垫付", "机动车所有人在强制保险责任限额范围内予以赔偿"], "start": 29, "end": 51, "occ": 1}, {"key": "1216-3", "answer": "道路交通事故社会救助基金", "options": ["道路交通事故社会救助基金", "承保商业保险的保险人", "承保强制保险的保险人", "侵权人所在单位"], "start": 113, "end": 125, "occ": 1}, {"key": "1216-4", "answer": "抢救、丧葬等费用", "options": ["抢救、丧葬等费用", "死亡赔偿金", "残疾赔偿金", "误工费"], "start": 102, "end": 110, "occ": 1}, {"key": "1216-5", "answer": "向交通事故责任人追偿", "options": ["向交通事故责任人追偿", "向保险人追偿", "向机动车所有人追偿", "不得追偿"], "start": 151, "end": 161, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1217, "numberCn": "第一千二百一十七条", "chapterIndex": 5, "chapterNo": "第五章", "chapterTitle": "机动车交通事故责任", "paragraphs": ["非营运机动车发生交通事故造成无偿搭乘人损害，属于该机动车一方责任的，应当减轻其赔偿责任，但是机动车使用人有故意或者重大过失的除外。"], "text": "非营运机动车发生交通事故造成无偿搭乘人损害，属于该机动车一方责任的，应当减轻其赔偿责任，但是机动车使用人有故意或者重大过失的除外。", "candidates": [{"key": "1217-1", "answer": "非营运机动车", "options": ["非营运机动车", "营运机动车", "租赁机动车", "借用机动车"], "start": 0, "end": 6, "occ": 1}, {"key": "1217-2", "answer": "无偿搭乘人", "options": ["无偿搭乘人", "有偿乘客", "行人", "其他机动车驾驶人"], "start": 14, "end": 19, "occ": 1}, {"key": "1217-3", "answer": "应当减轻", "options": ["应当减轻", "可以减轻", "应当免除", "不承担责任"], "start": 34, "end": 38, "occ": 1}, {"key": "1217-4", "answer": "故意或者重大过失", "options": ["故意或者重大过失", "一般过失或者重大过失", "故意或者一般过失", "过错或者重大过失"], "start": 53, "end": 61, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1218, "numberCn": "第一千二百一十八条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["患者在诊疗活动中受到损害，医疗机构或者其医务人员有过错的，由医疗机构承担赔偿责任。"], "text": "患者在诊疗活动中受到损害，医疗机构或者其医务人员有过错的，由医疗机构承担赔偿责任。", "candidates": [{"key": "1218-1", "answer": "诊疗活动", "options": ["诊疗活动", "就医过程", "医疗产品买卖", "健康管理咨询"], "start": 3, "end": 7, "occ": 1}, {"key": "1218-2", "answer": "过错", "options": ["过错", "故意", "重大过失", "无过错"], "start": 25, "end": 27, "occ": 1}, {"key": "1218-3", "answer": "医疗机构承担赔偿责任", "options": ["医疗机构承担赔偿责任", "医务人员承担赔偿责任", "医疗机构和医务人员承担连带责任", "患者自行承担损失"], "start": 30, "end": 40, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1219, "numberCn": "第一千二百一十九条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["医务人员在诊疗活动中应当向患者说明病情和医疗措施。需要实施手术、特殊检查、特殊治疗的，医务人员应当及时向患者具体说明医疗风险、替代医疗方案等情况，并取得其明确同意；不能或者不宜向患者说明的，应当向患者的近亲属说明，并取得其明确同意。", "医务人员未尽到前款义务，造成患者损害的，医疗机构应当承担赔偿责任。"], "text": "医务人员在诊疗活动中应当向患者说明病情和医疗措施。需要实施手术、特殊检查、特殊治疗的，医务人员应当及时向患者具体说明医疗风险、替代医疗方案等情况，并取得其明确同意；不能或者不宜向患者说明的，应当向患者的近亲属说明，并取得其明确同意。\n医务人员未尽到前款义务，造成患者损害的，医疗机构应当承担赔偿责任。", "candidates": [{"key": "1219-1", "answer": "病情和医疗措施", "options": ["病情和医疗措施", "医疗风险和替代方案", "费用和预后", "护理和康复措施"], "start": 17, "end": 24, "occ": 1}, {"key": "1219-2", "answer": "医疗风险、替代医疗方案", "options": ["医疗风险、替代医疗方案", "病情程度、治疗方案", "手术费用、康复方案", "医疗过错、损害后果"], "start": 58, "end": 69, "occ": 1}, {"key": "1219-3", "answer": "明确同意", "options": ["明确同意", "口头同意", "推定同意", "事后同意"], "start": 77, "end": 81, "occ": 1}, {"key": "1219-4", "answer": "近亲属", "options": ["监护人", "近亲属", "受托人", "教育机构"], "start": 101, "end": 104, "occ": 1}, {"key": "1219-5", "answer": "医疗机构应当承担赔偿责任", "options": ["医疗机构应当承担赔偿责任", "医务人员承担赔偿责任", "医疗机构承担补充责任", "患者自行承担损失"], "start": 137, "end": 149, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1220, "numberCn": "第一千二百二十条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["因抢救生命垂危的患者等紧急情况，不能取得患者或者其近亲属意见的，经医疗机构负责人或者授权的负责人批准，可以立即实施相应的医疗措施。"], "text": "因抢救生命垂危的患者等紧急情况，不能取得患者或者其近亲属意见的，经医疗机构负责人或者授权的负责人批准，可以立即实施相应的医疗措施。", "candidates": [{"key": "1220-1", "answer": "生命垂危", "options": ["生命垂危", "病情较重", "需要住院", "需要进行特殊检查"], "start": 3, "end": 7, "occ": 1}, {"key": "1220-2", "answer": "不能取得患者或者其近亲属意见", "options": ["不能取得患者或者其近亲属意见", "患者明确拒绝", "近亲属明确拒绝", "医疗机构不同意"], "start": 16, "end": 30, "occ": 1}, {"key": "1220-3", "answer": "医疗机构负责人或者授权的负责人批准", "options": ["医疗机构负责人或者授权的负责人批准", "主治医师决定", "医务人员集体讨论", "卫生行政部门批准"], "start": 33, "end": 50, "occ": 1}, {"key": "1220-4", "answer": "可以立即实施", "options": ["可以立即实施", "应当立即实施", "不得立即实施", "须等待家属同意后实施"], "start": 51, "end": 57, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1221, "numberCn": "第一千二百二十一条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["医务人员在诊疗活动中未尽到与当时的医疗水平相应的诊疗义务，造成患者损害的，医疗机构应当承担赔偿责任。"], "text": "医务人员在诊疗活动中未尽到与当时的医疗水平相应的诊疗义务，造成患者损害的，医疗机构应当承担赔偿责任。", "candidates": [{"key": "1221-1", "answer": "当时的医疗水平", "options": ["当时的医疗水平", "医院现有设备水平", "医生个人执业经验", "我国最高医疗水平"], "start": 14, "end": 21, "occ": 1}, {"key": "1221-2", "answer": "诊疗义务", "options": ["诊疗义务", "注意义务", "安全保障义务", "说明义务"], "start": 24, "end": 28, "occ": 1}, {"key": "1221-3", "answer": "医疗机构应当承担赔偿责任", "options": ["医疗机构应当承担赔偿责任", "医务人员承担赔偿责任", "医疗机构承担补充责任", "患者自行承担损失"], "start": 37, "end": 49, "occ": 1}, {"key": "1221-4", "answer": "造成患者损害", "options": ["造成患者损害", "造成患者财产损失", "未造成损害", "造成医务人员损害"], "start": 29, "end": 35, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1222, "numberCn": "第一千二百二十二条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["患者在诊疗活动中受到损害，有下列情形之一的，推定医疗机构有过错：", "（一）违反法律、行政法规、规章以及其他有关诊疗规范的规定；", "（二）隐匿或者拒绝提供与纠纷有关的病历资料；", "（三）遗失、伪造、篡改或者违法销毁病历资料。"], "text": "患者在诊疗活动中受到损害，有下列情形之一的，推定医疗机构有过错：\n（一）违反法律、行政法规、规章以及其他有关诊疗规范的规定；\n（二）隐匿或者拒绝提供与纠纷有关的病历资料；\n（三）遗失、伪造、篡改或者违法销毁病历资料。", "candidates": [{"key": "1222-1", "answer": "推定", "options": ["推定", "认定", "视为", "拟制"], "start": 22, "end": 24, "occ": 1}, {"key": "1222-2", "answer": "隐匿或者拒绝提供", "options": ["隐匿或者拒绝提供", "提供或者复制", "遗失或者篡改", "伪造或者销毁"], "start": 66, "end": 74, "occ": 1}, {"key": "1222-3", "answer": "遗失、伪造、篡改或者违法销毁", "options": ["遗失、伪造、篡改或者违法销毁", "隐匿、拒绝提供或者篡改", "遗失、伪造或者合法销毁", "篡改、合法销毁或者隐匿"], "start": 89, "end": 103, "occ": 1}, {"key": "1222-4", "answer": "与纠纷有关的病历资料", "options": ["与纠纷有关的病历资料", "全部病历资料", "与纠纷无关的病历资料", "患者个人身份信息"], "start": 74, "end": 84, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1223, "numberCn": "第一千二百二十三条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["因药品、消毒产品、医疗器械的缺陷，或者输入不合格的血液造成患者损害的，患者可以向药品上市许可持有人、生产者、血液提供机构请求赔偿，也可以向医疗机构请求赔偿。患者向医疗机构请求赔偿的，医疗机构赔偿后，有权向负有责任的药品上市许可持有人、生产者、血液提供机构追偿。"], "text": "因药品、消毒产品、医疗器械的缺陷，或者输入不合格的血液造成患者损害的，患者可以向药品上市许可持有人、生产者、血液提供机构请求赔偿，也可以向医疗机构请求赔偿。患者向医疗机构请求赔偿的，医疗机构赔偿后，有权向负有责任的药品上市许可持有人、生产者、血液提供机构追偿。", "candidates": [{"key": "1223-1", "answer": "药品、消毒产品、医疗器械", "options": ["药品、消毒产品、医疗器械", "药品、保健品、医疗器械", "药品、消毒产品、血液制品", "食品、消毒产品、医疗器械"], "start": 1, "end": 13, "occ": 1}, {"key": "1223-2", "answer": "不合格的血液", "options": ["不合格的血液", "未经检验的血液", "来源不明的血液", "合格的血液"], "start": 21, "end": 27, "occ": 1}, {"key": "1223-3", "answer": "药品上市许可持有人、生产者、血液提供机构", "options": ["药品上市许可持有人、生产者、血液提供机构", "药品上市许可持有人、销售者、血液提供机构", "生产者、销售者、医疗机构", "药品上市许可持有人、生产者、医疗机构"], "start": 40, "end": 60, "occ": 1}, {"key": "1223-4", "answer": "向医疗机构请求赔偿", "options": ["向医疗机构请求赔偿", "向生产者请求赔偿", "向血液提供机构请求赔偿", "向药品上市许可持有人请求赔偿"], "start": 68, "end": 77, "occ": 1}, {"key": "1223-5", "answer": "向负有责任的药品上市许可持有人、生产者、血液提供机构追偿", "options": ["向负有责任的药品上市许可持有人、生产者、血液提供机构追偿", "向医疗机构追偿", "向药品上市许可持有人、生产者、销售者追偿", "不得追偿"], "start": 101, "end": 129, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1224, "numberCn": "第一千二百二十四条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["患者在诊疗活动中受到损害，有下列情形之一的，医疗机构不承担赔偿责任：", "（一）患者或者其近亲属不配合医疗机构进行符合诊疗规范的诊疗；", "（二）医务人员在抢救生命垂危的患者等紧急情况下已经尽到合理诊疗义务；", "（三）限于当时的医疗水平难以诊疗。", "前款第一项情形中，医疗机构或者其医务人员也有过错的，应当承担相应的赔偿责任。"], "text": "患者在诊疗活动中受到损害，有下列情形之一的，医疗机构不承担赔偿责任：\n（一）患者或者其近亲属不配合医疗机构进行符合诊疗规范的诊疗；\n（二）医务人员在抢救生命垂危的患者等紧急情况下已经尽到合理诊疗义务；\n（三）限于当时的医疗水平难以诊疗。\n前款第一项情形中，医疗机构或者其医务人员也有过错的，应当承担相应的赔偿责任。", "candidates": [{"key": "1224-1", "answer": "不承担赔偿责任", "options": ["不承担赔偿责任", "承担全部赔偿责任", "承担相应的赔偿责任", "承担补充责任"], "start": 26, "end": 33, "occ": 1}, {"key": "1224-2", "answer": "符合诊疗规范", "options": ["符合诊疗规范", "符合医疗机构内部规定", "符合患者自身要求", "符合当时医疗水平"], "start": 55, "end": 61, "occ": 1}, {"key": "1224-3", "answer": "已经尽到合理诊疗义务", "options": ["已经尽到合理诊疗义务", "尚未尽到合理诊疗义务", "已经尽到教育、管理职责", "已经取得患者明确同意"], "start": 89, "end": 99, "occ": 1}, {"key": "1224-4", "answer": "限于当时的医疗水平难以诊疗", "options": ["限于当时的医疗水平难以诊疗", "限于患者经济条件无法诊疗", "限于医疗机构设备条件难以诊疗", "限于医务人员个人经验难以诊疗"], "start": 104, "end": 117, "occ": 1}, {"key": "1224-5", "answer": "也有过错的", "options": ["也有过错的", "没有过错的", "有重大过失的", "故意造成损害的"], "start": 139, "end": 144, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1225, "numberCn": "第一千二百二十五条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["医疗机构及其医务人员应当按照规定填写并妥善保管住院志、医嘱单、检验报告、手术及麻醉记录、病理资料、护理记录等病历资料。", "患者要求查阅、复制前款规定的病历资料的，医疗机构应当及时提供。"], "text": "医疗机构及其医务人员应当按照规定填写并妥善保管住院志、医嘱单、检验报告、手术及麻醉记录、病理资料、护理记录等病历资料。\n患者要求查阅、复制前款规定的病历资料的，医疗机构应当及时提供。", "candidates": [{"key": "1225-1", "answer": "填写并妥善保管", "options": ["填写并妥善保管", "填写并自行保存", "如实记录并公开", "审查并封存"], "start": 16, "end": 23, "occ": 1}, {"key": "1225-2", "answer": "住院志、医嘱单、检验报告、手术及麻醉记录、病理资料、护理记录", "options": ["住院志、医嘱单、检验报告、手术及麻醉记录、病理资料、护理记录", "住院志、医嘱单、检验报告、手术记录、病理资料、出院记录", "住院志、医嘱单、检验报告、麻醉记录、护理记录、影像资料", "住院志、医嘱单、检验报告、病理资料、病程记录、护理记录"], "start": 23, "end": 53, "occ": 1}, {"key": "1225-3", "answer": "查阅、复制", "options": ["查阅、复制", "查阅、修改", "复制、公开", "封存、销毁"], "start": 64, "end": 69, "occ": 1}, {"key": "1225-4", "answer": "及时提供", "options": ["及时提供", "拒绝提供", "有偿提供", "经审批后提供"], "start": 86, "end": 90, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1226, "numberCn": "第一千二百二十六条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["医疗机构及其医务人员应当对患者的隐私和个人信息保密。泄露患者的隐私和个人信息，或者未经患者同意公开其病历资料的，应当承担侵权责任。"], "text": "医疗机构及其医务人员应当对患者的隐私和个人信息保密。泄露患者的隐私和个人信息，或者未经患者同意公开其病历资料的，应当承担侵权责任。", "candidates": [{"key": "1226-1", "answer": "隐私和个人信息保密", "options": ["隐私和个人信息保密", "隐私和个人信息进行公开", "病历资料进行保管", "健康信息进行共享"], "start": 16, "end": 25, "occ": 1}, {"key": "1226-2", "answer": "泄露患者的隐私和个人信息", "options": ["泄露患者的隐私和个人信息", "依法提供患者的病历资料", "经患者同意公开病历资料", "保护患者隐私和个人信息"], "start": 26, "end": 38, "occ": 1}, {"key": "1226-3", "answer": "未经患者同意公开其病历资料", "options": ["未经患者同意公开其病历资料", "经患者同意公开其病历资料", "依法向患者本人提供病历资料", "未经患者同意查阅其病历资料"], "start": 41, "end": 54, "occ": 1}, {"key": "1226-4", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 60, "end": 64, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1227, "numberCn": "第一千二百二十七条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["医疗机构及其医务人员不得违反诊疗规范实施不必要的检查。"], "text": "医疗机构及其医务人员不得违反诊疗规范实施不必要的检查。", "candidates": [{"key": "1227-1", "answer": "医疗机构及其医务人员", "options": ["医疗机构及其医务人员", "医疗机构", "医务人员", "卫生行政部门"], "start": 0, "end": 10, "occ": 1}, {"key": "1227-2", "answer": "不得", "options": ["应当", "可以", "不得", "无须"], "start": 10, "end": 12, "occ": 1}, {"key": "1227-3", "answer": "违反诊疗规范", "options": ["违反诊疗规范", "依照患者要求", "经过患者同意", "按照收费标准"], "start": 12, "end": 18, "occ": 1}, {"key": "1227-4", "answer": "不必要的检查", "options": ["不必要的检查", "必要检查", "特殊检查", "全面检查"], "start": 20, "end": 26, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1228, "numberCn": "第一千二百二十八条", "chapterIndex": 6, "chapterNo": "第六章", "chapterTitle": "医疗损害责任", "paragraphs": ["医疗机构及其医务人员的合法权益受法律保护。", "干扰医疗秩序，妨碍医务人员工作、生活，侵害医务人员合法权益的，应当依法承担法律责任。"], "text": "医疗机构及其医务人员的合法权益受法律保护。\n干扰医疗秩序，妨碍医务人员工作、生活，侵害医务人员合法权益的，应当依法承担法律责任。", "candidates": [{"key": "1228-1", "answer": "合法权益受法律保护", "options": ["合法权益受法律保护", "合法权益受行政法规保护", "医疗行为不受法律约束", "医疗纠纷不受法律调整"], "start": 11, "end": 20, "occ": 1}, {"key": "1228-2", "answer": "干扰医疗秩序", "options": ["干扰医疗秩序", "正常开展诊疗活动", "维护医疗秩序", "举报医疗违法行为"], "start": 22, "end": 28, "occ": 1}, {"key": "1228-3", "answer": "妨碍医务人员工作、生活", "options": ["妨碍医务人员工作、生活", "妨碍患者就医", "侵犯患者隐私", "扰乱医疗机构经营"], "start": 29, "end": 40, "occ": 1}, {"key": "1228-4", "answer": "法律责任", "options": ["法律责任", "侵权责任", "行政责任", "刑事责任"], "start": 59, "end": 63, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1229, "numberCn": "第一千二百二十九条", "chapterIndex": 7, "chapterNo": "第七章", "chapterTitle": "环境污染和生态破坏责任", "paragraphs": ["因污染环境、破坏生态造成他人损害的，侵权人应当承担侵权责任。"], "text": "因污染环境、破坏生态造成他人损害的，侵权人应当承担侵权责任。", "candidates": [{"key": "1229-1", "answer": "污染环境、破坏生态", "options": ["污染环境、破坏生态", "排放污染物、破坏资源", "污染环境、破坏资源", "破坏生态、损害健康"], "start": 1, "end": 10, "occ": 1}, {"key": "1229-2", "answer": "侵权人", "options": ["侵权人", "被侵权人", "第三人", "受害人"], "start": 18, "end": 21, "occ": 1}, {"key": "1229-3", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 25, "end": 29, "occ": 1}, {"key": "1229-4", "answer": "应当承担", "options": ["应当承担", "可以承担", "不承担", "无须承担"], "start": 21, "end": 25, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1230, "numberCn": "第一千二百三十条", "chapterIndex": 7, "chapterNo": "第七章", "chapterTitle": "环境污染和生态破坏责任", "paragraphs": ["因污染环境、破坏生态发生纠纷，行为人应当就法律规定的不承担责任或者减轻责任的情形及其行为与损害之间不存在因果关系承担举证责任。"], "text": "因污染环境、破坏生态发生纠纷，行为人应当就法律规定的不承担责任或者减轻责任的情形及其行为与损害之间不存在因果关系承担举证责任。", "candidates": [{"key": "1230-1", "answer": "行为人", "options": ["行为人", "侵权人", "被侵权人", "第三人"], "start": 15, "end": 18, "occ": 1}, {"key": "1230-2", "answer": "不承担责任或者减轻责任的情形", "options": ["不承担责任或者减轻责任的情形", "承担责任或者加重责任的情形", "免除责任或者加重责任的情形", "不承担责任或者免除责任的情形"], "start": 26, "end": 40, "occ": 1}, {"key": "1230-3", "answer": "不存在因果关系", "options": ["不存在因果关系", "存在因果关系", "具有主观过错", "违反法律规定"], "start": 49, "end": 56, "occ": 1}, {"key": "1230-4", "answer": "举证责任", "options": ["举证责任", "说明责任", "审查责任", "赔偿责任"], "start": 58, "end": 62, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1231, "numberCn": "第一千二百三十一条", "chapterIndex": 7, "chapterNo": "第七章", "chapterTitle": "环境污染和生态破坏责任", "paragraphs": ["两个以上侵权人污染环境、破坏生态的，承担责任的大小，根据污染物的种类、浓度、排放量，破坏生态的方式、范围、程度，以及行为对损害后果所起的作用等因素确定。"], "text": "两个以上侵权人污染环境、破坏生态的，承担责任的大小，根据污染物的种类、浓度、排放量，破坏生态的方式、范围、程度，以及行为对损害后果所起的作用等因素确定。", "candidates": [{"key": "1231-1", "answer": "种类、浓度、排放量", "options": ["种类、浓度、排放量", "种类、数量、排放量", "浓度、数量、排放时间", "种类、浓度、排放时间"], "start": 32, "end": 41, "occ": 1}, {"key": "1231-2", "answer": "方式、范围、程度", "options": ["方式、范围、程度", "方式、时间、程度", "范围、程度、持续时间", "方式、范围、后果"], "start": 47, "end": 55, "occ": 1}, {"key": "1231-3", "answer": "对损害后果所起的作用", "options": ["对损害后果所起的作用", "行为人的主观过错", "侵权行为发生的时间", "侵权人获利情况"], "start": 60, "end": 70, "occ": 1}, {"key": "1231-4", "answer": "承担责任的大小", "options": ["承担责任的大小", "责任承担的方式", "赔偿数额的上限", "诉讼时效的长短"], "start": 18, "end": 25, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1232, "numberCn": "第一千二百三十二条", "chapterIndex": 7, "chapterNo": "第七章", "chapterTitle": "环境污染和生态破坏责任", "paragraphs": ["侵权人违反法律规定故意污染环境、破坏生态造成严重后果的，被侵权人有权请求相应的惩罚性赔偿。"], "text": "侵权人违反法律规定故意污染环境、破坏生态造成严重后果的，被侵权人有权请求相应的惩罚性赔偿。", "candidates": [{"key": "1232-1", "answer": "故意", "options": ["过错", "故意", "重大过失", "无过错"], "start": 9, "end": 11, "occ": 1}, {"key": "1232-2", "answer": "严重后果", "options": ["严重后果", "一般损害后果", "财产损失", "人身损害"], "start": 22, "end": 26, "occ": 1}, {"key": "1232-3", "answer": "惩罚性赔偿", "options": ["惩罚性赔偿", "补偿性赔偿", "精神损害赔偿", "惩罚性违约金"], "start": 39, "end": 44, "occ": 1}, {"key": "1232-4", "answer": "被侵权人", "options": ["侵权人", "被侵权人", "第三人", "受害人"], "start": 28, "end": 32, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1233, "numberCn": "第一千二百三十三条", "chapterIndex": 7, "chapterNo": "第七章", "chapterTitle": "环境污染和生态破坏责任", "paragraphs": ["因第三人的过错污染环境、破坏生态的，被侵权人可以向侵权人请求赔偿，也可以向第三人请求赔偿。侵权人赔偿后，有权向第三人追偿。"], "text": "因第三人的过错污染环境、破坏生态的，被侵权人可以向侵权人请求赔偿，也可以向第三人请求赔偿。侵权人赔偿后，有权向第三人追偿。", "candidates": [{"key": "1233-1", "answer": "过错", "options": ["过错", "故意", "重大过失", "无过错"], "start": 5, "end": 7, "occ": 1}, {"key": "1233-2", "answer": "向侵权人请求赔偿", "options": ["向侵权人请求赔偿", "向生态环境主管部门请求赔偿", "向保险人请求赔偿", "向侵权人请求修复"], "start": 24, "end": 32, "occ": 1}, {"key": "1233-3", "answer": "向第三人追偿", "options": ["向第三人追偿", "向侵权人追偿", "向被侵权人追偿", "不得追偿"], "start": 54, "end": 60, "occ": 1}, {"key": "1233-4", "answer": "侵权人赔偿后", "options": ["侵权人赔偿后", "第三人赔偿后", "被侵权人受偿后", "保险人赔偿后"], "start": 45, "end": 51, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1234, "numberCn": "第一千二百三十四条", "chapterIndex": 7, "chapterNo": "第七章", "chapterTitle": "环境污染和生态破坏责任", "paragraphs": ["违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。侵权人在期限内未修复的，国家规定的机关或者法律规定的组织可以自行或者委托他人进行修复，所需费用由侵权人负担。"], "text": "违反国家规定造成生态环境损害，生态环境能够修复的，国家规定的机关或者法律规定的组织有权请求侵权人在合理期限内承担修复责任。侵权人在期限内未修复的，国家规定的机关或者法律规定的组织可以自行或者委托他人进行修复，所需费用由侵权人负担。", "candidates": [{"key": "1234-1", "answer": "违反国家规定", "options": ["违反国家规定", "违反地方性法规", "违反当事人约定", "违反行业惯例"], "start": 0, "end": 6, "occ": 1}, {"key": "1234-2", "answer": "在合理期限内承担修复责任", "options": ["在合理期限内承担修复责任", "在合理期限内承担赔偿责任", "立即承担修复责任", "在诉讼时效内承担修复责任"], "start": 48, "end": 60, "occ": 1}, {"key": "1234-3", "answer": "自行或者委托他人进行修复", "options": ["自行或者委托他人进行修复", "自行或者委托他人进行赔偿", "直接请求侵权人支付赔偿金", "申请行政机关强制拆除"], "start": 91, "end": 103, "occ": 1}, {"key": "1234-4", "answer": "所需费用由侵权人负担", "options": ["所需费用由侵权人负担", "所需费用由被侵权人负担", "所需费用由国家承担", "所需费用由第三人负担"], "start": 104, "end": 114, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1235, "numberCn": "第一千二百三十五条", "chapterIndex": 7, "chapterNo": "第七章", "chapterTitle": "环境污染和生态破坏责任", "paragraphs": ["违反国家规定造成生态环境损害的，国家规定的机关或者法律规定的组织有权请求侵权人赔偿下列损失和费用：", "（一）生态环境受到损害至修复完成期间服务功能丧失导致的损失；", "（二）生态环境功能永久性损害造成的损失；", "（三）生态环境损害调查、鉴定评估等费用；", "（四）清除污染、修复生态环境费用；", "（五）防止损害的发生和扩大所支出的合理费用。"], "text": "违反国家规定造成生态环境损害的，国家规定的机关或者法律规定的组织有权请求侵权人赔偿下列损失和费用：\n（一）生态环境受到损害至修复完成期间服务功能丧失导致的损失；\n（二）生态环境功能永久性损害造成的损失；\n（三）生态环境损害调查、鉴定评估等费用；\n（四）清除污染、修复生态环境费用；\n（五）防止损害的发生和扩大所支出的合理费用。", "candidates": [{"key": "1235-1", "answer": "生态环境受到损害至修复完成期间服务功能丧失导致的损失", "options": ["生态环境受到损害至修复完成期间服务功能丧失导致的损失", "生态环境受到损害至修复完成期间生态服务功能增值导致的收益", "生态环境修复完成后服务功能丧失导致的损失", "生态环境受到损害前服务功能丧失导致的损失"], "start": 53, "end": 79, "occ": 1}, {"key": "1235-2", "answer": "生态环境功能永久性损害造成的损失", "options": ["生态环境功能永久性损害造成的损失", "生态环境功能暂时性损害造成的损失", "生态环境功能永久性改善造成的费用", "生态环境功能阶段性损害造成的损失"], "start": 84, "end": 100, "occ": 1}, {"key": "1235-3", "answer": "生态环境损害调查、鉴定评估等费用", "options": ["生态环境损害调查、鉴定评估等费用", "生态环境损害调查、修复验收等费用", "生态环境损害赔偿诉讼等费用", "生态环境损害评估、修复完成等费用"], "start": 105, "end": 121, "occ": 1}, {"key": "1235-4", "answer": "清除污染、修复生态环境费用", "options": ["清除污染、修复生态环境费用", "清除污染、恢复生产经营费用", "治理污染、赔偿人身损害费用", "清除污染物、处置固体废物费用"], "start": 126, "end": 139, "occ": 1}, {"key": "1235-5", "answer": "防止损害的发生和扩大所支出的合理费用", "options": ["防止损害的发生和扩大所支出的合理费用", "防止损害的发生和扩大所支出的全部费用", "调查损害发生原因所支出的合理费用", "修复受损生态环境所支出的合理费用"], "start": 144, "end": 162, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1236, "numberCn": "第一千二百三十六条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["从事高度危险作业造成他人损害的，应当承担侵权责任。"], "text": "从事高度危险作业造成他人损害的，应当承担侵权责任。", "candidates": [{"key": "1236-1", "answer": "高度危险作业", "options": ["高度危险作业", "高度危险活动", "危险化学品生产", "高空作业"], "start": 2, "end": 8, "occ": 1}, {"key": "1236-2", "answer": "造成他人损害", "options": ["造成他人损害", "造成自己损害", "危及他人安全", "造成财产损失"], "start": 8, "end": 14, "occ": 1}, {"key": "1236-3", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 20, "end": 24, "occ": 1}, {"key": "1236-4", "answer": "应当承担", "options": ["应当承担", "可以承担", "不承担", "无须承担"], "start": 16, "end": 20, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1237, "numberCn": "第一千二百三十七条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["民用核设施或者运入运出核设施的核材料发生核事故造成他人损害的，民用核设施的营运单位应当承担侵权责任；但是，能够证明损害是因战争、武装冲突、暴乱等情形或者受害人故意造成的，不承担责任。"], "text": "民用核设施或者运入运出核设施的核材料发生核事故造成他人损害的，民用核设施的营运单位应当承担侵权责任；但是，能够证明损害是因战争、武装冲突、暴乱等情形或者受害人故意造成的，不承担责任。", "candidates": [{"key": "1237-1", "answer": "民用核设施的营运单位", "options": ["民用核设施的营运单位", "民用核设施的所有人", "核材料的生产者", "国家核安全监管部门"], "start": 31, "end": 41, "occ": 1}, {"key": "1237-2", "answer": "战争、武装冲突、暴乱等情形", "options": ["战争、武装冲突、暴乱等情形", "地震、洪水、台风等自然灾害", "战争、武装冲突或者第三人过错", "罢工、骚乱或者重大过失"], "start": 61, "end": 74, "occ": 1}, {"key": "1237-3", "answer": "受害人故意", "options": ["受害人故意", "受害人重大过失", "第三人故意", "不可抗力"], "start": 76, "end": 81, "occ": 1}, {"key": "1237-4", "answer": "不承担责任", "options": ["不承担责任", "承担侵权责任", "减轻责任", "承担补充责任"], "start": 85, "end": 90, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1238, "numberCn": "第一千二百三十八条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["民用航空器造成他人损害的，民用航空器的经营者应当承担侵权责任；但是，能够证明损害是因受害人故意造成的，不承担责任。"], "text": "民用航空器造成他人损害的，民用航空器的经营者应当承担侵权责任；但是，能够证明损害是因受害人故意造成的，不承担责任。", "candidates": [{"key": "1238-1", "answer": "民用航空器造成他人损害", "options": ["民用航空器造成他人损害", "民用航空器造成自己损害", "民用航空器发生故障", "民用航空器运输货物"], "start": 0, "end": 11, "occ": 1}, {"key": "1238-2", "answer": "民用航空器的经营者", "options": ["民用航空器的经营者", "民用航空器的所有人", "航空器的驾驶人", "民用航空器的承租人"], "start": 13, "end": 22, "occ": 1}, {"key": "1238-3", "answer": "受害人故意", "options": ["受害人故意", "受害人重大过失", "第三人过错", "不可抗力"], "start": 42, "end": 47, "occ": 1}, {"key": "1238-4", "answer": "不承担责任", "options": ["不承担责任", "承担侵权责任", "减轻责任", "承担补充责任"], "start": 51, "end": 56, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1239, "numberCn": "第一千二百三十九条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["占有或者使用易燃、易爆、剧毒、高放射性、强腐蚀性、高致病性等高度危险物造成他人损害的，占有人或者使用人应当承担侵权责任；但是，能够证明损害是因受害人故意或者不可抗力造成的，不承担责任。被侵权人对损害的发生有重大过失的，可以减轻占有人或者使用人的责任。"], "text": "占有或者使用易燃、易爆、剧毒、高放射性、强腐蚀性、高致病性等高度危险物造成他人损害的，占有人或者使用人应当承担侵权责任；但是，能够证明损害是因受害人故意或者不可抗力造成的，不承担责任。被侵权人对损害的发生有重大过失的，可以减轻占有人或者使用人的责任。", "candidates": [{"key": "1239-1", "answer": "占有人或者使用人", "options": ["占有人或者使用人", "所有人或者管理人", "经营人或者管理人", "占有人或者所有人"], "start": 43, "end": 51, "occ": 1}, {"key": "1239-2", "answer": "受害人故意或者不可抗力", "options": ["受害人故意或者不可抗力", "受害人重大过失或者不可抗力", "受害人故意或者第三人过错", "不可抗力或者意外事件"], "start": 71, "end": 82, "occ": 1}, {"key": "1239-3", "answer": "重大过失", "options": ["过错", "故意", "重大过失", "一般过失"], "start": 103, "end": 107, "occ": 1}, {"key": "1239-4", "answer": "可以减轻", "options": ["可以减轻", "应当减轻", "可以免除", "不承担责任"], "start": 109, "end": 113, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1240, "numberCn": "第一千二百四十条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["从事高空、高压、地下挖掘活动或者使用高速轨道运输工具造成他人损害的，经营者应当承担侵权责任；但是，能够证明损害是因受害人故意或者不可抗力造成的，不承担责任。被侵权人对损害的发生有重大过失的，可以减轻经营者的责任。"], "text": "从事高空、高压、地下挖掘活动或者使用高速轨道运输工具造成他人损害的，经营者应当承担侵权责任；但是，能够证明损害是因受害人故意或者不可抗力造成的，不承担责任。被侵权人对损害的发生有重大过失的，可以减轻经营者的责任。", "candidates": [{"key": "1240-1", "answer": "高空、高压、地下挖掘活动", "options": ["高空、高压、地下挖掘活动", "高空、高压、深海作业", "高空、地下挖掘或者轨道运输", "高压、地下施工或者航空运输"], "start": 2, "end": 14, "occ": 1}, {"key": "1240-2", "answer": "高速轨道运输工具", "options": ["高速轨道运输工具", "大型客运汽车", "高速公路上行驶的机动车", "民用航空器"], "start": 18, "end": 26, "occ": 1}, {"key": "1240-3", "answer": "受害人故意或者不可抗力", "options": ["受害人故意或者不可抗力", "受害人重大过失或者不可抗力", "受害人故意或者第三人过错", "不可抗力或者意外事件"], "start": 57, "end": 68, "occ": 1}, {"key": "1240-4", "answer": "重大过失", "options": ["过错", "故意", "重大过失", "一般过失"], "start": 89, "end": 93, "occ": 1}, {"key": "1240-5", "answer": "经营者", "options": ["经营者", "占有人或者使用人", "所有人或者管理人", "从事危险作业的工作人员"], "start": 34, "end": 37, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1241, "numberCn": "第一千二百四十一条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["遗失、抛弃高度危险物造成他人损害的，由所有人承担侵权责任。所有人将高度危险物交由他人管理的，由管理人承担侵权责任；所有人有过错的，与管理人承担连带责任。"], "text": "遗失、抛弃高度危险物造成他人损害的，由所有人承担侵权责任。所有人将高度危险物交由他人管理的，由管理人承担侵权责任；所有人有过错的，与管理人承担连带责任。", "candidates": [{"key": "1241-1", "answer": "遗失、抛弃", "options": ["遗失、抛弃", "盗窃、抢劫", "占有、使用", "生产、储存"], "start": 0, "end": 5, "occ": 1}, {"key": "1241-2", "answer": "所有人承担侵权责任", "options": ["所有人承担侵权责任", "管理人承担侵权责任", "占有人承担侵权责任", "所有人承担补充责任"], "start": 19, "end": 28, "occ": 1}, {"key": "1241-3", "answer": "管理人承担侵权责任", "options": ["管理人承担侵权责任", "所有人承担侵权责任", "占有人承担侵权责任", "非法占有人承担侵权责任"], "start": 47, "end": 56, "occ": 1}, {"key": "1241-4", "answer": "所有人有过错", "options": ["所有人有过错", "管理人有过错", "所有人无过错", "使用人有过错"], "start": 57, "end": 63, "occ": 1}, {"key": "1241-5", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 71, "end": 75, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1242, "numberCn": "第一千二百四十二条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["非法占有高度危险物造成他人损害的，由非法占有人承担侵权责任。所有人、管理人不能证明对防止非法占有尽到高度注意义务的，与非法占有人承担连带责任。"], "text": "非法占有高度危险物造成他人损害的，由非法占有人承担侵权责任。所有人、管理人不能证明对防止非法占有尽到高度注意义务的，与非法占有人承担连带责任。", "candidates": [{"key": "1242-1", "answer": "非法占有人承担侵权责任", "options": ["非法占有人承担侵权责任", "所有人承担侵权责任", "管理人承担侵权责任", "非法占有人承担补充责任"], "start": 18, "end": 29, "occ": 1}, {"key": "1242-2", "answer": "不能证明对防止非法占有尽到高度注意义务", "options": ["不能证明对防止非法占有尽到高度注意义务", "能够证明对防止非法占有尽到高度注意义务", "不能证明对防止非法占有尽到一般注意义务", "能够证明已经尽到安全保障义务"], "start": 37, "end": 56, "occ": 1}, {"key": "1242-3", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 66, "end": 70, "occ": 1}, {"key": "1242-4", "answer": "所有人、管理人", "options": ["所有人、管理人", "所有人", "管理人", "非法占有人"], "start": 30, "end": 37, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1243, "numberCn": "第一千二百四十三条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["未经许可进入高度危险活动区域或者高度危险物存放区域受到损害，管理人能够证明已经采取足够安全措施并尽到充分警示义务的，可以减轻或者不承担责任。"], "text": "未经许可进入高度危险活动区域或者高度危险物存放区域受到损害，管理人能够证明已经采取足够安全措施并尽到充分警示义务的，可以减轻或者不承担责任。", "candidates": [{"key": "1243-1", "answer": "未经许可进入", "options": ["未经许可进入", "经许可进入", "误入", "被强制带入"], "start": 0, "end": 6, "occ": 1}, {"key": "1243-2", "answer": "已经采取足够安全措施并尽到充分警示义务", "options": ["已经采取足够安全措施并尽到充分警示义务", "一般安全措施并尽到警示义务", "足够安全措施并取得许可", "充分警示义务并设置隔离设施"], "start": 37, "end": 56, "occ": 1}, {"key": "1243-3", "answer": "可以减轻或者不承担责任", "options": ["可以减轻或者不承担责任", "应当减轻或者不承担责任", "可以免除全部责任", "应当承担全部责任"], "start": 58, "end": 69, "occ": 1}, {"key": "1243-4", "answer": "管理人", "options": ["所有人", "管理人", "使用人", "占有人"], "start": 30, "end": 33, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1244, "numberCn": "第一千二百四十四条", "chapterIndex": 8, "chapterNo": "第八章", "chapterTitle": "高度危险责任", "paragraphs": ["承担高度危险责任，法律规定赔偿限额的，依照其规定，但是行为人有故意或者重大过失的除外。"], "text": "承担高度危险责任，法律规定赔偿限额的，依照其规定，但是行为人有故意或者重大过失的除外。", "candidates": [{"key": "1244-1", "answer": "赔偿限额", "options": ["赔偿限额", "赔偿方式", "赔偿顺序", "赔偿标准"], "start": 13, "end": 17, "occ": 1}, {"key": "1244-2", "answer": "依照其规定", "options": ["依照其规定", "参照其规定", "不受该规定限制", "由双方协商"], "start": 19, "end": 24, "occ": 1}, {"key": "1244-3", "answer": "故意或者重大过失", "options": ["故意或者重大过失", "一般过失或者重大过失", "故意或者一般过失", "过错或者重大过失"], "start": 31, "end": 39, "occ": 1}, {"key": "1244-4", "answer": "除外", "options": ["除外", "仍然适用", "一律适用", "优先适用"], "start": 40, "end": 42, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1245, "numberCn": "第一千二百四十五条", "chapterIndex": 9, "chapterNo": "第九章", "chapterTitle": "饲养动物损害责任", "paragraphs": ["饲养的动物造成他人损害的，动物饲养人或者管理人应当承担侵权责任；但是，能够证明损害是因被侵权人故意或者重大过失造成的，可以不承担或者减轻责任。"], "text": "饲养的动物造成他人损害的，动物饲养人或者管理人应当承担侵权责任；但是，能够证明损害是因被侵权人故意或者重大过失造成的，可以不承担或者减轻责任。", "candidates": [{"key": "1245-1", "answer": "饲养的动物", "options": ["饲养的动物", "野生动物", "禁止饲养的动物", "遗弃的动物"], "start": 0, "end": 5, "occ": 1}, {"key": "1245-2", "answer": "动物饲养人或者管理人", "options": ["动物饲养人或者管理人", "动物所有人或者使用人", "动物饲养人或者第三人", "动物园或者管理人"], "start": 13, "end": 23, "occ": 1}, {"key": "1245-3", "answer": "被侵权人故意或者重大过失", "options": ["被侵权人故意或者重大过失", "被侵权人一般过失或者重大过失", "被侵权人故意或者一般过失", "第三人故意或者重大过失"], "start": 43, "end": 55, "occ": 1}, {"key": "1245-4", "answer": "可以不承担或者减轻责任", "options": ["可以不承担或者减轻责任", "应当不承担或者减轻责任", "必须承担全部责任", "可以承担连带责任"], "start": 59, "end": 70, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1246, "numberCn": "第一千二百四十六条", "chapterIndex": 9, "chapterNo": "第九章", "chapterTitle": "饲养动物损害责任", "paragraphs": ["违反管理规定，未对动物采取安全措施造成他人损害的，动物饲养人或者管理人应当承担侵权责任；但是，能够证明损害是因被侵权人故意造成的，可以减轻责任。"], "text": "违反管理规定，未对动物采取安全措施造成他人损害的，动物饲养人或者管理人应当承担侵权责任；但是，能够证明损害是因被侵权人故意造成的，可以减轻责任。", "candidates": [{"key": "1246-1", "answer": "违反管理规定", "options": ["违反管理规定", "遵守管理规定", "取得饲养许可", "未办理登记"], "start": 0, "end": 6, "occ": 1}, {"key": "1246-2", "answer": "未对动物采取安全措施", "options": ["未对动物采取安全措施", "已经对动物采取安全措施", "未办理饲养登记", "未注射疫苗"], "start": 7, "end": 17, "occ": 1}, {"key": "1246-3", "answer": "被侵权人故意", "options": ["被侵权人故意", "被侵权人重大过失", "第三人故意", "被侵权人一般过失"], "start": 55, "end": 61, "occ": 1}, {"key": "1246-4", "answer": "可以减轻", "options": ["可以减轻", "应当减轻", "可以免除", "不承担责任"], "start": 65, "end": 69, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1247, "numberCn": "第一千二百四十七条", "chapterIndex": 9, "chapterNo": "第九章", "chapterTitle": "饲养动物损害责任", "paragraphs": ["禁止饲养的烈性犬等危险动物造成他人损害的，动物饲养人或者管理人应当承担侵权责任。"], "text": "禁止饲养的烈性犬等危险动物造成他人损害的，动物饲养人或者管理人应当承担侵权责任。", "candidates": [{"key": "1247-1", "answer": "禁止饲养的烈性犬等危险动物", "options": ["禁止饲养的烈性犬等危险动物", "一般饲养的动物", "动物园的动物", "遗弃、逃逸的动物"], "start": 0, "end": 13, "occ": 1}, {"key": "1247-2", "answer": "动物饲养人或者管理人", "options": ["动物饲养人或者管理人", "动物所有人或者使用人", "动物园或者管理人", "饲养人或者第三人"], "start": 21, "end": 31, "occ": 1}, {"key": "1247-3", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 35, "end": 39, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1248, "numberCn": "第一千二百四十八条", "chapterIndex": 9, "chapterNo": "第九章", "chapterTitle": "饲养动物损害责任", "paragraphs": ["动物园的动物造成他人损害的，动物园应当承担侵权责任；但是，能够证明尽到管理职责的，不承担侵权责任。"], "text": "动物园的动物造成他人损害的，动物园应当承担侵权责任；但是，能够证明尽到管理职责的，不承担侵权责任。", "candidates": [{"key": "1248-1", "answer": "动物园", "options": ["动物园", "动物饲养人", "动物管理人", "动物园的游客"], "start": 0, "end": 3, "occ": 1}, {"key": "1248-2", "answer": "尽到管理职责", "options": ["尽到管理职责", "尽到安全保障义务", "尽到教育职责", "取得游客同意"], "start": 33, "end": 39, "occ": 1}, {"key": "1248-3", "answer": "不承担侵权责任", "options": ["不承担侵权责任", "承担侵权责任", "减轻侵权责任", "承担补充责任"], "start": 41, "end": 48, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1249, "numberCn": "第一千二百四十九条", "chapterIndex": 9, "chapterNo": "第九章", "chapterTitle": "饲养动物损害责任", "paragraphs": ["遗弃、逃逸的动物在遗弃、逃逸期间造成他人损害的，由动物原饲养人或者管理人承担侵权责任。"], "text": "遗弃、逃逸的动物在遗弃、逃逸期间造成他人损害的，由动物原饲养人或者管理人承担侵权责任。", "candidates": [{"key": "1249-1", "answer": "遗弃、逃逸期间", "options": ["遗弃、逃逸期间", "饲养期间", "丢失前", "被收养期间"], "start": 9, "end": 16, "occ": 1}, {"key": "1249-2", "answer": "动物原饲养人或者管理人", "options": ["动物原饲养人或者管理人", "动物现饲养人或者管理人", "动物园或者管理人", "动物所有人或者第三人"], "start": 25, "end": 36, "occ": 1}, {"key": "1249-3", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 38, "end": 42, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1250, "numberCn": "第一千二百五十条", "chapterIndex": 9, "chapterNo": "第九章", "chapterTitle": "饲养动物损害责任", "paragraphs": ["因第三人的过错致使动物造成他人损害的，被侵权人可以向动物饲养人或者管理人请求赔偿，也可以向第三人请求赔偿。动物饲养人或者管理人赔偿后，有权向第三人追偿。"], "text": "因第三人的过错致使动物造成他人损害的，被侵权人可以向动物饲养人或者管理人请求赔偿，也可以向第三人请求赔偿。动物饲养人或者管理人赔偿后，有权向第三人追偿。", "candidates": [{"key": "1250-1", "answer": "过错", "options": ["过错", "故意", "重大过失", "无过错"], "start": 5, "end": 7, "occ": 1}, {"key": "1250-2", "answer": "向第三人请求赔偿", "options": ["向第三人请求赔偿", "向动物饲养人请求赔偿", "向动物园请求赔偿", "向动物原管理人请求赔偿"], "start": 44, "end": 52, "occ": 1}, {"key": "1250-3", "answer": "动物饲养人或者管理人赔偿后", "options": ["动物饲养人或者管理人赔偿后", "第三人赔偿后", "动物园赔偿后", "被侵权人受偿后"], "start": 53, "end": 66, "occ": 1}, {"key": "1250-4", "answer": "向第三人追偿", "options": ["向第三人追偿", "向动物饲养人追偿", "向动物管理人追偿", "不得追偿"], "start": 69, "end": 75, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1251, "numberCn": "第一千二百五十一条", "chapterIndex": 9, "chapterNo": "第九章", "chapterTitle": "饲养动物损害责任", "paragraphs": ["饲养动物应当遵守法律法规，尊重社会公德，不得妨碍他人生活。"], "text": "饲养动物应当遵守法律法规，尊重社会公德，不得妨碍他人生活。", "candidates": [{"key": "1251-1", "answer": "遵守法律法规", "options": ["遵守法律法规", "遵守村规民约", "遵守行业规范", "遵守饲养习惯"], "start": 6, "end": 12, "occ": 1}, {"key": "1251-2", "answer": "尊重社会公德", "options": ["尊重社会公德", "尊重他人意愿", "尊重商业习惯", "尊重动物习性"], "start": 13, "end": 19, "occ": 1}, {"key": "1251-3", "answer": "不得", "options": ["应当", "可以", "不得", "无须"], "start": 20, "end": 22, "occ": 1}], "maxNonOverlapping": 3}, {"number": 1252, "numberCn": "第一千二百五十二条", "chapterIndex": 10, "chapterNo": "第十章", "chapterTitle": "建筑物和物件损害责任", "paragraphs": ["建筑物、构筑物或者其他设施倒塌、塌陷造成他人损害的，由建设单位与施工单位承担连带责任，但是建设单位与施工单位能够证明不存在质量缺陷的除外。建设单位、施工单位赔偿后，有其他责任人的，有权向其他责任人追偿。", "因所有人、管理人、使用人或者第三人的原因，建筑物、构筑物或者其他设施倒塌、塌陷造成他人损害的，由所有人、管理人、使用人或者第三人承担侵权责任。"], "text": "建筑物、构筑物或者其他设施倒塌、塌陷造成他人损害的，由建设单位与施工单位承担连带责任，但是建设单位与施工单位能够证明不存在质量缺陷的除外。建设单位、施工单位赔偿后，有其他责任人的，有权向其他责任人追偿。\n因所有人、管理人、使用人或者第三人的原因，建筑物、构筑物或者其他设施倒塌、塌陷造成他人损害的，由所有人、管理人、使用人或者第三人承担侵权责任。", "candidates": [{"key": "1252-1", "answer": "建设单位与施工单位", "options": ["建设单位与施工单位", "建设单位与设计单位", "施工单位与监理单位", "建设单位与所有人"], "start": 27, "end": 36, "occ": 1}, {"key": "1252-2", "answer": "连带责任", "options": ["连带责任", "按份责任", "补充责任", "相应责任"], "start": 38, "end": 42, "occ": 1}, {"key": "1252-3", "answer": "不存在质量缺陷", "options": ["不存在质量缺陷", "不存在施工过错", "已经尽到管理职责", "不存在违法转包"], "start": 58, "end": 65, "occ": 1}, {"key": "1252-4", "answer": "向其他责任人追偿", "options": ["向其他责任人追偿", "向建设单位追偿", "向施工单位追偿", "不得追偿"], "start": 92, "end": 100, "occ": 1}, {"key": "1252-5", "answer": "所有人、管理人、使用人或者第三人", "options": ["所有人、管理人、使用人或者第三人", "建设单位、施工单位或者其他责任人", "所有人、管理人和施工单位", "使用人、第三人和设计单位"], "start": 103, "end": 119, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1253, "numberCn": "第一千二百五十三条", "chapterIndex": 10, "chapterNo": "第十章", "chapterTitle": "建筑物和物件损害责任", "paragraphs": ["建筑物、构筑物或者其他设施及其搁置物、悬挂物发生脱落、坠落造成他人损害，所有人、管理人或者使用人不能证明自己没有过错的，应当承担侵权责任。所有人、管理人或者使用人赔偿后，有其他责任人的，有权向其他责任人追偿。"], "text": "建筑物、构筑物或者其他设施及其搁置物、悬挂物发生脱落、坠落造成他人损害，所有人、管理人或者使用人不能证明自己没有过错的，应当承担侵权责任。所有人、管理人或者使用人赔偿后，有其他责任人的，有权向其他责任人追偿。", "candidates": [{"key": "1253-1", "answer": "搁置物、悬挂物", "options": ["搁置物、悬挂物", "建筑物内的物品", "施工材料和设备", "林木和果实"], "start": 15, "end": 22, "occ": 1}, {"key": "1253-2", "answer": "脱落、坠落", "options": ["脱落、坠落", "倒塌、塌陷", "倾倒、折断", "滚落、滑落"], "start": 24, "end": 29, "occ": 1}, {"key": "1253-3", "answer": "不能证明自己没有过错", "options": ["不能证明自己没有过错", "能够证明自己没有过错", "不能证明自己有过错", "不能证明第三人有过错"], "start": 48, "end": 58, "occ": 1}, {"key": "1253-4", "answer": "其他责任人追偿", "options": ["其他责任人追偿", "建设单位追偿", "施工单位追偿", "不得追偿"], "start": 96, "end": 103, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1254, "numberCn": "第一千二百五十四条", "chapterIndex": 10, "chapterNo": "第十章", "chapterTitle": "建筑物和物件损害责任", "paragraphs": ["禁止从建筑物中抛掷物品。从建筑物中抛掷物品或者从建筑物上坠落的物品造成他人损害的，由侵权人依法承担侵权责任；经调查难以确定具体侵权人的，除能够证明自己不是侵权人的外，由可能加害的建筑物使用人给予补偿。可能加害的建筑物使用人补偿后，有权向侵权人追偿。", "物业服务企业等建筑物管理人应当采取必要的安全保障措施防止前款规定情形的发生；未采取必要的安全保障措施的，应当依法承担未履行安全保障义务的侵权责任。", "发生本条第一款规定的情形的，公安等机关应当依法及时调查，查清责任人。"], "text": "禁止从建筑物中抛掷物品。从建筑物中抛掷物品或者从建筑物上坠落的物品造成他人损害的，由侵权人依法承担侵权责任；经调查难以确定具体侵权人的，除能够证明自己不是侵权人的外，由可能加害的建筑物使用人给予补偿。可能加害的建筑物使用人补偿后，有权向侵权人追偿。\n物业服务企业等建筑物管理人应当采取必要的安全保障措施防止前款规定情形的发生；未采取必要的安全保障措施的，应当依法承担未履行安全保障义务的侵权责任。\n发生本条第一款规定的情形的，公安等机关应当依法及时调查，查清责任人。", "candidates": [{"key": "1254-1", "answer": "禁止从建筑物中抛掷物品", "options": ["禁止从建筑物中抛掷物品", "禁止从建筑物上坠落物品", "允许从建筑物中抛掷物品", "禁止从建筑物中堆放物品"], "start": 0, "end": 11, "occ": 1}, {"key": "1254-2", "answer": "可能加害的建筑物使用人给予补偿", "options": ["可能加害的建筑物使用人给予补偿", "物业服务企业给予赔偿", "建筑物所有人承担连带责任", "可能加害的建筑物使用人承担赔偿责任"], "start": 84, "end": 99, "occ": 1}, {"key": "1254-3", "answer": "向侵权人追偿", "options": ["向侵权人追偿", "向物业服务企业追偿", "向公安机关追偿", "不得追偿"], "start": 117, "end": 123, "occ": 1}, {"key": "1254-4", "answer": "必要的安全保障措施", "options": ["必要的安全保障措施", "一般安全提示", "紧急救助措施", "技术监控措施"], "start": 142, "end": 151, "occ": 1}, {"key": "1254-5", "answer": "公安等机关", "options": ["公安等机关", "人民法院", "检察机关", "应急管理部门"], "start": 213, "end": 218, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1255, "numberCn": "第一千二百五十五条", "chapterIndex": 10, "chapterNo": "第十章", "chapterTitle": "建筑物和物件损害责任", "paragraphs": ["堆放物倒塌、滚落或者滑落造成他人损害，堆放人不能证明自己没有过错的，应当承担侵权责任。"], "text": "堆放物倒塌、滚落或者滑落造成他人损害，堆放人不能证明自己没有过错的，应当承担侵权责任。", "candidates": [{"key": "1255-1", "answer": "堆放物", "options": ["堆放物", "建筑物", "构筑物", "高度危险物"], "start": 0, "end": 3, "occ": 1}, {"key": "1255-2", "answer": "倒塌、滚落或者滑落", "options": ["倒塌、滚落或者滑落", "倒塌、塌陷或者坠落", "脱落、坠落或者滚落", "倾倒、折断或者坠落"], "start": 3, "end": 12, "occ": 1}, {"key": "1255-3", "answer": "堆放人不能证明自己没有过错", "options": ["堆放人不能证明自己没有过错", "堆放人能够证明自己没有过错", "所有人不能证明自己没有过错", "堆放人不能证明自己有过错"], "start": 19, "end": 32, "occ": 1}, {"key": "1255-4", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 38, "end": 42, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1256, "numberCn": "第一千二百五十六条", "chapterIndex": 10, "chapterNo": "第十章", "chapterTitle": "建筑物和物件损害责任", "paragraphs": ["在公共道路上堆放、倾倒、遗撒妨碍通行的物品造成他人损害的，由行为人承担侵权责任。公共道路管理人不能证明已经尽到清理、防护、警示等义务的，应当承担相应的责任。"], "text": "在公共道路上堆放、倾倒、遗撒妨碍通行的物品造成他人损害的，由行为人承担侵权责任。公共道路管理人不能证明已经尽到清理、防护、警示等义务的，应当承担相应的责任。", "candidates": [{"key": "1256-1", "answer": "公共道路上", "options": ["公共道路上", "建筑物内", "公共道路两侧", "非公共道路"], "start": 1, "end": 6, "occ": 1}, {"key": "1256-2", "answer": "堆放、倾倒、遗撒", "options": ["堆放、倾倒、遗撒", "堆放、悬挂、遗撒", "倾倒、坠落、遗撒", "堆放、倾倒、丢弃"], "start": 6, "end": 14, "occ": 1}, {"key": "1256-3", "answer": "妨碍通行", "options": ["妨碍通行", "污染环境", "影响市容", "损坏路面"], "start": 14, "end": 18, "occ": 1}, {"key": "1256-4", "answer": "清理、防护、警示", "options": ["清理、防护、警示", "清理、维护、警示", "防护、巡查、警示", "清理、防护、赔偿"], "start": 55, "end": 63, "occ": 1}, {"key": "1256-5", "answer": "相应的责任", "options": ["相应的责任", "连带责任", "补充责任", "全部责任"], "start": 72, "end": 77, "occ": 1}], "maxNonOverlapping": 5}, {"number": 1257, "numberCn": "第一千二百五十七条", "chapterIndex": 10, "chapterNo": "第十章", "chapterTitle": "建筑物和物件损害责任", "paragraphs": ["因林木折断、倾倒或者果实坠落等造成他人损害，林木的所有人或者管理人不能证明自己没有过错的，应当承担侵权责任。"], "text": "因林木折断、倾倒或者果实坠落等造成他人损害，林木的所有人或者管理人不能证明自己没有过错的，应当承担侵权责任。", "candidates": [{"key": "1257-1", "answer": "林木折断、倾倒或者果实坠落", "options": ["林木折断、倾倒或者果实坠落", "林木倒塌、塌陷或者果实坠落", "林木折断、倾倒或者树叶坠落", "林木枯死、倾倒或者果实坠落"], "start": 1, "end": 14, "occ": 1}, {"key": "1257-2", "answer": "所有人或者管理人", "options": ["所有人或者管理人", "建设单位或者施工单位", "占有人或者使用人", "堆放人或者管理人"], "start": 25, "end": 33, "occ": 1}, {"key": "1257-3", "answer": "不能证明自己没有过错", "options": ["不能证明自己没有过错", "能够证明自己没有过错", "不能证明自己有过错", "不能证明他人有过错"], "start": 33, "end": 43, "occ": 1}, {"key": "1257-4", "answer": "侵权责任", "options": ["侵权责任", "违约责任", "行政责任", "刑事责任"], "start": 49, "end": 53, "occ": 1}], "maxNonOverlapping": 4}, {"number": 1258, "numberCn": "第一千二百五十八条", "chapterIndex": 10, "chapterNo": "第十章", "chapterTitle": "建筑物和物件损害责任", "paragraphs": ["在公共场所或者道路上挖掘、修缮安装地下设施等造成他人损害，施工人不能证明已经设置明显标志和采取安全措施的，应当承担侵权责任。", "窨井等地下设施造成他人损害，管理人不能证明尽到管理职责的，应当承担侵权责任。"], "text": "在公共场所或者道路上挖掘、修缮安装地下设施等造成他人损害，施工人不能证明已经设置明显标志和采取安全措施的，应当承担侵权责任。\n窨井等地下设施造成他人损害，管理人不能证明尽到管理职责的，应当承担侵权责任。", "candidates": [{"key": "1258-1", "answer": "公共场所或者道路", "options": ["公共场所或者道路", "私人庭院", "封闭施工区域", "建筑物内部"], "start": 1, "end": 9, "occ": 1}, {"key": "1258-2", "answer": "明显标志和采取安全措施", "options": ["明显标志和采取安全措施", "安全标志和安排专人看护", "明显标志和取得施工许可", "隔离设施和设置警示灯"], "start": 40, "end": 51, "occ": 1}, {"key": "1258-3", "answer": "施工人", "options": ["施工人", "发包人", "设计人", "所有人"], "start": 29, "end": 32, "occ": 1}, {"key": "1258-4", "answer": "窨井等地下设施", "options": ["窨井等地下设施", "建筑物、构筑物", "高度危险物", "地下管线工程"], "start": 63, "end": 70, "occ": 1}, {"key": "1258-5", "answer": "尽到管理职责", "options": ["尽到管理职责", "尽到安全保障义务", "尽到教育职责", "取得相关许可"], "start": 84, "end": 90, "occ": 1}], "maxNonOverlapping": 5}]};
+
+  </script>
+  <script>
+(function () {
+  'use strict';
+
+  const BANK = window.TORT_QUESTION_BANK;
+  const Core = window.TortCore;
+  if (!BANK || !Core) {
+    document.body.innerHTML = '<div style="padding:32px;font-family:sans-serif">程序数据加载失败，请刷新重试。</div>';
+    return;
+  }
+
+  const SETTINGS_KEY = 'tort_review_v1_settings';
+  const EVENTS_PREFIX = 'tort_review_v1_events_';
+  const SYNCED_PREFIX = 'tort_review_v1_synced_';
+  const MODE_META = {
+    random20: { title: '20 题训练', desc: '从 95 条中随机抽取 20 条，不重复。' },
+    all95: { title: '95 题全练', desc: '95 条全部出现，随机打乱顺序。' },
+    infinite: { title: '无限模式', desc: '按错题次数和最近练习时间优先抽题，避免连续重复。' },
+    wrong: { title: '错题重练', desc: '只练有历史错题记录的法条，优先高错题次数。' },
+  };
+
+  const mainContent = document.getElementById('mainContent');
+  const modalRoot = document.getElementById('modalRoot');
+  const syncPill = document.getElementById('syncPill');
+  const syncPillText = document.getElementById('syncPillText');
+  const mainNav = document.getElementById('mainNav');
+  const brandHome = document.getElementById('brandHome');
+  const toastEl = document.getElementById('toast');
+
+  const state = {
+    settings: loadSettings(),
+    events: [],
+    syncedIds: new Set(),
+    stats: Core.deriveStats(BANK, []),
+    view: 'home',
+    practice: null,
+    sync: { status: 'idle', message: '' },
+    syncInFlight: false,
+    lastSyncAttempt: 0,
+    toastTimer: null,
+    modal: null,
+    profileShowCode: false,
+    recite: { search: '', chapter: 'all' },
+  };
+
+  function readJson(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      return JSON.parse(raw);
+    } catch (_) {
+      return fallback;
+    }
+  }
+
+  function writeJson(key, value) {
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+      return true;
+    } catch (_) {
+      showToast('本地存储空间不足，请导出备份后清理浏览器数据');
+      return false;
+    }
+  }
+
+  function loadSettings() {
+    const saved = readJson(SETTINGS_KEY, {});
+    return {
+      syncCode: typeof saved.syncCode === 'string' ? saved.syncCode : '',
+      deviceId: typeof saved.deviceId === 'string' ? saved.deviceId : '',
+      lastSyncAt: Number(saved.lastSyncAt) || 0,
+    };
+  }
+
+  function saveSettings() {
+    writeJson(SETTINGS_KEY, state.settings);
+  }
+
+  function profileEventsKey(code) {
+    return EVENTS_PREFIX + Core.normalizeSyncCode(code);
+  }
+
+  function profileSyncedKey(code) {
+    return SYNCED_PREFIX + Core.normalizeSyncCode(code);
+  }
+
+  function loadProfile() {
+    const code = state.settings.syncCode;
+    if (!code) {
+      state.events = [];
+      state.syncedIds = new Set();
+      return;
+    }
+    const rawEvents = readJson(profileEventsKey(code), []);
+    state.events = Array.isArray(rawEvents) ? rawEvents.filter((e) => e && e.id && Number.isFinite(Number(e.ts))) : [];
+    const rawSynced = readJson(profileSyncedKey(code), []);
+    state.syncedIds = new Set(Array.isArray(rawSynced) ? rawSynced : []);
+  }
+
+  function saveProfile() {
+    const code = state.settings.syncCode;
+    if (!code) return;
+    writeJson(profileEventsKey(code), state.events);
+    writeJson(profileSyncedKey(code), Array.from(state.syncedIds));
+  }
+
+  function recomputeStats() {
+    state.stats = Core.deriveStats(BANK, state.events);
+  }
+
+  function pendingCount() {
+    let count = 0;
+    for (const event of state.events) {
+      if (!state.syncedIds.has(event.id)) count += 1;
+    }
+    return count;
+  }
+
+  function articleByNumber(number) {
+    return BANK.articles.find((a) => a.number === Number(number));
+  }
+
+  function escapeHtml(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function formatDateTime(ts) {
+    if (!ts) return '尚未同步';
+    try {
+      return new Intl.DateTimeFormat('zh-CN', {
+        month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false,
+      }).format(new Date(ts));
+    } catch (_) {
+      return new Date(ts).toLocaleString();
+    }
+  }
+
+  function formatShortTime(ts) {
+    if (!ts) return '';
+    try {
+      return new Intl.DateTimeFormat('zh-CN', {
+        hour: '2-digit', minute: '2-digit', hour12: false,
+      }).format(new Date(ts));
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function showToast(message, duration = 2200) {
+    if (!toastEl) return;
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    if (state.toastTimer) clearTimeout(state.toastTimer);
+    state.toastTimer = setTimeout(() => toastEl.classList.remove('show'), duration);
+  }
+
+  function masteryBadge(articleNumber, compact = false) {
+    const s = state.stats.byArticle[articleNumber];
+    if (!s || !s.mastered) return '';
+    return `<span class="badge badge-mastered">${compact ? '熟练' : '熟练 · 连续答对 2 次'}</span>`;
+  }
+
+  function wrongBadge(articleNumber) {
+    const s = state.stats.byArticle[articleNumber];
+    if (!s || s.wrongBlankTotal <= 0) return '';
+    return `<span class="badge badge-wrong">错 ${s.wrongBlankTotal} 次</span>`;
+  }
+
+  function allArticleNumbers() {
+    return BANK.articles.map((a) => a.number);
+  }
+
+  function syncStatusLabel() {
+    if (!state.settings.syncCode) return '未设置同步码';
+    if (state.sync.status === 'syncing') return '同步中…';
+    if (state.sync.status === 'ok') return `已同步 ${formatShortTime(state.settings.lastSyncAt)}`;
+    if (state.sync.status === 'offline') return '离线 · 已保存';
+    if (state.sync.status === 'local') return '本地模式';
+    if (state.sync.status === 'error') return '同步异常';
+    const pending = pendingCount();
+    return pending > 0 ? `待同步 ${pending}` : '已保存本机';
+  }
+
+  function renderSyncPill() {
+    if (!syncPill || !syncPillText) return;
+    const label = syncStatusLabel();
+    syncPillText.textContent = label;
+    const cls = state.sync.status === 'ok' ? 'sync-ok'
+      : state.sync.status === 'syncing' ? 'sync-syncing'
+        : state.sync.status === 'offline' ? 'sync-offline'
+          : state.sync.status === 'error' ? 'sync-error'
+            : state.sync.status === 'local' ? 'sync-local' : 'sync-pending';
+    syncPill.className = 'sync-pill ' + cls;
+    syncPill.setAttribute('aria-label', '同步状态：' + label);
+  }
+
+  function setSyncStatus(status, message) {
+    state.sync.status = status;
+    state.sync.message = message || '';
+    renderSyncPill();
+  }
+
+  function apiEndpoint() {
+    try {
+      return new URL('api/sync', window.location.href).href;
+    } catch (_) {
+      return '/api/sync';
+    }
+  }
+
+  function isFileMode() {
+    return window.location.protocol === 'file:';
+  }
+
+  async function syncNow(options = {}) {
+    const silent = Boolean(options.silent);
+    const force = Boolean(options.force);
+    if (!state.settings.syncCode || !Core.isValidSyncCode(state.settings.syncCode)) return;
+    if (isFileMode()) {
+      setSyncStatus('local', '本地模式');
+      return;
+    }
+    if (!navigator.onLine) {
+      setSyncStatus('offline', '当前离线');
+      if (!silent) showToast('当前离线，进度已保存在本机，联网后会自动同步');
+      return;
+    }
+    const now = Date.now();
+    if (!force && now - state.lastSyncAttempt < 1200) return;
+    if (state.syncInFlight) return;
+
+    state.syncInFlight = true;
+    state.lastSyncAttempt = now;
+    setSyncStatus('syncing', '');
+    const code = Core.normalizeSyncCode(state.settings.syncCode);
+    let gotServer = false;
+
+    try {
+      const headers = { 'X-Sync-Code': code };
+      const getResp = await fetch(apiEndpoint(), { method: 'GET', headers, cache: 'no-store' });
+      if (getResp.status === 404) {
+        setSyncStatus('local', '本地模式');
+        if (!silent) showToast('云同步服务尚未部署，当前按本地模式使用');
+        return;
+      }
+      if (!getResp.ok) throw new Error('GET ' + getResp.status);
+      const getData = await getResp.json();
+      if (!getData || !getData.ok) throw new Error(getData && getData.error ? getData.error : '同步服务返回异常');
+      gotServer = true;
+
+      const localSnapshot = state.events.slice();
+      const serverEvents = Array.isArray(getData.events) ? getData.events : [];
+      const serverIds = new Set(serverEvents.map((e) => e.id));
+      const mergedForUpload = Core.mergeEvents(localSnapshot, serverEvents);
+      const toUpload = mergedForUpload.filter((e) => !serverIds.has(e.id));
+      const uploadedIds = new Set();
+
+      for (let i = 0; i < toUpload.length; i += 200) {
+        const chunk = toUpload.slice(i, i + 200);
+        const postResp = await fetch(apiEndpoint(), {
+          method: 'POST',
+          headers: { 'X-Sync-Code': code, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ events: chunk }),
+        });
+        if (!postResp.ok) {
+          let msg = 'POST ' + postResp.status;
+          try {
+            const err = await postResp.json();
+            if (err && err.error) msg = err.error;
+          } catch (_) {}
+          throw new Error(msg);
+        }
+        chunk.forEach((e) => uploadedIds.add(e.id));
+      }
+
+      state.events = Core.mergeEvents(state.events, serverEvents);
+      for (const id of serverIds) state.syncedIds.add(id);
+      for (const id of uploadedIds) state.syncedIds.add(id);
+      state.settings.lastSyncAt = Date.now();
+      saveSettings();
+      saveProfile();
+      recomputeStats();
+      setSyncStatus('ok', '');
+      if (!silent) showToast('已同步到云端，多端进度已合并');
+
+      if (state.view !== 'practice' && state.view !== 'recite') {
+        renderApp();
+      }
+      if (pendingCount() > 0) {
+        setTimeout(() => syncNow({ silent: true, force: true }), 900);
+      }
+    } catch (error) {
+      if (navigator.onLine === false) {
+        setSyncStatus('offline', '');
+      } else if (!gotServer) {
+        setSyncStatus('error', error.message || '无法连接同步服务');
+      } else {
+        setSyncStatus('error', error.message || '同步失败');
+      }
+      if (!silent) showToast('同步暂未完成：' + (error.message || '请稍后重试'));
+    } finally {
+      state.syncInFlight = false;
+    }
+  }
+
+  let syncSchedule = null;
+  function scheduleSync() {
+    if (syncSchedule) clearTimeout(syncSchedule);
+    syncSchedule = setTimeout(() => syncNow({ silent: true }), 650);
+  }
+
+  async function copyText(text, successMessage = '已复制') {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+      } else {
+        const area = document.createElement('textarea');
+        area.value = text;
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.focus();
+        area.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(area);
+        if (!ok) throw new Error('copy failed');
+      }
+      showToast(successMessage);
+    } catch (_) {
+      showToast('复制失败，请手动选择文本复制');
+    }
+  }
+
+  function paragraphsHtml(article) {
+    return article.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('');
+  }
+
+  function currentMasteryBadgeForPractice(article) {
+    return masteryBadge(article.number);
+  }
+
+  function renderHome() {
+    const s = state.stats;
+    const practicedPct = Math.round((s.practicedCount / BANK.meta.articleCount) * 100);
+    const wrongCount = s.wrongArticleCount;
+    const pending = pendingCount();
+    const syncNote = isFileMode() || state.sync.status === 'local'
+      ? '本机记录'
+      : pending > 0 ? '联网后自动合并' : '本机进度已保存';
+
+    const chapterRows = s.chapters.map((ch) => {
+      const pct = ch.total ? Math.round((ch.practiced / ch.total) * 100) : 0;
+      return `
+        <div class="chapter-progress-row">
+          <div class="chapter-name">${escapeHtml(ch.no)}　${escapeHtml(ch.title)}</div>
+          <div class="chapter-numbers">已练 ${ch.practiced}/${ch.total} · 熟练 ${ch.mastered}</div>
+          <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+        </div>`;
+    }).join('');
+
+    return `
+      <section class="home-view">
+        <div class="hero-card">
+          <div class="hero-kicker">民法典 · 第七编 侵权责任</div>
+          <h1 class="hero-title">把 95 条法条真正记下来</h1>
+          <p class="hero-text">每条法条随机挖空 2—4 处，每空四选一；错题按法条合并，手机、电脑、平板自动同步。</p>
+          <div class="hero-chips">
+            <span class="hero-chip">共 95 条</span>
+            <span class="hero-chip">每次 2—4 空</span>
+            <span class="hero-chip">连续 2 次全对标熟练</span>
+            <span class="hero-chip">多端自动合并</span>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">已练法条</div>
+            <div class="stat-value">${s.practicedCount}<span style="font-size:15px;color:var(--muted)"> / 95</span></div>
+            <div class="stat-note">完成度 ${practicedPct}%</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">熟练法条</div>
+            <div class="stat-value">${s.masteredCount}</div>
+            <div class="stat-note">连续全部答对 2 次</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">累计错空</div>
+            <div class="stat-value">${s.totalWrongBlank}</div>
+            <div class="stat-note">${wrongCount} 条法条有错题</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">答题记录</div>
+            <div class="stat-value">${s.totalAttempts}</div>
+            <div class="stat-note">${escapeHtml(syncNote)}</div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <h2>开始练习</h2>
+          <span class="hint">一条法条一张卡 · 2—4 个空</span>
+        </div>
+        <div class="mode-grid">
+          <button type="button" class="mode-card" data-action="start-mode" data-mode="random20">
+            <div class="mode-icon">20</div>
+            <div><div class="mode-title">20 题训练</div><div class="mode-desc">从 95 条中随机抽取 20 条，不重复。</div></div>
+          </button>
+          <button type="button" class="mode-card blue" data-action="start-mode" data-mode="all95">
+            <div class="mode-icon">95</div>
+            <div><div class="mode-title">95 题全练</div><div class="mode-desc">95 条全部出现，随机打乱顺序。</div></div>
+          </button>
+          <button type="button" class="mode-card green" data-action="start-mode" data-mode="infinite">
+            <div class="mode-icon">∞</div>
+            <div><div class="mode-title">无限模式</div><div class="mode-desc">优先抽错题较多、较久没练的法条，避免连续重复。</div></div>
+          </button>
+          <button type="button" class="mode-card amber" data-action="start-mode" data-mode="wrong">
+            <div class="mode-icon">!</div>
+            <div><div class="mode-title">错题重练</div><div class="mode-desc">${wrongCount ? `当前有 ${wrongCount} 条法条有错题记录。` : '还没有错题记录，先去练一组吧。'}</div></div>
+          </button>
+        </div>
+
+        <div class="section-heading">
+          <h2>章节进度</h2>
+          <span class="hint">已练 / 熟练</span>
+        </div>
+        <div class="chapter-list">${chapterRows}</div>
+      </section>
+    `;
+  }
+
+  function renderRecite() {
+    const chapterOptions = ['<option value="all">全部章节</option>']
+      .concat(BANK.chapters.map((c) => `<option value="${c.index}">${escapeHtml(c.no)}　${escapeHtml(c.title)}</option>`))
+      .join('');
+
+    const chapterHtml = BANK.chapters.map((chapter) => {
+      const articles = BANK.articles.filter((a) => a.chapterIndex === chapter.index);
+      const articleHtml = articles.map((a) => {
+        const badges = [masteryBadge(a.number, true), wrongBadge(a.number)].filter(Boolean).join(' ');
+        return `
+          <article class="recite-article" data-article="${a.number}">
+            <div class="recite-article-head">
+              <div class="recite-num">${escapeHtml(a.numberCn)} ${badges}</div>
+              <div class="article-actions">
+                <button type="button" class="icon-btn" data-action="copy-article" data-article="${a.number}">复制</button>
+              </div>
+            </div>
+            <div class="recite-text">${paragraphsHtml(a)}</div>
+          </article>`;
+      }).join('');
+      return `
+        <details class="chapter-block" data-chapter="${chapter.index}" ${chapter.index === 1 ? 'open' : ''}>
+          <summary>
+            <span class="chapter-title-wrap">${escapeHtml(chapter.no)}　${escapeHtml(chapter.title)} <span class="chapter-badge">${articles.length} 条</span></span>
+          </summary>
+          <div class="recite-list">${articleHtml}</div>
+        </details>`;
+    }).join('');
+
+    return `
+      <section class="recite-view">
+        <div class="page-title-row">
+          <div>
+            <div class="page-eyebrow">法条原文</div>
+            <h1 class="page-title">背诵模式</h1>
+            <p class="page-description">查看全部 95 条法条原文，可搜索法条编号或关键词，也可复制单条或全部法条。</p>
+          </div>
+        </div>
+        <div class="recite-controls">
+          <input id="reciteSearch" class="search-box" type="search" placeholder="搜索条号或关键词，例如：过错、连带责任、1254" autocomplete="off">
+          <select id="reciteChapter" class="select-box" aria-label="按章筛选">${chapterOptions}</select>
+        </div>
+        <div class="recite-actions">
+          <div class="recite-count" id="reciteCount">显示 95 / 95 条</div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary btn-small" data-action="expand-all">展开全部</button>
+            <button type="button" class="btn btn-secondary btn-small" data-action="collapse-all">收起全部</button>
+            <button type="button" class="btn btn-primary btn-small" data-action="copy-all">复制全部法条</button>
+          </div>
+        </div>
+        <div id="reciteChapters">${chapterHtml}</div>
+      </section>
+    `;
+  }
+
+  function applyReciteFilter() {
+    const searchEl = document.getElementById('reciteSearch');
+    const chapterEl = document.getElementById('reciteChapter');
+    const countEl = document.getElementById('reciteCount');
+    if (!searchEl || !chapterEl || !countEl) return;
+    const q = searchEl.value.trim().toLowerCase();
+    const chapterFilter = chapterEl.value;
+    let visibleCount = 0;
+    document.querySelectorAll('#reciteChapters .chapter-block').forEach((details) => {
+      const chapterIndex = Number(details.dataset.chapter);
+      let chapterVisible = 0;
+      details.querySelectorAll('.recite-article').forEach((card) => {
+        const article = articleByNumber(card.dataset.article);
+        const haystack = `${article.number} ${article.numberCn} ${article.chapterNo} ${article.chapterTitle} ${article.text}`.toLowerCase();
+        const chapterOk = chapterFilter === 'all' || chapterIndex === Number(chapterFilter);
+        const textOk = !q || haystack.includes(q);
+        const show = chapterOk && textOk;
+        card.classList.toggle('hidden', !show);
+        if (show) chapterVisible += 1;
+      });
+      details.classList.toggle('hidden', chapterVisible === 0);
+      if (q || chapterFilter !== 'all') details.open = chapterVisible > 0;
+      visibleCount += chapterVisible;
+    });
+    countEl.textContent = `显示 ${visibleCount} / ${BANK.meta.articleCount} 条`;
+  }
+
+  function renderWrong() {
+    const s = state.stats;
+    if (!s.wrongNumbers.length) {
+      return `
+        <section class="wrong-view">
+          <div class="page-title-row">
+            <div>
+              <div class="page-eyebrow">错题本</div>
+              <h1 class="page-title">错题本</h1>
+            </div>
+          </div>
+          <div class="card empty-state">
+            <div class="empty-mark">✓</div>
+            <h2 class="empty-title">还没有错题记录</h2>
+            <p class="empty-text">完成任意一组练习后，答错的法条会自动出现在这里。同一条法条始终只保留一张错题卡。</p>
+            <div class="btn-row" style="justify-content:center;margin-top:18px">
+              <button type="button" class="btn btn-primary" data-action="go-home">去练习</button>
+            </div>
+          </div>
+        </section>`;
+    }
+
+    const cards = s.wrongNumbers.map((number, index) => {
+      const article = articleByNumber(number);
+      const stats = s.byArticle[number];
+      const points = stats.wrongPoints.map((point) =>
+        `<span class="wrong-point">${escapeHtml(point.answer)} <span class="wrong-point-count">×${point.count}</span></span>`
+      ).join('');
+      return `
+        <article class="wrong-card">
+          <div class="wrong-card-head">
+            <div class="wrong-title-wrap">
+              <span class="wrong-rank">${index + 1}</span>
+              <div>
+                <div class="wrong-title">${escapeHtml(article.numberCn)}</div>
+                <div class="small-muted">${escapeHtml(article.chapterNo)}　${escapeHtml(article.chapterTitle)}</div>
+              </div>
+            </div>
+            <div class="article-badges">${masteryBadge(number, true)}</div>
+          </div>
+          <div class="wrong-metrics">
+            <span class="badge badge-wrong">累计错空 ${stats.wrongBlankTotal} 次</span>
+            <span class="badge badge-neutral">答错 ${stats.wrongAttempts} 次</span>
+            <span class="badge badge-neutral">练过 ${stats.attempts} 次</span>
+          </div>
+          <div class="wrong-points">${points || '<span class="small-muted">暂无具体错空信息</span>'}</div>
+          <details class="wrong-details">
+            <summary>查看法条原文</summary>
+            <div class="wrong-detail-text">${paragraphsHtml(article)}</div>
+          </details>
+        </article>`;
+    }).join('');
+
+    return `
+      <section class="wrong-view">
+        <div class="page-title-row">
+          <div>
+            <div class="page-eyebrow">错题本</div>
+            <h1 class="page-title">错题本</h1>
+            <p class="page-description">按法条合并，同一法条只有一张卡；默认按累计错空次数从高到低排列。</p>
+          </div>
+        </div>
+        <div class="wrong-toolbar">
+          <div class="wrong-summary">有错法条 ${s.wrongArticleCount} 条 · 累计错空 ${s.totalWrongBlank} 次</div>
+          <button type="button" class="btn btn-primary btn-small" data-action="start-wrong">开始错题重练</button>
+        </div>
+        ${cards}
+      </section>
+    `;
+  }
+
+  function renderProfile() {
+    const code = state.settings.syncCode;
+    const formatted = code ? Core.formatSyncCode(code) : '未设置';
+    const masked = code ? '••••-••••-••••-••••' : '未设置';
+    const pending = pendingCount();
+    const statusText = !code ? '未设置同步码'
+      : state.sync.status === 'syncing' ? '正在同步…'
+        : state.sync.status === 'ok' ? `已同步（上次：${formatDateTime(state.settings.lastSyncAt)}）`
+          : state.sync.status === 'offline' ? '当前离线，答题记录已保存在本机'
+            : state.sync.status === 'local' ? '本地模式：当前网页未连接云同步服务'
+              : state.sync.status === 'error' ? `同步异常：${state.sync.message || '请检查网络或重新部署'}`
+                : `等待同步（待同步 ${pending} 条）`;
+
+    return `
+      <section class="profile-view">
+        <div class="page-title-row">
+          <div>
+            <div class="page-eyebrow">同步与备份</div>
+            <h1 class="page-title">我的</h1>
+            <p class="page-description">同一个同步码在手机、电脑、平板之间自动合并进度；朋友请使用她自己的同步码。</p>
+          </div>
+        </div>
+        <div class="profile-grid">
+          <div class="card profile-card">
+            <h3>我的同步码</h3>
+            <div class="code-display">
+              <div class="code-value" id="profileCodeValue">${escapeHtml(state.profileShowCode ? formatted : masked)}</div>
+              <div class="btn-row">
+                <button type="button" class="btn btn-secondary btn-small" data-action="toggle-code">${state.profileShowCode ? '隐藏' : '显示'}</button>
+                <button type="button" class="btn btn-primary btn-small" data-action="copy-code">复制</button>
+              </div>
+            </div>
+            <p class="code-note">同步码是读取你答题进度的凭证。请妥善保存，不要发到公开群聊中。朋友打开同一个网址后，点击“新建我的进度”生成她自己的同步码即可。</p>
+            <div class="kv-list">
+              <div class="kv-row"><span class="kv-key">同步状态</span><span class="kv-val">${escapeHtml(statusText)}</span></div>
+              <div class="kv-row"><span class="kv-key">待同步记录</span><span class="kv-val">${pending} 条</span></div>
+              <div class="kv-row"><span class="kv-key">本机答题记录</span><span class="kv-val">${state.events.length} 条</span></div>
+              <div class="kv-row"><span class="kv-key">已练法条</span><span class="kv-val">${state.stats.practicedCount} / 95</span></div>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" data-action="sync-now">立即同步</button>
+              <button type="button" class="btn btn-secondary" data-action="switch-code">切换 / 输入同步码</button>
+            </div>
+          </div>
+
+          <div class="card profile-card">
+            <h3>多端使用</h3>
+            <ol class="guide-steps">
+              <li>把本网页网址发到手机、电脑或平板浏览器。</li>
+              <li>选择“输入已有同步码”，输入上面这 16 位同步码。</li>
+              <li>每次联网打开或答题后，进度会自动上传并合并。</li>
+              <li>断网也能刷题，恢复网络后会自动补传。</li>
+            </ol>
+            <div class="notice green" style="margin-top:14px">你的朋友不需要 GitHub 或 Cloudflare 账号，只需要打开同一个网址，并生成她自己的同步码。</div>
+            <h3 style="margin-top:20px">备份与恢复</h3>
+            <p class="code-note" style="margin-bottom:11px">导出文件包含全部答题事件，可在另一台设备导入合并。</p>
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary" data-action="export-data">导出进度 JSON</button>
+              <button type="button" class="btn btn-secondary" data-action="import-data">导入进度 JSON</button>
+              <input id="importFile" type="file" accept=".json,application/json" class="hidden">
+            </div>
+            <div class="notice" style="margin-top:14px">同步码遗失后无法从服务器找回，只能通过已同步设备或导出的备份文件恢复。建议首次使用时先保存同步码。</div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  function renderPracticeSummary() {
+    const p = state.practice;
+    const events = p.sessionEvents || [];
+    const total = events.length;
+    const correct = events.filter((e) => e.allCorrect).length;
+    const wrong = total - correct;
+    const accuracy = total ? Math.round((correct / total) * 100) : 0;
+    const mode = MODE_META[p.mode] || { title: '练习' };
+    return `
+      <section class="practice-view">
+        <div class="practice-toolbar">
+          <button type="button" class="btn btn-secondary btn-small" data-action="exit-practice">← 退出</button>
+          <div class="practice-progress">${escapeHtml(mode.title)} · 本组完成</div>
+          <span></span>
+        </div>
+        <div class="card session-summary">
+          <div class="summary-mark">${accuracy >= 80 ? '✓' : '法'}</div>
+          <h1 class="summary-title">本组完成</h1>
+          <p class="summary-text">已提交的答题记录已经保存${navigator.onLine ? '，并会同步到其他设备' : '到本机，联网后会自动同步'}。</p>
+          <div class="summary-grid">
+            <div class="summary-stat"><strong>${total}</strong><span>完成法条</span></div>
+            <div class="summary-stat"><strong>${correct}</strong><span>全部答对</span></div>
+            <div class="summary-stat"><strong>${accuracy}%</strong><span>整题正确率</span></div>
+          </div>
+          <p class="summary-text">有 ${wrong} 道法条至少错了一个空；错题已按法条自动合并到错题本。</p>
+          <div class="btn-row" style="justify-content:center;margin-top:19px">
+            <button type="button" class="btn btn-primary" data-action="restart-session">再来一组</button>
+            <button type="button" class="btn btn-secondary" data-action="go-home">返回首页</button>
+          </div>
+        </div>
+      </section>`;
+  }
+
+  function renderArticleBlanks(article, variant, practice) {
+    const resultMap = practice.result
+      ? Object.fromEntries(practice.result.blanks.map((b) => [b.key, b]))
+      : null;
+    let globalCursor = 0;
+    const parts = [];
+    article.paragraphs.forEach((paragraph, paragraphIndex) => {
+      const pStart = globalCursor;
+      const pEnd = pStart + paragraph.length;
+      const blanks = variant.blanks
+        .map((b, index) => ({ ...b, index }))
+        .filter((b) => b.start >= pStart && b.end <= pEnd)
+        .sort((a, b) => a.start - b.start);
+      let localCursor = 0;
+      let html = '';
+      for (const blank of blanks) {
+        const start = blank.start - pStart;
+        const end = blank.end - pStart;
+        html += escapeHtml(paragraph.slice(localCursor, start));
+        const chosen = practice.selections[blank.key];
+        const result = resultMap ? resultMap[blank.key] : null;
+        let className = 'inline-blank';
+        let label = '';
+        if (practice.submitted && result) {
+          if (result.correct) {
+            className += ' correct';
+            label = `<span class="blank-num">${blank.index + 1}</span><span class="blank-value">${escapeHtml(blank.answer)}</span>`;
+          } else {
+            className += ' wrong';
+            label = `<span class="blank-num">${blank.index + 1}</span><span class="blank-value">✗ ${escapeHtml(chosen || '未选')}</span>`;
+          }
+        } else {
+          if (chosen) {
+            className += ' answered';
+            label = `<span class="blank-num">${blank.index + 1}</span><span class="blank-value">${escapeHtml(chosen)}</span>`;
+          } else {
+            label = `<span class="blank-num">${blank.index + 1}</span><span class="blank-value">选择</span>`;
+          }
+          if (blank.index === practice.activeBlankIndex) className += ' active';
+        }
+        html += `<button type="button" class="${className}" data-action="select-blank" data-index="${blank.index}" ${practice.submitted ? 'disabled' : ''}>${label}</button>`;
+        localCursor = end;
+      }
+      html += escapeHtml(paragraph.slice(localCursor));
+      parts.push(`<p>${html}</p>`);
+      globalCursor = pEnd + (paragraphIndex < article.paragraphs.length - 1 ? 1 : 0);
+    });
+    return parts.join('');
+  }
+
+  function renderPractice() {
+    if (!state.practice) return '';
+    if (state.practice.phase === 'summary') return renderPracticeSummary();
+    const p = state.practice;
+    const article = p.currentArticle;
+    const variant = p.currentVariant;
+    const stats = state.stats.byArticle[article.number];
+    const isFixed = p.mode === 'random20' || p.mode === 'all95';
+    const totalText = isFixed ? `第 <strong>${p.queueIndex + 1}</strong> / ${p.queue.length} 题`
+      : p.mode === 'wrong' ? `错题重练 · 已答 <strong>${p.answered}</strong> 题`
+        : `无限模式 · 已答 <strong>${p.answered}</strong> 题`;
+    const articleHtml = `<div class="article-text">${renderArticleBlanks(article, variant, p)}</div>`;
+
+    let answerArea = '';
+    if (!p.submitted) {
+      const active = variant.blanks[p.activeBlankIndex] || variant.blanks[0];
+      const selected = p.selections[active.key];
+      const answeredCount = variant.blanks.filter((b) => p.selections[b.key] != null).length;
+      const stepper = variant.blanks.map((b, index) => {
+        const done = p.selections[b.key] != null;
+        const cls = `step-dot${index === p.activeBlankIndex ? ' active' : ''}${done ? ' done' : ''}`;
+        return `<button type="button" class="${cls}" data-action="select-blank" data-index="${index}">空${index + 1}</button>`;
+      }).join('');
+      const options = active.options.map((option, index) => {
+        const letter = String.fromCharCode(65 + index);
+        const isSelected = selected === option;
+        return `<button type="button" class="option-btn${isSelected ? ' selected' : ''}" data-action="select-option" data-key="${escapeHtml(active.key)}" data-value="${escapeHtml(option)}">
+          <span class="option-letter">${letter}</span><span>${escapeHtml(option)}</span>
+        </button>`;
+      }).join('');
+      answerArea = `
+        <div class="answer-panel card">
+          <div class="blank-stepper">${stepper}</div>
+          <p class="answer-prompt">正在作答 <strong>空 ${p.activeBlankIndex + 1}</strong>：从 4 个选项中选择最符合法条原文的一项。</p>
+          <div class="option-grid">${options}</div>
+          <div class="submit-row">
+            <span class="submit-hint">已选 ${answeredCount} / ${variant.blanks.length} 空</span>
+            <button type="button" class="btn btn-primary" data-action="submit-answer" ${answeredCount === variant.blanks.length ? '' : 'disabled'}>提交答案</button>
+          </div>
+        </div>`;
+    } else {
+      const result = p.result;
+      const rows = result.blanks.map((b, index) => {
+        const chosen = p.selections[b.key] || b.chosen || '未选';
+        return `<div class="result-row ${b.correct ? 'correct' : 'wrong'}">
+          <span class="mark">${b.correct ? '✓' : '✗'}</span>
+          <div>
+            <div><strong>空 ${index + 1}</strong> · 你的答案：${escapeHtml(chosen)}</div>
+            <div class="result-answer">正确答案：<strong>${escapeHtml(b.answer)}</strong></div>
+          </div>
+        </div>`;
+      }).join('');
+      const isLast = isFixed && p.queueIndex + 1 >= p.queue.length;
+      answerArea = `
+        <div class="result-box card">
+          <div class="result-head">
+            <div class="result-title ${result.allCorrect ? 'correct' : 'wrong'}">${result.allCorrect ? '全部答对' : `答错 ${result.blanks.filter((b) => !b.correct).length} 个空`}</div>
+            <span class="badge badge-neutral">已记录</span>
+          </div>
+          <div class="result-list">${rows}</div>
+          <div class="original-article">
+            <div class="original-label">法条原文</div>
+            ${paragraphsHtml(article)}
+          </div>
+          <div class="submit-row">
+            <span class="submit-hint">已计入错题本和熟练度统计</span>
+            <button type="button" class="btn btn-primary" data-action="next-question">${isLast ? '查看本组总结' : '下一题'}</button>
+          </div>
+        </div>`;
+    }
+
+    return `
+      <section class="practice-view">
+        <div class="practice-toolbar">
+          <button type="button" class="btn btn-secondary btn-small" data-action="exit-practice">← 退出</button>
+          <div class="practice-progress">${totalText}</div>
+          <span></span>
+        </div>
+        <article class="article-card card">
+          <div class="article-meta">
+            <div>
+              <div class="article-chapter">${escapeHtml(article.chapterNo)}　${escapeHtml(article.chapterTitle)}</div>
+              <div class="article-number">${escapeHtml(article.numberCn)}</div>
+            </div>
+            <div class="article-badges">
+              ${currentMasteryBadgeForPractice(article)}
+              ${stats.wrongBlankTotal > 0 ? `<span class="badge badge-wrong">累计错空 ${stats.wrongBlankTotal}</span>` : ''}
+            </div>
+          </div>
+          ${articleHtml}
+        </article>
+        ${answerArea}
+      </section>
+    `;
+  }
+
+  function renderApp() {
+    document.body.classList.toggle('in-practice', state.view === 'practice');
+    mainNav.classList.toggle('hidden', state.view === 'practice');
+    mainNav.querySelectorAll('.nav-item').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.view === state.view);
+    });
+    renderSyncPill();
+    if (state.view === 'home') mainContent.innerHTML = renderHome();
+    else if (state.view === 'recite') mainContent.innerHTML = renderRecite();
+    else if (state.view === 'wrong') mainContent.innerHTML = renderWrong();
+    else if (state.view === 'profile') mainContent.innerHTML = renderProfile();
+    else if (state.view === 'practice') mainContent.innerHTML = renderPractice();
+    if (state.view === 'recite') applyReciteFilter();
+  }
+
+  function startPractice(mode) {
+    if (!state.settings.syncCode) {
+      openOnboarding({ first: true });
+      return;
+    }
+    if (mode === 'wrong' && state.stats.wrongNumbers.length === 0) {
+      showToast('还没有错题记录，先去练习一组吧');
+      return;
+    }
+    const allNumbers = allArticleNumbers();
+    let queue = null;
+    let total = null;
+    if (mode === 'random20') {
+      queue = Core.createSampleQueue(allNumbers, 20);
+      total = queue.length;
+    } else if (mode === 'all95') {
+      queue = Core.shuffled(allNumbers);
+      total = queue.length;
+    }
+    state.practice = {
+      mode,
+      sessionId: Core.uuid(),
+      queue,
+      queueIndex: 0,
+      total,
+      answered: 0,
+      correct: 0,
+      sessionEvents: [],
+      currentArticle: null,
+      currentVariant: null,
+      selections: {},
+      activeBlankIndex: 0,
+      submitted: false,
+      result: null,
+      phase: 'question',
+      lastAsked: null,
+    };
+    state.view = 'practice';
+    loadNextQuestionIntoPractice(queue ? queue[0] : chooseNextNumberForMode(mode, null));
+    renderApp();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function chooseNextNumberForMode(mode, lastArticle) {
+    const now = Date.now();
+    if (mode === 'wrong') {
+      return Core.chooseWrongArticle(BANK, state.stats, lastArticle, now);
+    }
+    return Core.chooseInfiniteArticle(BANK, state.stats, lastArticle, now);
+  }
+
+  function loadNextQuestionIntoPractice(number) {
+    const p = state.practice;
+    if (!number) {
+      p.phase = 'summary';
+      return;
+    }
+    const article = articleByNumber(number);
+    if (!article) throw new Error('找不到法条：' + number);
+    const previous = state.stats.byArticle[number] ? state.stats.byArticle[number].lastVariant : null;
+    p.currentArticle = article;
+    p.currentVariant = Core.chooseVariant(article, previous);
+    p.selections = {};
+    p.activeBlankIndex = 0;
+    p.submitted = false;
+    p.result = null;
+    p.lastAsked = number;
+    p.phase = 'question';
+  }
+
+  function renderPracticeIntoMain() {
+    if (state.view !== 'practice') return;
+    mainContent.innerHTML = renderPractice();
+    renderSyncPill();
+  }
+
+  function chooseOption(key, value) {
+    const p = state.practice;
+    if (!p || p.submitted) return;
+    p.selections[key] = value;
+    const nextUnanswered = p.currentVariant.blanks.findIndex((b) => p.selections[b.key] == null);
+    if (nextUnanswered >= 0) p.activeBlankIndex = nextUnanswered;
+    renderPracticeIntoMain();
+  }
+
+  function setActiveBlank(index) {
+    const p = state.practice;
+    if (!p || p.submitted) return;
+    if (index >= 0 && index < p.currentVariant.blanks.length) {
+      p.activeBlankIndex = index;
+      renderPracticeIntoMain();
+    }
+  }
+
+  function submitCurrentQuestion() {
+    const p = state.practice;
+    if (!p || p.submitted) return;
+    if (p.currentVariant.blanks.some((b) => p.selections[b.key] == null)) {
+      showToast('请先完成全部挖空');
+      return;
+    }
+    const event = Core.createAnswerEvent({
+      article: p.currentArticle,
+      variant: p.currentVariant,
+      selections: p.selections,
+      mode: p.mode,
+      sessionId: p.sessionId,
+      deviceId: state.settings.deviceId,
+    });
+    p.submitted = true;
+    p.result = event;
+    p.answered += 1;
+    if (event.allCorrect) p.correct += 1;
+    p.sessionEvents.push(event);
+    state.events = Core.mergeEvents(state.events, [event]);
+    saveProfile();
+    recomputeStats();
+    renderPracticeIntoMain();
+    scheduleSync();
+  }
+
+  function goNextQuestion() {
+    const p = state.practice;
+    if (!p || !p.submitted) return;
+    const fixed = p.mode === 'random20' || p.mode === 'all95';
+    if (fixed) {
+      if (p.queueIndex + 1 >= p.queue.length) {
+        p.phase = 'summary';
+        renderPracticeIntoMain();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      p.queueIndex += 1;
+      loadNextQuestionIntoPractice(p.queue[p.queueIndex]);
+    } else {
+      const previousNumber = p.currentArticle ? p.currentArticle.number : null;
+      const nextNumber = chooseNextNumberForMode(p.mode, previousNumber);
+      if (!nextNumber) {
+        p.phase = 'summary';
+      } else {
+        loadNextQuestionIntoPractice(nextNumber);
+      }
+    }
+    renderPracticeIntoMain();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function exitPractice() {
+    const p = state.practice;
+    if (p && p.answered > 0) {
+      if (!window.confirm('退出当前练习？已经提交的答题记录会保留。')) return;
+    }
+    state.practice = null;
+    state.view = 'home';
+    renderApp();
+  }
+
+  function copyAllArticles() {
+    const lines = [];
+    for (const chapter of BANK.chapters) {
+      lines.push(`${chapter.no}　${chapter.title}`);
+      for (const article of BANK.articles.filter((a) => a.chapterIndex === chapter.index)) {
+        lines.push(`${article.numberCn}　${article.text}`);
+        lines.push('');
+      }
+    }
+    copyText(lines.join('\n'), '全部 95 条法条已复制');
+  }
+
+  function copySingleArticle(number) {
+    const article = articleByNumber(number);
+    if (!article) return;
+    copyText(`${article.numberCn}　${article.text}`, `${article.numberCn} 已复制`);
+  }
+
+  function exportData() {
+    const payload = {
+      format: 'tort-review-backup',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      events: state.events,
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const date = new Date().toISOString().slice(0, 10);
+    a.href = url;
+    a.download = `侵权法复习进度-${date}.json`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+    showToast('备份文件已导出');
+  }
+
+  async function handleImportFile(file) {
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const payload = JSON.parse(text);
+      const check = Core.validateBackupPayload(payload);
+      if (!check.ok) {
+        showToast('导入失败：' + check.error);
+        return;
+      }
+      const merged = Core.mergeEvents(state.events, check.events);
+      const added = merged.length - state.events.length;
+      state.events = merged;
+      saveProfile();
+      recomputeStats();
+      renderApp();
+      showToast(`导入完成，新增 ${added} 条答题记录`);
+      scheduleSync();
+    } catch (_) {
+      showToast('导入失败：文件无法读取或不是有效 JSON');
+    }
+  }
+
+  function openOnboarding(options = {}) {
+    state.modal = {
+      type: 'onboarding',
+      step: 'choose',
+      generatedCode: '',
+      error: '',
+      canClose: !options.first && Boolean(state.settings.syncCode),
+    };
+    renderModal();
+  }
+
+  function closeModal() {
+    state.modal = null;
+    modalRoot.innerHTML = '';
+    document.body.style.overflow = '';
+  }
+
+  function renderModal() {
+    if (!state.modal) {
+      modalRoot.innerHTML = '';
+      return;
+    }
+    document.body.style.overflow = 'hidden';
+    const m = state.modal;
+    let body = '';
+    if (m.step === 'choose') {
+      body = `
+        <div class="modal-head">
+          <h2 class="modal-title">先设置你的同步码</h2>
+          ${m.canClose ? '<button type="button" class="modal-close" data-modal-action="close" aria-label="关闭">×</button>' : ''}
+        </div>
+        <p class="modal-text">同步码相当于你的学习进度钥匙。同一人的手机、电脑、平板输入同一个同步码，进度会自动合并；不同人请各自新建。</p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" data-modal-action="new-code">新建我的进度（生成同步码）</button>
+          <button type="button" class="btn btn-secondary" data-modal-action="existing-code">输入已有同步码</button>
+        </div>
+        <p class="modal-note">这一步不需要登录 GitHub 或云平台账号。朋友打开同一个网址后，新建她自己的同步码即可。</p>`;
+    } else if (m.step === 'existing') {
+      body = `
+        <div class="modal-head">
+          <h2 class="modal-title">输入已有同步码</h2>
+          ${m.canClose ? '<button type="button" class="modal-close" data-modal-action="close" aria-label="关闭">×</button>' : ''}
+        </div>
+        <p class="modal-text">输入另一台设备上已经生成的 16 位同步码。同步码不区分大小写，可带空格或短横线。</p>
+        <input id="syncCodeInput" class="code-input" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="XXXX-XXXX-XXXX-XXXX">
+        <div id="modalError" class="notice hidden" style="margin-top:10px"></div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" data-modal-action="enter-existing">进入</button>
+          <button type="button" class="btn btn-ghost" data-modal-action="back">返回</button>
+        </div>`;
+    } else if (m.step === 'generated') {
+      const formatted = Core.formatSyncCode(m.generatedCode);
+      body = `
+        <div class="modal-head">
+          <h2 class="modal-title">你的同步码已生成</h2>
+          ${m.canClose ? '<button type="button" class="modal-close" data-modal-action="close" aria-label="关闭">×</button>' : ''}
+        </div>
+        <p class="modal-text">请先复制保存。以后在手机、电脑、平板输入同一个同步码，就会自动合并进度。</p>
+        <div class="code-box">
+          <div class="code-value">${escapeHtml(formatted)}</div>
+          <button type="button" class="btn btn-secondary btn-small" data-modal-action="copy-generated" style="margin-top:11px">复制同步码</button>
+        </div>
+        <p class="modal-note">同步码遗失后无法从服务器找回；如果其他设备已经同步，或你导出了备份文件，仍可恢复进度。</p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" data-modal-action="use-generated">我已保存，开始使用</button>
+          <button type="button" class="btn btn-ghost" data-modal-action="back">返回</button>
+        </div>`;
+    }
+    modalRoot.innerHTML = `<div class="modal-backdrop" id="modalBackdrop"><div class="modal-card" role="dialog" aria-modal="true">${body}</div></div>`;
+    if (m.step === 'existing') {
+      const input = document.getElementById('syncCodeInput');
+      if (input) setTimeout(() => input.focus(), 40);
+    }
+  }
+
+  function showModalError(message) {
+    if (!state.modal) return;
+    state.modal.error = message;
+    const el = document.getElementById('modalError');
+    if (el) {
+      el.textContent = message;
+      el.classList.remove('hidden');
+    }
+  }
+
+  function enterSyncCode(code) {
+    const normalized = Core.normalizeSyncCode(code);
+    if (!Core.isValidSyncCode(normalized)) {
+      showModalError('同步码应为 16 位大写字母和数字，且不含 0、1、I、O');
+      return;
+    }
+    state.settings.syncCode = normalized;
+    state.settings.lastSyncAt = 0;
+    saveSettings();
+    loadProfile();
+    recomputeStats();
+    closeModal();
+    state.view = 'home';
+    state.practice = null;
+    document.body.classList.remove('in-practice');
+    renderApp();
+    showToast('已进入同步进度');
+    syncNow({ silent: true, force: true });
+  }
+
+  function handleModalClick(event) {
+    if (!state.modal) return;
+    const target = event.target;
+    if (target && target.id === 'modalBackdrop') {
+      if (state.modal.canClose) closeModal();
+      return;
+    }
+    const btn = target.closest ? target.closest('[data-modal-action]') : null;
+    if (!btn) return;
+    const action = btn.dataset.modalAction;
+    if (action === 'close') {
+      if (state.modal.canClose) closeModal();
+    } else if (action === 'new-code') {
+      state.modal.generatedCode = Core.generateSyncCode(16);
+      state.modal.step = 'generated';
+      state.modal.error = '';
+      renderModal();
+    } else if (action === 'existing-code') {
+      state.modal.step = 'existing';
+      state.modal.error = '';
+      renderModal();
+    } else if (action === 'back') {
+      state.modal.step = 'choose';
+      state.modal.error = '';
+      renderModal();
+    } else if (action === 'copy-generated') {
+      copyText(Core.formatSyncCode(state.modal.generatedCode), '同步码已复制');
+    } else if (action === 'use-generated') {
+      enterSyncCode(state.modal.generatedCode);
+    } else if (action === 'enter-existing') {
+      const input = document.getElementById('syncCodeInput');
+      const code = input ? input.value : '';
+      const normalized = Core.normalizeSyncCode(code);
+      if (!Core.isValidSyncCode(normalized)) {
+        showModalError('同步码应为 16 位大写字母和数字，且不含 0、1、I、O');
+        if (input) input.focus();
+        return;
+      }
+      enterSyncCode(normalized);
+    }
+  }
+
+  function handleModalKeydown(event) {
+    if (!state.modal) return;
+    if (event.key === 'Enter' && state.modal.step === 'existing') {
+      const active = document.activeElement;
+      if (active && active.id === 'syncCodeInput') {
+        event.preventDefault();
+        const normalized = Core.normalizeSyncCode(active.value);
+        if (!Core.isValidSyncCode(normalized)) {
+          showModalError('同步码应为 16 位大写字母和数字，且不含 0、1、I、O');
+          return;
+        }
+        enterSyncCode(normalized);
+      }
+    }
+  }
+
+  function handleMainClick(event) {
+    const btn = event.target.closest ? event.target.closest('button') : null;
+    if (!btn) return;
+    const action = btn.dataset.action;
+    if (!action) return;
+
+    if (action === 'start-mode') {
+      startPractice(btn.dataset.mode);
+    } else if (action === 'start-wrong') {
+      startPractice('wrong');
+    } else if (action === 'exit-practice') {
+      exitPractice();
+    } else if (action === 'select-blank') {
+      setActiveBlank(Number(btn.dataset.index));
+    } else if (action === 'select-option') {
+      chooseOption(btn.dataset.key, btn.dataset.value);
+    } else if (action === 'submit-answer') {
+      submitCurrentQuestion();
+    } else if (action === 'next-question') {
+      goNextQuestion();
+    } else if (action === 'restart-session') {
+      const mode = state.practice ? state.practice.mode : 'random20';
+      startPractice(mode);
+    } else if (action === 'go-home') {
+      state.practice = null;
+      state.view = 'home';
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else if (action === 'expand-all') {
+      document.querySelectorAll('#reciteChapters details').forEach((d) => {
+        if (!d.classList.contains('hidden')) d.open = true;
+      });
+    } else if (action === 'collapse-all') {
+      document.querySelectorAll('#reciteChapters details').forEach((d) => { d.open = false; });
+    } else if (action === 'copy-all') {
+      copyAllArticles();
+    } else if (action === 'copy-article') {
+      copySingleArticle(Number(btn.dataset.article));
+    } else if (action === 'toggle-code') {
+      state.profileShowCode = !state.profileShowCode;
+      renderApp();
+    } else if (action === 'copy-code') {
+      if (state.settings.syncCode) copyText(Core.formatSyncCode(state.settings.syncCode), '同步码已复制');
+    } else if (action === 'sync-now') {
+      syncNow({ silent: false, force: true });
+    } else if (action === 'export-data') {
+      exportData();
+    } else if (action === 'import-data') {
+      const input = document.getElementById('importFile');
+      if (input) input.click();
+    } else if (action === 'switch-code') {
+      openOnboarding({ first: false });
+    }
+  }
+
+  function handleMainInput(event) {
+    if (event.target && (event.target.id === 'reciteSearch' || event.target.id === 'reciteChapter')) {
+      applyReciteFilter();
+    }
+  }
+
+  function handleMainChange(event) {
+    if (event.target && event.target.id === 'importFile') {
+      const file = event.target.files && event.target.files[0];
+      handleImportFile(file);
+      event.target.value = '';
+    } else if (event.target && event.target.id === 'reciteChapter') {
+      applyReciteFilter();
+    }
+  }
+
+  function registerServiceWorker() {
+    if (!('serviceWorker' in navigator)) return;
+    if (!window.location.protocol.startsWith('http')) return;
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+
+  function bindGlobalEvents() {
+    mainContent.addEventListener('click', handleMainClick);
+    mainContent.addEventListener('input', handleMainInput);
+    mainContent.addEventListener('change', handleMainChange);
+    modalRoot.addEventListener('click', handleModalClick);
+    modalRoot.addEventListener('keydown', handleModalKeydown);
+    mainNav.addEventListener('click', (event) => {
+      const btn = event.target.closest ? event.target.closest('.nav-item') : null;
+      if (!btn) return;
+      const view = btn.dataset.view;
+      if (view === state.view && !state.practice) return;
+      if (state.view === 'practice' && state.practice && state.practice.answered > 0) {
+        if (!window.confirm('退出当前练习？已经提交的答题记录会保留。')) return;
+      }
+      state.practice = null;
+      state.view = view;
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    brandHome.addEventListener('click', () => {
+      if (state.view === 'practice' && state.practice && state.practice.answered > 0) {
+        if (!window.confirm('退出当前练习？已经提交的答题记录会保留。')) return;
+      }
+      state.practice = null;
+      state.view = 'home';
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    brandHome.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        brandHome.click();
+      }
+    });
+    syncPill.addEventListener('click', () => {
+      if (state.view === 'practice') {
+        if (!window.confirm('退出当前练习并打开同步设置？已经提交的答题记录会保留。')) return;
+        state.practice = null;
+      }
+      state.view = 'profile';
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    window.addEventListener('online', () => {
+      if (state.settings.syncCode) syncNow({ silent: true, force: true });
+      else renderSyncPill();
+    });
+    window.addEventListener('offline', () => {
+      if (state.settings.syncCode) setSyncStatus('offline', '');
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && state.settings.syncCode && navigator.onLine) {
+        syncNow({ silent: true });
+      }
+    });
+  }
+
+  function init() {
+    if (!state.settings.deviceId) {
+      state.settings.deviceId = Core.uuid();
+      saveSettings();
+    }
+    if (state.settings.syncCode && Core.isValidSyncCode(state.settings.syncCode)) {
+      state.settings.syncCode = Core.normalizeSyncCode(state.settings.syncCode);
+      loadProfile();
+    } else {
+      state.settings.syncCode = '';
+      state.events = [];
+      state.syncedIds = new Set();
+    }
+    recomputeStats();
+    bindGlobalEvents();
+    registerServiceWorker();
+    if (isFileMode()) state.sync.status = 'local';
+    state.view = 'home';
+    renderApp();
+    if (!state.settings.syncCode) {
+      openOnboarding({ first: true });
+    } else {
+      syncNow({ silent: true, force: true });
+    }
+  }
+
+  init();
+})();
+
+  </script>
+</body>
+</html>
